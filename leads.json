@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:27:03.148Z",
+ "updated": "2026-11-30T01:55:37.929Z",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -47,6 +47,21 @@
    "added": 2
   },
   {
+   "name": "Remotive (remote data jobs)",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Remotive (remote supply chain jobs)",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "We Work Remotely",
+   "ok": true,
+   "added": 4
+  },
+  {
    "name": "Google News: Egypt free training registration",
    "ok": true,
    "added": 0
@@ -69,12 +84,12 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
@@ -130,9 +145,153 @@
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
    "added": 0
+  },
+  {
+   "name": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
+   "ok": true,
+   "added": 3
+  },
+  {
+   "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
+   "ok": true,
+   "added": 1
+  },
+  {
+   "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
+   "ok": true,
+   "added": 1
+  },
+  {
+   "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
+   "ok": true,
+   "added": 8
   }
  ],
  "leads": [
+  {
+   "id": "ece8211a47d8",
+   "title": "Stripe: Fraud Operations Manager",
+   "link": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
+   "source": "We Work Remotely",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Job",
+   "score": 5,
+   "summary": "Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow …"
+  },
+  {
+   "id": "e1cb75223bac",
+   "title": "Online SAP Courses in 2026: Types, Free Learning, Fees and Certification",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQlhDVVJSMkRJVV9BblVfemRFV1lvaFBXMlVKb3d6c1Brb2wtV3lBU0NqaWt1Z3VoY19UTGJoQ0Q2cU94TmMtQnduTnd2X1Jsd1BXVTI1M1ptbm5ESzNwWGdhVERCQlE3OVE?oc=5",
+   "source": "PW",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "595440743ee3",
+   "title": "The Acumen Green RISE East Africa Fellowship 2027 (6-month leadership program) for Green Entrepreneurs (Fully Funded)",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQTlFS2xqaGhfd2p6ZWYxcFdsWmVOd0V0SGhySndBWFctMFRKU1JNNzY1Qmd6MXhmZ052R3VCNzhFRmZCSmRxNHZrbXdtSHl3Wmhaa0c0ZE50ZG9VSld3UElZb0ZSc1BRMnhMZ3J2SEtBQTZuRUdBdlFfc0tGV2ZmUVdCZ29iZFRtUHptLWFDVFdyTUpZZmVLR0VvOXQ4cGlKY2FfU1d3clFZZXZ5Mmd5cEZKVVYzenZ5eHc?oc=5",
+   "source": "Opportunities For Africans",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "18ef89de2338",
+   "title": "Maven Clinic: Senior Provider Operations Manager",
+   "link": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
+   "source": "We Work Remotely",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Job",
+   "score": 3,
+   "summary": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than …"
+  },
+  {
+   "id": "f1974a9bd156",
+   "title": "Fully Funded Workshop Scholarship in Germany 2026: Opportunity for PhD Students from Africa, Asia and Latin America",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxYWtVMHpoM3ZlVFUzSkYyWXB3SldDX1lfUG5wMFltY091WVBTMXBFa1V3YUl4V1o4dVpIcjFpZU5BY0VWajkzMTFycG5QNmRoTjN6ZU9TNUNsUzFmNHBjU252eGpnYzUtdk5F?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Language",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "36363cd71435",
+   "title": "NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQlRWZ3B5OU44R2c1YWxxOUthaFNXbWVHZk5OTmZ0OWRvTzFRX1NhbFFlbVpCSjc3MXBBRkViNWJnNUVsVm5YLV9DaFhtcGhPaUFWdzZhYkVoSEMybHJQM1JUZzZPUkFB?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "9c21758b274c",
+   "title": "Acumen Green RISE East Africa Fellowship 2027: Six-Month Leadership Programme for Green Entrepreneurs",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1NWTFmd2xVdjR6NlVjY2pHOXRWZkFmRWlzdTF1WjJFU1dNS1RITjRVRzZsaVh1UU5NQzNaOEVKbFFhdl91WjNhcV9wSWpJQ1FldlRJM3ZXc3RjMGdULVlNX21xZ1FncVpRNER3?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
   {
    "id": "0b9df74bcf23",
    "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
@@ -140,7 +299,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Job",
    "score": 2,
    "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
@@ -152,7 +311,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
@@ -164,7 +323,7 @@
    "source": "Scholars4Dev",
    "date": "2026-11-23",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
@@ -176,7 +335,7 @@
    "source": "Scholars4Dev",
    "date": "2026-11-16",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
@@ -188,10 +347,166 @@
    "source": "Scholars4Dev",
    "date": "2026-11-16",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
+  },
+  {
+   "id": "b3ba941f0fdb",
+   "title": "Bybit: P2P Regional Operations - Africa",
+   "link": "https://weworkremotely.com/remote-jobs/bybit-p2p-regional-operations-africa",
+   "source": "We Work Remotely",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Headquarters: Africa - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by w…"
+  },
+  {
+   "id": "2b5ffa1fa5fb",
+   "title": "Rubrik Job Board: Account Executive, Product Sales Specialist (Unstructured Data) - DACH",
+   "link": "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-product-sales-specialist-unstructured-data-dach",
+   "source": "We Work Remotely",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Headquarters: Germany, Remote About Team & About Role Rubrik's sales organization helps hospitals, banks, schools and government agencies stay resilient against cyberattacks, malicious insiders and operational disruption, and you'll do it f…"
+  },
+  {
+   "id": "ada8d36ec1a2",
+   "title": "Compare TOP 5 SAP Job Scheduling Software",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DVEJwQ3pOS3pRRlNaY2htd0J3Z3diRWdMeV9LUFJtUmZrSTdkM1hHQW9nVXhxTFhpSl9obTFNV0lSV1pyMVNYWVRPd3FyMndYRFNvRlkyODY1N0xUQklZ?oc=5",
+   "source": "AIMultiple",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "78c8aedaf190",
+   "title": "Supply Chain Analyst Salary: 2027 Guide",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ODVEYlVjUUhmcElfWVNiODVIQ2kwMTZJczVTV0tNLWlUVF9NNXVzbGR1d2RubjU1QzJtTWEyT2p3NXhmdkhjbWVqaUtWZ3pIcG1JU1FrUExuMkZnLW1OdVkzYmNIZVdCLUZfN3ZB?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "16f96d8d5d58",
+   "title": "أكاديمية البحث العلمي تعلن فوز 10 مشروعات بمبادرة مصر للتكنولوجيا العميقة بتمويل 65.4 مليون جنيه",
+   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPdmpDZkktSzJVYjdyZ1Rnd3pwMmp6NXItMjJJV2VCX3BBUUYtRTBBLXRsNmF0cnRYM0tpU2ZBdl9rVF9UWDVyQjJxeWRSdUhCeWxkYjNja0JFbEc4cFBFRGRleDRQNGpaQlpwUVNnaHV5VEowdTAyQTltZVpXbU9oVDAyOWZvUWtfN0NtaGdvVlRTS3BVYWpMcXpweWJ1bjgyenoyS1FXRjctUjJHbzNpdWw2b1RoQmowSGhaTWg3WDAzVFl6Q2xHRGdVT05RXzZHV2szTzQzNW9BZjlNd2NobFhfUV9wQlpXT2E0S2IxVWZJaFZRRmxxNlpxYWpEUHBUNWJMSzlfZXhnSUNYZHJTMXh4bUVQX1lsRDVjdVJpX1RfVXB0ZmVZdnVJRVBpNEh0NlVDTjNzMi00OGpjTEhVU1lJLXlvSmhEc0Z3bTlFZkxtZW5XVEw3ajh4ZHlsbzk1cVNRbkhjcFBqQQ?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "760be04f5002",
+   "title": "بنك القاهرة يطلق شبكة SME+ لتقديم خدمات غير مالية وعروض تفضيلية لدعم المشروعات الصغيرة والمتوسطة",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE90RFRfYW94V1ZzdUV1U1FlcG1IaDdLcHo0VTFaTzdHcWJzRjZUcktsWS12VE9QNDBvXy15VWhhNzZGbVZ6ZkR3a0NhS3NDOTVtZ3JF?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "c6819453b371",
+   "title": "التعليم العالي: فتح باب التقدم للدورة الثالثة من مبادرة «معًا» لتمويل دورة التشغيل الأولى للكيانات القائمة على مخرجات البحث العلمي",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOVYtT2k3Y1VJMnFTVHR3Q1l6NTRfdWZEUkk2OWhPaG0waVFEellOSW1aN2l5TU8xSFpsZVQyQmM5NUhXdW1uMVlhQ2FQWFph?oc=5",
+   "source": "جريدة الأهالي المصرية",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e5e42e0ebc07",
+   "title": "Alternativa Film Festival opens 2027 submissions and heads to Africa for the first time - Señal News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd2sxaEZiWWhUa2EwRWJLM19QQ2xTc01NUWMtWld0b2JELUVkWlVYVktpQVI0YWRIVjFLWEt1SjB5RkNFQkFPV3k2aERlZFJmOWxOdjZHeHEyT2tTcFB4NXR0RjdrNGNkQVBmbHluRDRRRC1LekRHSElZcmdnaDAwQTVuamx3amg0TjhuMzFLcm42cVlnd3RQdllQWFhPXzhEWHExblRWOTZtMkw2WGlnd2c1NDBXYUdKVHJR0gHAAUFVX3lxTE9wcllIaDNoZm5EQXlqc3pmT01YNkhaLTNjRnNvWkcxYXl2dlZLNk1Td0lpdU53cXNrUi1IVUhHdVljVWhzZXkwT3JIaEFkbkhrRzd5V2pLREJFOVJUZEVsT0JuSWRDZzJNbEdnQUwtaW5peFdxOG9udGt1ZEVXMlk4eGFwSWUwbnFkNHJOVTZTQUgzdmtEQkxYbll6LWFzMGNtZ0RWU2ZPMFVKdVYyZURoZ1VXTGFWd2M0MjJmcTMtOQ?oc=5",
+   "source": "Señal News",
+   "date": "2026-11-03",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Event",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "14ce4a06663c",
+   "title": "محمد نبيل: حرصنا على تقديم برنامج عربي قوي بالدورة الـ47 لمهرجان القاهرة السينمائي رغم تراجع عدد الأفلام| خاص",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQ3B6cTFONkQtLXdHTXUybTQzc09vekxlR293eEhZTEJnOElEQU9UOEZRbVZqRHduQU5ERlVXVUEzVDZ5ZFppMnhqTTJZd19WcG0zUVV3?oc=5",
+   "source": "بوابة الأهرام",
+   "date": "2026-11-12",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1dc68af2ac7d",
+   "title": "How to Apply for the Fully Funded Commonwealth Shared Scholarship 2027 -",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHBhU1pmbnF5RXUyOHRoRXBKd2xoQ3ViRGxjMk9BcU90VUJ2WkZKTl9pN2lTaXA4RVduYWJJbDVCTk13eERaVWFYbzZNZ2tTUS0tRnJndnZ1aDZhNFZJdVZqNnRLLWFCbzRRcWpLVmRmM0xNUFRTYnBmdjNzVUtPS2dndm96c2tGWkpPYXhoOXRWY080TnZ0eXRxcVh5U3FlRWc?oc=5",
+   "source": "MSME Africa",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "0df4b4fd0844",
+   "title": "Mo Ibrahim Leadership Fellowships 2027: US$100,000 Fellowship for Emerging African Leaders",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ldEtyeC1lV1EwNzZLbWhjYm9aNDE2MDN4Z0R6dUt4TFl5clRwcmtqdFhiYlQxNkZfcmVGUWtUaV9sNXo5Rzk2emR6cXJ0VkROQ0pmanZNd3ZmYnFVVWJ6UWt6ZTRTR3RWc09VR1p6S3I0OURfQXc?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "fc1d97f33303",
+   "title": "WHO Summer School 2027 in France: Fully Funded Training Opportunity - Apply for the World Health Organization Public Health Programme in Nice Before 23 November 2026",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9WdVhaYXpFaE9QLVlQbGFydTZDWnRoTE5jZVA3YXZVWExTUTFQYm54RnlSNGxpaVdpWms3MlZxamtlUVZrTVBndXFlZjNtVW0yZG05dmNBZ2pqdTNtUi1OeFAxX1pXVlFkcUY0?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "ba91713f8d60",
+   "title": "World Maritime University PhD Fellowship 2026/2027 | Fully Funded",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CejZGSTJSSldnTEg3Y1R2SFdYR29tWV90S2pjZEpTZE4tVzVqVDJrRFk1ZEhGc2daa3ZpU3FRTGpvVExUMFRjUmNpN29Lb2E0bkcyRDhfcEF0Y3pxWVRTcUdtNWwtVlBGYTN3WTI0U2hmRGlaaGc?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:55:37.929Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
   },
   {
    "id": "1311a359c89f",
@@ -200,7 +515,7 @@
    "source": "Giveaway of the Day (free software)",
    "date": "2026-11-21",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Software",
    "score": 1,
    "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
@@ -212,7 +527,7 @@
    "source": "Giveaway of the Day (free software)",
    "date": "2026-11-20",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:27:03.148Z",
+   "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Software",
    "score": 1,
    "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
