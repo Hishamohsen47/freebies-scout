@@ -637,7 +637,9 @@ function renderToday(){
   else fh+=`<p>Pick up to ${FOCUS_MAX} freebies to finish this week. Small and done beats big and someday.</p><p><button type="button" class="btn s" data-suggest>Suggest 3 for me</button> <a class="lnk" href="#freebies">or choose with ☆</a></p>`;
   if(hist)fh+=`<div class="hist" aria-label="Past weeks">${hist}</div>`;
   fh+=`</section>`;
-  let h=`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
+  const touched=it.some(x=>x.status!=='To do'||x.note||x.custom),bkDays=S.lastBackup?days(S.lastBackup,TODAY):999;
+  const bk=touched&&bkDays>=30?`<div class="bar" style="background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px"><p>${S.lastBackup?`Your last backup was ${bkDays} days ago.`:'You haven\'t backed up your progress yet.'} It lives only in this browser.</p><button type="button" class="btn s" data-backup>Back up now</button></div>`:'';
+  let h=bk+`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
   h+=`<section class="tc"><h3>This week <a href="#deadlines">All deadlines</a></h3>${wk.length?`<ul class="mini">${wk.slice(0,6).map(x=>`<li><div><b dir="auto">${esc(x.what)}</b><span><span class="r">${esc(rel(x))}</span>${x.todo?' · '+esc(x.todo):''}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`).join('')}</ul>`:'<p>Nothing due in the next 7 days.</p>'}</section>`;
   h+=`<section class="tc"><h3>Your progress</h3><div class="big"><div><b>${it.filter(x=>x.status==='Claimed').length}</b><span>claimed</span></div><div><b>${doing.length}</b><span>in progress</span></div><div><b>${done}/${top.length}</b><span>top picks done</span></div></div><div class="meter" role="img" aria-label="${done} of ${top.length} top picks claimed"><i style="width:${top.length?Math.max(2,Math.round(done/top.length*100)):0}%"></i></div><p>${achList().length?`<a href="#more" data-goto-ach>${plural(achList().length,'achievement')} ready for your CV</a>`:'Mark something Claimed and it gets its stamp.'}</p></section>`;
   h+=`<section class="tc"><h3>Keep going <a href="#freebies" data-goto-st="In progress">See all</a></h3>${doing.length?`<ul class="mini">${doing.slice(0,6).map(x=>miniItem(x)).join('')}</ul>`:'<p>Nothing in progress. Set one of the picks below to Doing.</p>'}</section>`;
@@ -915,6 +917,7 @@ document.querySelector('main').addEventListener('click',e=>{
   if((b=t.closest('#v-freebies .chip'))){ui[b.dataset.k]=b.dataset.v;saveUI();renderControls();renderWall();return}
   if(t.closest('#clear')){Object.assign(ui,{q:'',cat:'',fit:'',st:'',add:''});$('#q').value='';saveUI();renderControls();renderWall();return}
   if((b=t.closest('[data-lv]'))){ui.lv=b.dataset.lv;saveUI();renderControls();renderWall();return}
+  if(t.closest('[data-backup]')){exportBackup();renderToday();return}
   if((b=t.closest('[data-focus]'))){toggleFocus(b.dataset.focus);return}
   if(t.closest('[data-suggest]')){suggestFocus();toast(S.focus.ids.length?'Picked from your in-progress items and top picks. Swap any with ☆.':'No top picks left to suggest.');return}
   if((b=t.closest('[data-proof]'))){const x=S.items.find(i=>i.id===b.dataset.proof);if(x)openProof(x,'');return}
