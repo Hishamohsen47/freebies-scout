@@ -23,8 +23,8 @@ const SOURCES = [
   { name: 'Class Central', url: 'https://www.classcentral.com/report/feed/' },
   { name: 'Google News', url: gnews('Egypt free training registration when:7d'), news: true },
   { name: 'Google News', url: gnews('scholarship Egyptians fully funded when:7d'), news: true },
-  { name: 'Google News', url: gnews('"free exam voucher" OR "free certification" when:14d'), news: true },
-  { name: 'Google News', url: gnews('"free to enter" photography competition when:14d'), news: true },
+  { name: 'Google News', url: gnews('"free exam voucher" OR "free certification exam" OR "free online course" certificate when:14d'), news: true },
+  { name: 'Google News', url: gnews('"free to enter" OR "free entry" photography competition deadline when:14d'), news: true },
   { name: 'Google News', url: gnews('Egypt startup OR "small business" grant applications open when:14d'), news: true },
   { name: 'Google News (Arabic)', url: gnews('تدريب مجاني التسجيل when:7d', 'ar'), news: true },
   { name: 'Google News (Arabic)', url: gnews('منحة مجانية للمصريين when:7d', 'ar'), news: true },
@@ -34,12 +34,12 @@ const SOURCES = [
 
 // A lead must hit at least one WANT word (title or summary). Each extra hit ranks it higher.
 const WANT = [
-  /\bfree\b/i, /fully[- ]funded/i, /scholarship/i, /fellowship/i, /\bgrant/i, /voucher/i, /certific/i,
+  /(?<![-\w])free\b(?!-)/i, /fully[- ]funded/i, /scholarship/i, /fellowship/i, /\bgrant/i, /voucher/i, /certific/i,
   /\bcourse/i, /bootcamp/i, /training/i, /competition|contest|award|prize/i, /giveaway/i,
   /data (analy|scien)|analytics|power bi|tableau|\bsql\b|python/i, /supply chain|logistics|procurement/i,
   /engineering|materials/i, /photograph|film|video|documentar/i, /e-?commerce|online (store|shop)|entrepreneur|startup|small business|sme/i,
   /\bremote\b|work from home|freelanc/i, /egypt|egyptian|cairo|alexandria|africa|mena|arab/i,
-  /مجان/, /منح/, /تدريب|دورة|شهادة/, /مسابقة|جائزة/, /مبادرة/, /التسجيل|التقديم/, /مصر|المصري|القاهرة|الإسكندرية/,
+  /مجان/, /(?:^|[\s«"(])(?:منحة|منح|المنحة|المنح)(?=[\s»"),.:،]|$)/, /تدريب|دورة|شهادة/, /مسابقة|جائزة/, /مبادرة/, /التسجيل|التقديم/, /مصر|المصري|القاهرة|الإسكندرية/,
 ];
 // Leads that are clearly for somewhere else or for someone else are dropped.
 const SKIP = [
@@ -47,10 +47,17 @@ const SKIP = [
   /\b(us|u\.s\.|uk|eu|canadian|australian) (citizens|residents|nationals) only\b/i,
   /\bhigh school students?\b|\bundergraduate students? only\b|\bchildren\b|\bkids\b/i,
   /casino|betting|crypto airdrop|forex|loan offer|lottery/i,
+  /\bfor (your )?schools?\b/i,
+  /\b(measles|landfill|fear|carbon|plastic|waste|smoke|drug|cruelty|gluten|tax|duty|visa)[- ]free\b/i,
+  /مباراة|الدوري|كرة القدم|المنتخب|\b(match|league|football|soccer)\b/i,
+  /حساب .*توفير|قرض|قروض|حريق|تبرعات/,
 ];
+// Extra filters for news headlines: results and funding news aren't open calls.
+const SKIP_NEWS = /\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|يفوز|فاز|تتويج/i;
+const SKIP_SOURCES = /vietnam\.vn|voi\.id/i;
 // A title that names another country, and nothing broader, is probably not open to you.
-const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho)/i;
-const OPEN = /egypt|africa|international|global|worldwide|all countries|developing countries|mena|arab|online|مصر/i;
+const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;
+const OPEN = /egypt|(?<!south )africa|international|global|worldwide|all countries|developing countries|mena|arab|online|مصر/i;
 const TAGS = [
   ['Scholarship', /scholarship|fellowship|master'?s|\bphd\b|منح/i],
   ['Course', /course|training|certific|bootcamp|academy|learn|تدريب|دورة|شهادة/i],
@@ -94,6 +101,18 @@ async function get(url) {
   } finally { clearTimeout(t); }
 }
 
+// Returns a relevance score (0 = drop). News items are judged on the headline alone,
+// because Google News descriptions only repeat the headline and the publisher's name.
+function passes(title, desc, news, source) {
+  const blob = title + ' ' + desc;
+  if (SKIP.some(r => r.test(blob))) return 0;
+  if (news && SKIP_NEWS.test(title)) return 0;
+  if (SKIP_SOURCES.test(source || '')) return 0;
+  if (ELSEWHERE.test(title) && !OPEN.test(title)) return 0;
+  const score = WANT.reduce((a, r) => a + (r.test(blob) ? 1 : 0), 0);
+  return score >= 2 ? score : 0;
+}
+
 const isoDay = d => { const x = new Date(d); return isNaN(x) ? '' : x.toISOString().slice(0, 10); };
 const today = new Date().toISOString().slice(0, 10);
 const cutoff = new Date(Date.now() - KEEP_DAYS * 864e5).toISOString().slice(0, 10);
@@ -101,7 +120,7 @@ const key = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 let old = { leads: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
-const byId = new Map((old.leads || []).map(l => [l.id, l]));
+const byId = new Map((old.leads || []).filter(l => passes(l.title, l.summary || '', !l.summary, l.source)).map(l => [l.id, l]));
 const seenTitles = new Set((old.leads || []).map(l => key(l.title)));
 const report = [];
 
@@ -117,11 +136,9 @@ for (const s of SOURCES) {
         if (m) { title = m[1].trim(); source = m[2].trim(); }
         else if (it.src) source = it.src;
       }
-      const blob = title + ' ' + it.desc;
-      if (SKIP.some(r => r.test(blob))) continue;
-      if (ELSEWHERE.test(title) && !OPEN.test(title)) continue;
-      const score = WANT.reduce((a, r) => a + (r.test(blob) ? 1 : 0), 0);
-      if (score < 2) continue;
+      const score = passes(title, s.news ? '' : it.desc, s.news, source);
+      if (!score) continue;
+      const blob = title + ' ' + (s.news ? '' : it.desc);
       const day = isoDay(it.date) || today;
       if (day < cutoff) continue;
       const id = createHash('sha1').update(it.link).digest('hex').slice(0, 12);
