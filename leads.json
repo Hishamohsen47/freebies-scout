@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:55:37.929Z",
+ "updated": "2026-11-30T01:57:20.719Z",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Opportunities Circle",
-   "ok": false,
-   "error": "HTTP 415"
+   "ok": true,
+   "added": 0
   },
   {
    "name": "After School Africa",
@@ -59,7 +59,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -84,12 +84,12 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
@@ -174,17 +174,17 @@
   {
    "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
@@ -204,21 +204,189 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 8
+   "added": 7
   }
  ],
  "leads": [
   {
-   "id": "ece8211a47d8",
-   "title": "Stripe: Fraud Operations Manager",
-   "link": "https://weworkremotely.com/remote-jobs/stripe-fraud-operations-manager",
-   "source": "We Work Remotely",
+   "id": "2bc966d7b646",
+   "title": "The African Research Universities Alliance (ARUA) Early Career Research Fellowship Programme 2027 for early-career African researchers (Fully Funded, plus US$2,000 monthly stipend)",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGNSUWhhMHBfanJyQW5WM3FJenVaODg1UmdXa2hZcnZlbUtrczItR3ZMV05KMUxDeFF1YTZTWEZTSmp2N2ZxN05faDA2Vm9MazItSmVwbzh3R2Zlcmdad2xpUktibFNPdVZUOS0weV9zRlQ4cUNzUHZEMlJockhvdUFaanZzWnE3ZVdlMkVubFpzQVlTU2c5N3B4bWJJS2ljRFRubFFvejRadXY3Wktod3l6QjZRMzNKbXl2R0pEVy1xTHlYWkNMYXVqbVRha2pSaUg0?oc=5",
+   "source": "Opportunities For Africans",
+   "date": "2026-11-26",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "e41edd56ff0c",
+   "title": "Iso Lomso Fellowships 2027 for Early Career African Researchers (Fully Funded)",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBfMkNTSWpfdHNRU2x6YjNQSzBNZlF4aHVGQTFwdUtiX3RLZjVoLXZQUk96dXlIejVpZHV4RzRXekdwUXhFQ2Mxc3dLNkg5dWFvb0ZhcVRSVG9WaV9idnFJN2hYMGN2eXNNTHd0Ti1rRXFzLVYyYTVv?oc=5",
+   "source": "Opportunities For Africans",
+   "date": "2026-11-25",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "32a5b942e3a9",
+   "title": "Fully Funded IQMR Fellowship 2027 at Syracuse University, USA: Opportunities for African, Latin American and International Researchers",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQUVRems0N1ZTVnduNXFqTGVFbVVMTmk4S1RQYkJtN0ZuV3B5VlNhQnpud1Q4TFNCZGltN2FVZks0NDdKLUVxMlZrVmdoelZoYUY2T2IzTkhaaWtNc0RjSXQ0ZThTai03RjRJ?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "9194632b6bdd",
+   "title": "University of Vermont Gund PhD Research Fellowships 2027: Fully Funded Doctoral Scholarships in the United States",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBTEg5Nm4yUndiM2d4VWNQZms2SjJIaHJrVHd0T2FSTjlDNXRXd2Fzdkt0MXdOZk5kS2JTUFFlaTNjSGVQbVVxNGF1b0dFY0FDeUpaZ2QwRy1BVGMzcjNERXRjRHdfMkJiS2pV?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "2a9a70936b3e",
+   "title": "Apply for 10 Fully Funded Makerere University PhD Scholarships for African scholars in Humanities and Social Sciences for 2027/2028 (Deadline: 29 January 2027)",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10bFpHcy1iMDg2TThEdG1TdjRkd2k1N2lYWW9aSjZ3dVM2eW1YNFozUE9lX3BFdk9vLWVBbFVtZ1lxaWdSRi1ucHNXR29GRUFfOXUzc0swLTEySW51RG04U1lsRDF4RHEtcklWZmRxdng?oc=5",
+   "source": "Global South Opportunities",
    "date": "2026-11-29",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Job",
-   "score": 5,
-   "summary": "Headquarters: US-Remote Who we are About Stripe Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow …"
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "0b9df74bcf23",
+   "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
+   "link": "https://www.opportunitiesforafricans.com/the-national-geographic-society-the-nature-conservancy-marine-and-community-conservation-externship-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
+  },
+  {
+   "id": "aeac9532993e",
+   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
+   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
+  },
+  {
+   "id": "96430b6699ec",
+   "title": "Top 20+ Scholarships in Sweden for International Students",
+   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
+  },
+  {
+   "id": "8b4caeed996c",
+   "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
+   "link": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
+  },
+  {
+   "id": "ece97966124c",
+   "title": "Politecnico di Milano Merit-Based International Scholarships",
+   "link": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
+  },
+  {
+   "id": "e717af4e2d13",
+   "title": "SAP (XTRA:SAP) Stock Forecast & Analyst Predictions",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZkY0eWVFREladGxvQmJBWXktWHBKTGVqTUNSSXV2d3hESmZxcEtGaHZmNFdnR1VRak15QU5ZWkRBV2cwSDBJQk93dzR5bUh1MFFualdsbExJUU5xLThSTFVYNnJMLUxYWU5PbGZOMUlIakM5?oc=5",
+   "source": "Simply Wall St",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "cc579fe2f9d5",
+   "title": "The East Africa Biodesign Fellowship 2027/2028 Health Innovation Fellowship for African Innovators (Funded)",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWw2c0JnOGJUampWVVpJSGVUQW1DQzAtY2VRYUhORHcxRGNLTm1ZaE41MS03SWNzUldjaW9PbThuN1F2VWpTNjlDOS1qMEZGMTJjM2VXU3ZTTDM2dzVwaXc3NExEUTF5U3BjTmRLSXM0bURrd0RTYUlqSmRaUnJuOXhHUm81ZVdFZk03VlkzOUk3R1R2b056M2dNMXFvbmsybmVSbnBVck9MNGpoVWotYTJDaWt1RGpl?oc=5",
+   "source": "Opportunities For Africans",
+   "date": "2026-11-17",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "c2cbbabfc1a7",
+   "title": "AIM Safety Fellowship 2027 in South Korea: AI Safety Research Programme with Expert Mentorship – Apply by December 18 (remote participation available)",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PaGlhUmF4TzlQdHR1SWRPTHBzc1ZUc1BJZ2NmbXpaZ243TTM0MGRZX1h4RE5UVk5xekl3R2RUVkdkUmRVSFl1Zm9fWTh1bDA0STRWVGFVWF96TV81ZGh6Z1hCczhCYWN0aVE?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1311a359c89f",
+   "title": "100 Realistic Sky Photo Overlays",
+   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
+  },
+  {
+   "id": "064a6b837d71",
+   "title": "Coolmuster Mobile Transfer 5.0.37",
+   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:57:20.719Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "e1cb75223bac",
@@ -245,18 +413,6 @@
    "summary": ""
   },
   {
-   "id": "18ef89de2338",
-   "title": "Maven Clinic: Senior Provider Operations Manager",
-   "link": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-provider-operations-manager",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Job",
-   "score": 3,
-   "summary": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than …"
-  },
-  {
    "id": "f1974a9bd156",
    "title": "Fully Funded Workshop Scholarship in Germany 2026: Opportunity for PhD Students from Africa, Asia and Latin America",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxYWtVMHpoM3ZlVFUzSkYyWXB3SldDX1lfUG5wMFltY091WVBTMXBFa1V3YUl4V1o4dVpIcjFpZU5BY0VWajkzMTFycG5QNmRoTjN6ZU9TNUNsUzFmNHBjU252eGpnYzUtdk5F?oc=5",
@@ -264,7 +420,7 @@
    "date": "2026-11-29",
    "firstSeen": "2026-11-30",
    "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Language",
+   "tag": "Scholarship",
    "score": 3,
    "summary": ""
   },
@@ -293,102 +449,6 @@
    "summary": ""
   },
   {
-   "id": "0b9df74bcf23",
-   "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
-   "link": "https://www.opportunitiesforafricans.com/the-national-geographic-society-the-nature-conservancy-marine-and-community-conservation-externship-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
-  },
-  {
-   "id": "aeac9532993e",
-   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
-   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
-  },
-  {
-   "id": "96430b6699ec",
-   "title": "Top 20+ Scholarships in Sweden for International Students",
-   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-23",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
-  },
-  {
-   "id": "8b4caeed996c",
-   "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
-   "link": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
-  },
-  {
-   "id": "ece97966124c",
-   "title": "Politecnico di Milano Merit-Based International Scholarships",
-   "link": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
-  },
-  {
-   "id": "b3ba941f0fdb",
-   "title": "Bybit: P2P Regional Operations - Africa",
-   "link": "https://weworkremotely.com/remote-jobs/bybit-p2p-regional-operations-africa",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": "Headquarters: Africa - Remote About Us Established in 2018, Bybit is one of the world’s leading cryptocurrency exchanges and digital financial platforms, serving over 90 million users across more than 200 countries and regions. Powered by w…"
-  },
-  {
-   "id": "2b5ffa1fa5fb",
-   "title": "Rubrik Job Board: Account Executive, Product Sales Specialist (Unstructured Data) - DACH",
-   "link": "https://weworkremotely.com/remote-jobs/rubrik-job-board-account-executive-product-sales-specialist-unstructured-data-dach",
-   "source": "We Work Remotely",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": "Headquarters: Germany, Remote About Team & About Role Rubrik's sales organization helps hospitals, banks, schools and government agencies stay resilient against cyberattacks, malicious insiders and operational disruption, and you'll do it f…"
-  },
-  {
-   "id": "ada8d36ec1a2",
-   "title": "Compare TOP 5 SAP Job Scheduling Software",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DVEJwQ3pOS3pRRlNaY2htd0J3Z3diRWdMeV9LUFJtUmZrSTdkM1hHQW9nVXhxTFhpSl9obTFNV0lSV1pyMVNYWVRPd3FyMndYRFNvRlkyODY1N0xUQklZ?oc=5",
-   "source": "AIMultiple",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": ""
-  },
-  {
    "id": "78c8aedaf190",
    "title": "Supply Chain Analyst Salary: 2027 Guide",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ODVEYlVjUUhmcElfWVNiODVIQ2kwMTZJczVTV0tNLWlUVF9NNXVzbGR1d2RubjU1QzJtTWEyT2p3NXhmdkhjbWVqaUtWZ3pIcG1JU1FrUExuMkZnLW1OdVkzYmNIZVdCLUZfN3ZB?oc=5",
@@ -396,7 +456,7 @@
    "date": "2026-11-20",
    "firstSeen": "2026-11-30",
    "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Other",
+   "tag": "Course",
    "score": 2,
    "summary": ""
   },
@@ -507,30 +567,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": ""
-  },
-  {
-   "id": "1311a359c89f",
-   "title": "100 Realistic Sky Photo Overlays",
-   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-21",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
-  },
-  {
-   "id": "064a6b837d71",
-   "title": "Coolmuster Mobile Transfer 5.0.37",
-   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "13d74c891b4e",
@@ -721,18 +757,6 @@
    "firstSeen": "2026-11-30",
    "foundAt": "2026-11-30T00:37:12.108Z",
    "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "c4730564b9e4",
-   "title": "SAP Job Cuts: H-1B and L-1 Workers Face a Grace Period in Flux - immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UUFKQkd6UWkxR29PSnY3emtwcGRhWVpGUlR2bl9NNjJpVUlPRE9WX1BZeGFIeWo1dEVwQmtNTEZIUTFLeElyTUVVUlJPSk5sRUFLdXpEMzc0ZlRRQzNnRTI3WjkyYTl3UmIxclduMkhPXzF6MXc?oc=5",
-   "source": "immigration-analytics.com",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Job",
    "score": 2,
    "summary": ""
   },
