@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:39:01.352Z",
+ "updated": "2026-11-30T00:47:26.199Z",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -33,8 +33,8 @@
   },
   {
    "name": "Class Central",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "name": "SharewareOnSale (free software)",
@@ -48,88 +48,88 @@
   },
   {
    "name": "Google News: Egypt free training registration",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: scholarship Egyptians fully funded",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   },
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 503"
   }
  ],
  "leads": [
@@ -140,7 +140,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
+   "foundAt": "2026-11-30T00:47:26.199Z",
    "tag": "Job",
    "score": 2,
    "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
@@ -152,7 +152,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
+   "foundAt": "2026-11-30T00:47:26.199Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
@@ -164,7 +164,7 @@
    "source": "Scholars4Dev",
    "date": "2026-11-23",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
+   "foundAt": "2026-11-30T00:47:26.199Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
@@ -176,7 +176,7 @@
    "source": "Scholars4Dev",
    "date": "2026-11-16",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
+   "foundAt": "2026-11-30T00:47:26.199Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
@@ -188,10 +188,34 @@
    "source": "Scholars4Dev",
    "date": "2026-11-16",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
+   "foundAt": "2026-11-30T00:47:26.199Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
+  },
+  {
+   "id": "1311a359c89f",
+   "title": "100 Realistic Sky Photo Overlays",
+   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:47:26.199Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
+  },
+  {
+   "id": "064a6b837d71",
+   "title": "Coolmuster Mobile Transfer 5.0.37",
+   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:47:26.199Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "d5343c023c6f",
@@ -216,30 +240,6 @@
    "tag": "Grant",
    "score": 2,
    "summary": ""
-  },
-  {
-   "id": "1311a359c89f",
-   "title": "100 Realistic Sky Photo Overlays",
-   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-21",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
-  },
-  {
-   "id": "064a6b837d71",
-   "title": "Coolmuster Mobile Transfer 5.0.37",
-   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:39:01.352Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "eec433a3431e",
