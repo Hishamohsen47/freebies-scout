@@ -67,6 +67,7 @@ week.sort((a, b) => a.n - b.n);
 let leads = [];
 try { const L = JSON.parse(await readFile(new URL('../leads.json', import.meta.url), 'utf8')); const t = String(L.updated || '').slice(0, 10); leads = (L.leads || []).filter(l => l.firstSeen === t); } catch { /* none */ }
 leads.sort((a, b) => (b.score || 0) - (a.score || 0));
+const jobs = leads.filter(l => l.tag === 'Job'); leads = leads.filter(l => l.tag !== 'Job');
 
 // ---- free PC games
 let games = [];
@@ -81,6 +82,7 @@ const dow = WD[new Date(utc(TODAY)).getUTCDay()];
 const parts = [`☀️ <b>Good morning, Hisham</b> — ${dow} ${fmt(TODAY)}`];
 parts.push(week.length ? `\n📅 <b>This week</b>\n${week.slice(0, 6).map(w => w.line).join('\n')}` : `\n📅 Nothing due in the next 7 days.`);
 if (leads.length) parts.push(`\n⭐ <b>${leads.length} new lead${leads.length > 1 ? 's' : ''}</b> (unchecked)\n${leads.slice(0, 3).map(l => `• <a href="${esc(l.link)}">${esc(l.title)}</a> <i>(${esc(l.tag || 'Other')})</i>`).join('\n')}`);
+if (jobs.length) parts.push(`\n💼 <b>${jobs.length} remote job${jobs.length > 1 ? 's' : ''}</b>\n${jobs.slice(0, 3).map(l => `• <a href="${esc(l.link)}">${esc(l.title)}</a>`).join('\n')}`);
 if (games.length) parts.push(`\n🎮 <b>Free PC games</b>\n${games.slice(0, 3).map(g => `• <a href="${esc(g.open_giveaway_url || g.gamerpower_url)}">${esc(g.title)}</a>${isDate(String(g.end_date).slice(0, 10)) ? ` — until ${fmt(String(g.end_date).slice(0, 10))}` : ''}`).join('\n')}`);
 if (dow === 'Friday') parts.push(`\n🗓 <b>Weekly review:</b> open Today in the app and finish or move your focus items before Saturday night.`);
 if (dow === 'Sunday') parts.push(`\n🎯 <b>New week:</b> pick up to 3 focus items in the app.`);

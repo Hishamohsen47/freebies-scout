@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file on GitHub to change what the robot checks. 'feeds' are RSS addresses. 'searches' are Google News searches (lang 'ar' for Arabic, 'days' = how recent). 'min' = how many keywords an item must match (2 is normal; 1 for feeds that only post freebies). 'tag' forces a label. 'must' = words the title must contain (separate with |). 'block' = words that drop an item. The robot reports each source as ok or failed in the app's More tab.",
+  "_help": "Edit this file on GitHub to change what the robot checks. 'feeds' are RSS addresses. 'searches' are Google News searches (lang 'ar' for Arabic, 'days' = how recent). 'min' = how many keywords an item must match (2 is normal; 1 for feeds that only post freebies). 'tag' forces a label. 'must' = words the title must contain (separate with |). 'block' = words that drop an item. The robot reports each source as ok or failed in the app's More tab. Feeds with \"kind\": \"remotive\" read Remotive's job API; 'locations' keeps only jobs open to those regions.",
   "feeds": [
     {
       "name": "Opportunity Desk",
@@ -41,6 +41,31 @@
       "url": "https://www.giveawayoftheday.com/feed/",
       "min": 1,
       "tag": "Software"
+    },
+    {
+      "name": "Remotive (remote data jobs)",
+      "url": "https://remotive.com/api/remote-jobs?category=data",
+      "kind": "remotive",
+      "tag": "Job",
+      "min": 1,
+      "must": "data|analyst|analytics|business intelligence|bi developer|power bi|tableau|sql|supply chain|logistics|procurement|operations|planning|planner|sap|inventory|demand|reporting",
+      "locations": "worldwide|anywhere|emea|africa|egypt|mena|middle east"
+    },
+    {
+      "name": "Remotive (remote supply chain jobs)",
+      "url": "https://remotive.com/api/remote-jobs?search=supply%20chain",
+      "kind": "remotive",
+      "tag": "Job",
+      "min": 1,
+      "must": "data|analyst|analytics|business intelligence|bi developer|power bi|tableau|sql|supply chain|logistics|procurement|operations|planning|planner|sap|inventory|demand|reporting",
+      "locations": "worldwide|anywhere|emea|africa|egypt|mena|middle east"
+    },
+    {
+      "name": "We Work Remotely",
+      "url": "https://weworkremotely.com/remote-jobs.rss",
+      "tag": "Job",
+      "min": 1,
+      "must": "data|analyst|analytics|business intelligence|bi developer|power bi|tableau|sql|supply chain|logistics|procurement|operations|planning|planner|sap|inventory|demand|reporting"
     }
   ],
   "searches": [
@@ -118,6 +143,63 @@
       "q": "ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
       "lang": "ar",
       "days": 7
+    },
+    {
+      "q": "\"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
+      "days": 14
+    },
+    {
+      "q": "Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
+      "days": 21
+    },
+    {
+      "q": "Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
+      "days": 30
+    },
+    {
+      "q": "\"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
+      "days": 30
+    },
+    {
+      "q": "\"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
+      "days": 30
+    },
+    {
+      "q": "دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
+      "lang": "ar",
+      "days": 14
+    },
+    {
+      "q": "\"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
+      "days": 30
+    },
+    {
+      "q": "مسابقة أفلام قصيرة مجانية التقديم",
+      "lang": "ar",
+      "days": 30
+    },
+    {
+      "q": "Goethe-Institut Kairo OR Cairo free OR kostenlos",
+      "days": 30,
+      "tag": "Language",
+      "min": 1
+    },
+    {
+      "q": "\"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
+      "days": 30,
+      "tag": "Language",
+      "min": 1
+    },
+    {
+      "q": "كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
+      "lang": "ar",
+      "days": 30,
+      "tag": "Language",
+      "min": 1
+    },
+    {
+      "q": "\"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
+      "days": 14
     }
   ],
   "block": [

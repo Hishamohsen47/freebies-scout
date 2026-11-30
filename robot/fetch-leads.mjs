@@ -33,7 +33,8 @@ const WANT = [
   /\bcourse/i, /bootcamp/i, /training/i, /competition|contest|award|prize/i, /giveaway|100% (off|discount)|full version|\blicen[cs]e\b/i,
   /data (analy|scien)|analytics|power bi|tableau|\bsql\b|python/i, /supply chain|logistics|procurement|\bsap\b/i,
   /engineering|materials/i, /photograph|film|video|documentar/i, /e-?commerce|online (store|shop)|entrepreneur|startup|small business|sme/i,
-  /\bremote\b|work from home|freelanc/i, /egypt|egyptian|cairo|alexandria|africa|mena|arab/i,
+  /kostenlos|gratis|gratuit|deutschkurs|corso|sprachkurs|kairo/i,
+  /\bremote\b|work from home|freelanc|\bjob\b|hiring|analyst|\bengineer\b/i, /egypt|egyptian|cairo|alexandria|africa|mena|arab/i,
   /مجان/, /(?:^|[\s«"(])(?:منحة|منح|المنحة|المنح)(?=[\s»"),.:،]|$)/, /تدريب|دورة|شهادة|ورشة/, /مسابقة|جائزة/, /مبادرة/, /التسجيل|التقديم/, /مصر|المصري|القاهرة|الإسكندرية/,
 ];
 // Items that are clearly for somewhere else, for someone else, or not an offer are dropped.
@@ -45,6 +46,7 @@ const SKIP = [
   /\b(measles|landfill|fear|carbon|plastic|waste|smoke|drug|cruelty|gluten|tax|duty|visa)[- ]free\b/i,
   /مباراة|الدوري|كرة القدم|المنتخب|\b(match|league|football|soccer)\b/i,
   /حساب .*توفير|قرض|قروض|حريق|تبرعات/,
+  /\b(us|usa|u\.s\.|united states|canada|uk|eu) (only|based only)\b|must (be|reside|live) in the (us|united states|uk)|\bus citizens?\b|security clearance/i,
 ];
 // News headlines about results or funding rounds aren't open offers.
 const SKIP_NEWS = /\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|يفوز|فاز|تتويج/i;
@@ -53,6 +55,7 @@ const SKIP_SOURCES = /vietnam\.vn|voi\.id/i;
 const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;
 const OPEN = /egypt|(?<!south )africa|worldwide|all countries|developing countries|mena|arab|مصر/i;
 const TAGS = [
+  ['Language', /german|italian|goethe|deutsch|italiano|ألماني|إيطالي|الألمانية|الإيطالية/i],
   ['Software', /giveaway of the day|sharewareonsale|100% (off|discount)|full version|\blicen[cs]e\b/i],
   ['Scholarship', /scholarship|fellowship|master'?s|\bphd\b|منح/i],
   ['Course', /course|training|certific|bootcamp|academy|learn|voucher|تدريب|دورة|شهادة|ورشة/i],
@@ -86,6 +89,14 @@ function parseFeed(xml) {
   return out;
 }
 
+function parseRemotive(json, locations) {
+  let d; try { d = JSON.parse(json); } catch { throw new Error('not JSON'); }
+  const loc = locations ? new RegExp(locations, 'i') : null;
+  return (d.jobs || []).filter(j => j && j.url && j.title && (!loc || loc.test(j.candidate_required_location || ''))).slice(0, 60).map(j => ({
+    title: `${j.title} — ${j.company_name || 'remote'}`, link: j.url, date: j.publication_date || '',
+    desc: `${j.candidate_required_location ? 'Open to: ' + j.candidate_required_location + '. ' : ''}${j.job_type ? j.job_type.replace(/_/g, ' ') + '. ' : ''}${text(j.description || '').slice(0, 200)}`, src: '' }));
+}
+
 async function get(url) {
   try { return await get1(url); }
   catch (e) { if (/HTTP (403|429|5\d\d)|abort|fetch failed/i.test(String(e.message || e))) { await new Promise(r => setTimeout(r, 4000)); return await get1(url); } throw e; }
@@ -108,7 +119,7 @@ const BLOCK = (cfg.block || []).filter(w => typeof w === 'string' && w.trim()).m
 function mustRe(m) { if (typeof m !== 'string' || !m.trim()) return null; try { return new RegExp(m.split('|').map(w => w.trim().replace(/[.*+?^${}()[\]\\]/g, '\\$&')).filter(Boolean).join('|'), 'i'); } catch { return null; } }
 
 const SOURCES = [
-  ...(cfg.feeds || []).filter(f => f && /^https?:\/\//.test(f.url || '')).map(f => ({ name: f.name || f.url, url: f.url, min: f.min ?? 2, tag: f.tag, must: mustRe(f.must) })),
+  ...(cfg.feeds || []).filter(f => f && /^https?:\/\//.test(f.url || '')).map(f => ({ name: f.name || f.url, url: f.url, min: f.min ?? 2, tag: f.tag, must: mustRe(f.must), kind: f.kind, locations: f.locations })),
   ...(cfg.searches || []).filter(s => s && s.q).map(s => ({ name: s.lang === 'ar' ? 'Google News (Arabic)' : 'Google News', label: s.q, url: gnews(s.q, s.lang, s.days || 7), news: true, min: s.min ?? 2, tag: s.tag, must: mustRe(s.must) })),
 ];
 
@@ -144,7 +155,8 @@ const report = [];
 for (const s of SOURCES) {
   let n = 0;
   try {
-    const items = parseFeed(await get(s.url));
+    const raw = await get(s.url);
+    const items = s.kind === 'remotive' ? parseRemotive(raw, s.locations) : parseFeed(raw);
     for (const it of items) {
       let title = it.title;
       let source = s.name;
