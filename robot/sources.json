@@ -1,0 +1,34 @@
+{
+  "_help": "Edit this file on GitHub to change what the robot checks. 'feeds' are RSS addresses. 'searches' are Google News searches (lang 'ar' for Arabic, 'days' = how recent). 'min' = how many keywords an item must match (2 is normal; 1 for feeds that only post freebies). 'tag' forces a label. 'block' = words that drop an item. The robot reports each source as ok or failed in the app's More tab.",
+  "feeds": [
+    { "name": "Opportunity Desk", "url": "https://opportunitydesk.org/feed/" },
+    { "name": "Opportunities for Africans", "url": "https://www.opportunitiesforafricans.com/feed/" },
+    { "name": "Opportunities for Youth", "url": "https://opportunitiesforyouth.org/feed/" },
+    { "name": "Opportunities Circle", "url": "https://www.opportunitiescircle.com/feed/" },
+    { "name": "After School Africa", "url": "https://www.afterschoolafrica.com/feed/" },
+    { "name": "Scholars4Dev", "url": "https://www.scholars4dev.com/feed/" },
+    { "name": "Class Central", "url": "https://www.classcentral.com/report/feed/" },
+    { "name": "SharewareOnSale (free software)", "url": "https://sharewareonsale.com/feed", "min": 1, "tag": "Software" },
+    { "name": "Giveaway of the Day (free software)", "url": "https://www.giveawayoftheday.com/feed/", "min": 1, "tag": "Software" }
+  ],
+  "searches": [
+    { "q": "Egypt free training registration", "days": 7 },
+    { "q": "scholarship Egyptians fully funded", "days": 7 },
+    { "q": "\"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate", "days": 14 },
+    { "q": "\"Fabric Data Days\" OR \"Microsoft Learn\" free voucher", "days": 14 },
+    { "q": "\"SAP\" free certification OR \"free learning\" SAP", "days": 21 },
+    { "q": "\"supply chain\" OR logistics free course certificate", "days": 21 },
+    { "q": "\"free to enter\" OR \"free entry\" photography competition deadline", "days": 14 },
+    { "q": "Egypt startup OR \"small business\" grant applications open", "days": 14 },
+    { "q": "Egypt \"applications open\" fellowship OR programme OR program", "days": 14 },
+    { "q": "Cairo \"free entry\" exhibition OR festival OR concert", "days": 7 },
+    { "q": "تدريب مجاني التسجيل", "lang": "ar", "days": 7 },
+    { "q": "منحة مجانية للمصريين", "lang": "ar", "days": 7 },
+    { "q": "مبادرة وزارة الاتصالات فتح باب التسجيل", "lang": "ar", "days": 7 },
+    { "q": "\"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل", "lang": "ar", "days": 14 },
+    { "q": "معهد تكنولوجيا المعلومات منحة مجانية", "lang": "ar", "days": 14 },
+    { "q": "دخول مجاني متحف OR مهرجان القاهرة", "lang": "ar", "days": 7 },
+    { "q": "ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق", "lang": "ar", "days": 7 }
+  ],
+  "block": ["casino", "betting", "crypto airdrop", "forex", "lottery"]
+}

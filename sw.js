@@ -1,5 +1,5 @@
 // Freebies Scout service worker: keeps the app working offline.
-const V = 'freebies-scout-2026-11-30';
+const V = 'freebies-scout-2026-11-30b';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
@@ -26,7 +26,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const u = new URL(req.url);
   if (u.origin === location.origin) {
-    if (u.pathname.endsWith('/leads.json')) { e.respondWith(fresh(req)); return; }
+    if (u.pathname.endsWith('/leads.json') || u.pathname.endsWith('/scout.json')) { e.respondWith(fresh(req)); return; }
     if (req.mode === 'navigate') { e.respondWith(fresh(req).catch(() => caches.match('index.html'))); return; }
     e.respondWith(swr(req));
     return;

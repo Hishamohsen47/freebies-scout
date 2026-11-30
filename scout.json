@@ -1,0 +1,7 @@
+{
+ "_format": "Checked finds for the app. See CLAUDE.md. Each item: name, category, what, catch, fit (Top pick | Useful | Nice to have | Not for you), when, link, addedOn (YYYY-MM-DD). Each deadline: what, date, start, end (YYYY-MM-DD or null), when, todo, confidence (Confirmed | Expected | Recurring). Change 'updated' every time you edit, or the app won't pick the changes up.",
+ "updated": null,
+ "by": "",
+ "items": [],
+ "deadlines": []
+}
