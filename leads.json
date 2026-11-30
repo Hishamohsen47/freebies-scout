@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:37:12.108Z",
+ "updated": "2026-11-30T00:39:01.352Z",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -19,7 +19,7 @@
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "After School Africa",
@@ -33,18 +33,18 @@
   },
   {
    "name": "Class Central",
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "added": 0
   },
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 11
+   "added": 0
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 6
+   "added": 2
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -59,7 +59,7 @@
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
@@ -69,17 +69,17 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 4
+   "added": 1
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
@@ -89,7 +89,7 @@
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
@@ -114,12 +114,12 @@
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
@@ -129,21 +129,117 @@
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
-   "added": 4
+   "added": 0
   }
  ],
  "leads": [
   {
-   "id": "288c89dea5b8",
-   "title": "SAP Young Professionals Program Nigeria 2027: Free Training, International Certifications and Career Opportunities for Graduates",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNldpbWNSNnQteGw3TkZtSDFlTzZCWENBRVNGTW1uTEZvV2NlSFV4REZ3akttdnc5Ry10am01V0dXR0wyVjJIMmEyNjBtN3p3Wnh5YlotbXg2ajVnMjBqcWhFWEdOeTgwMElwb09n?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-29",
+   "id": "0b9df74bcf23",
+   "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
+   "link": "https://www.opportunitiesforafricans.com/the-national-geographic-society-the-nature-conservancy-marine-and-community-conservation-externship-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
+  },
+  {
+   "id": "aeac9532993e",
+   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
+   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
+  },
+  {
+   "id": "96430b6699ec",
+   "title": "Top 20+ Scholarships in Sweden for International Students",
+   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
+  },
+  {
+   "id": "8b4caeed996c",
+   "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
+   "link": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
+  },
+  {
+   "id": "ece97966124c",
+   "title": "Politecnico di Milano Merit-Based International Scholarships",
+   "link": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
+  },
+  {
+   "id": "d5343c023c6f",
+   "title": "Techmunus Outlines Customizable SAP GTM Training for Individual and Corporate Learners",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1V2MWdDbkcwOEVuR2d6SFc2UWJ6bjUwaF9Tcnk3S3M4QkdkVjMxdGJDQUE1UEVFX1ZpUlJERFFBYzlSaVNDMlVlZlNiX0htUUhfT3ZLcVoybGxDSUFTR3BCb18wZ1NFT0xmUWxKQ3JBNDdtdWFCSTdQbWVLaVBNMzJoeTJiSVA1VFhHeg?oc=5",
+   "source": "openPR.com",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
    "tag": "Course",
-   "score": 4,
+   "score": 2,
    "summary": ""
+  },
+  {
+   "id": "b8b34091d667",
+   "title": "الأكاديمية العسكرية المصرية ووزارة الاتصالات تنظمان الملتقى التوظيفى الأول لمبادرة الرواد الرقميون",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxPVk8tbUdnMk5lVnRLU2JvS05scEwwbDJIWVlNZkdoQ2h4cW5CVEd1ZHRkZ3g2UHVlN2M0Z3FvcGI5X2VtNzlVS1NIdGpnTnhzTG9KRnVielE5WTRpOFB6bmpyaHhrVURRYnhET19GRDVVNG5hNVNwQ2FLemlCV2IyZy1CN3FMYllIMGQzZDJqeVdPMnFydWV2dV9CSWtUdy00ODFZWkFCbkdrd05abGp2aFNHblNENjVMTnp4ZEY1dWstbU4yVkRaek5UUW9CY2dxYTZIZVFyeElRVnZtQk1TbjlGX1JWZTlRSGdyV1NJTWxsX2Eyb1MwcjBnYVB1MGdGd2tLVnlaWklYeHRRVDRDdC1QdS1SeTdCSFgwSkRBZFhPYi1rblZZR3lJSTJuNjNyNGxvbDJyVE1mYWM5MFdadjhBSGx3MlIxRXpv?oc=5",
+   "source": "إقرأ نيوز",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1311a359c89f",
+   "title": "100 Realistic Sky Photo Overlays",
+   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
+  },
+  {
+   "id": "064a6b837d71",
+   "title": "Coolmuster Mobile Transfer 5.0.37",
+   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:39:01.352Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "eec433a3431e",
@@ -194,30 +290,6 @@
    "summary": ""
   },
   {
-   "id": "0b9df74bcf23",
-   "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
-   "link": "https://www.opportunitiesforafricans.com/the-national-geographic-society-the-nature-conservancy-marine-and-community-conservation-externship-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
-  },
-  {
-   "id": "aeac9532993e",
-   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
-   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
-  },
-  {
    "id": "90b2980d9e01",
    "title": "RSF Berlin Fellowship Program 2027 in Germany | Fully Funded",
    "link": "https://www.opportunitiescircle.com/rsf-berlin-fellowship-program/",
@@ -230,90 +302,6 @@
    "summary": "RSF Berlin Fellowship Program 2027 in Germany is a unique opportunity for reporters worldwide. Reporters Without Borders Germany is accepting applications for its Berlin Fellowship Program 2027 for Digital Security for Journalists, which ca…"
   },
   {
-   "id": "96430b6699ec",
-   "title": "Top 20+ Scholarships in Sweden for International Students",
-   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-23",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
-  },
-  {
-   "id": "8b4caeed996c",
-   "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
-   "link": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
-  },
-  {
-   "id": "ece97966124c",
-   "title": "Politecnico di Milano Merit-Based International Scholarships",
-   "link": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
-  },
-  {
-   "id": "99c3ae90795a",
-   "title": "The 2026 AWS Certified Cloud Practitioner & Architect Certification Bundle (94% discount)",
-   "link": "https://sharewareonsale.com/s/the-2025-aws-certified-cloud-practitioner-architect-certification-bundle-94-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 2,
-   "summary": "Upgrade Your IT Skills with 7 Courses on Essential AWS Certifications: Cloud, Big Data, ECS & More DescriptionLearning AWS VPC would be your stepping stone into an AWS career. A good understanding of the VPC and its components is a MUST goi…"
-  },
-  {
-   "id": "4a45141ae877",
-   "title": "The 2026 Graphic Design for Beginners Bundle (93% discount)",
-   "link": "https://sharewareonsale.com/s/the-2025-graphic-design-for-beginners-bundle-93-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 2,
-   "summary": "Kick Off Your Graphic Design Career with 4 Courses on the Industry Basics, Adobe Illustrator, Visual AI Art Tools & iMovie Filmmaking DescriptionStart Your Own Graphic Design Business and Lead It to Success Transform your graphic design tal…"
-  },
-  {
-   "id": "fa19b2facf3d",
-   "title": "The Mastering Mathematics Training Prep Bundle (70% discount)",
-   "link": "https://sharewareonsale.com/s/the-mastering-mathematics-training-prep-bundle-98-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 2,
-   "summary": "Train with 96 Hours of Essential Math Content and Its Applications from Highly-Rated Instructors DescriptionFully equip yourself with the art of applied machine learning using MATLAB. This course is also for you if you want to apply the mos…"
-  },
-  {
-   "id": "df9ebbe521ca",
-   "title": "Attain Valuable Technical Expertise with 40 Hours of Content on AWS Principles, Technical & More! (75% discount)",
-   "link": "https://sharewareonsale.com/s/the-2021-amazon-web-services-certification-training-bundle-97-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 2,
-   "summary": "With 40 Hours of Content on DescriptionIn this AWS training course, you will be introduced to the fundamentals of Amazon Web Services or AWS cloud platform and ensure that you are fully proficient in identifying AWS terminologies, concepts,…"
-  },
-  {
    "id": "1cd72b2043c2",
    "title": "TranscribeIt: Audio & Video to Text Transcriber 1.3.0",
    "link": "https://www.giveawayoftheday.com/transcribeit-audio-video-to-text-transcriber/",
@@ -324,18 +312,6 @@
    "tag": "Software",
    "score": 2,
    "summary": "TranscribeIt turns your audio and video recordings into accurate, editable text right on your own PC - no uploads, no cloud, no monthly subscription. Just drop in meetings, interviews, lectures, webinars, podcasts, voice notes or any MP3, W…"
-  },
-  {
-   "id": "c756642989b1",
-   "title": "Who Gets Remembered in Art History? New Free Online Course Explores Women Who Shaped Indonesian Art",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHlkcWEwTkdkNDJtQ2gwQ1pBbFdZUHpBbFpxZURrODNGZDdVMnFSbi1CMmo5UEM5dXFHZmd2bkpOMmRjYzFhbGxVb0ZCZWtWeFFJcnMtMnhPU1FsQ0s3QUN6WldhV1VOT0FaRUZPMk5UQlhOdlByVkNWZmR3Y1E4Ql8xYndBcmdaQVQ0ejhQeDZUUFJMRFRJNGNHQTRiQ3RrUEZnS1QySUlyemgzMWcyX1JLbVNocVREVVIxdkdvZ3NtelU?oc=5",
-   "source": "Hyperallergic",
-   "date": "2026-11-17",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
   },
   {
    "id": "1a866081038c",
@@ -542,90 +518,6 @@
    "summary": ""
   },
   {
-   "id": "6a431e33c0d1",
-   "title": "Microsoft Windows 11 Pro (94% discount)",
-   "link": "https://sharewareonsale.com/s/microsoft-windows-11-pro-69-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Microsoft-Verified Partner! Upgrade Your Windows OS and Enjoy Enhanced UI, Better Multitasking, and Improved Security DescriptionPlease check all system requirements before purchasing. Check your computer compatibility with Windows 11 with …"
-  },
-  {
-   "id": "41e720456795",
-   "title": "Microsoft Windows 11 Home (92% discount)",
-   "link": "https://sharewareonsale.com/s/microsoft-windows-11-home-92-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Microsoft-Verified Partner! Upgrade Your Windows OS & Enjoy Enhanced UI, Better Multitasking, and Improved Security DescriptionPlease check all system requirements before purchasing. Check your computer compatibility with Windows 11 with th…"
-  },
-  {
-   "id": "771fdaafe91b",
-   "title": "Microsoft Office Home & Business for Mac 2021: Lifetime License (54% discount)",
-   "link": "https://sharewareonsale.com/s/microsoft-office-home-business-for-mac-2021-lifetime-license-72-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Say hello to a lifetime of productivity! Secure all the MS Office 2021 apps with just one smart purchase from a Microsoft-verified partner. DescriptionClassic Office for Mac—Word, Excel, Outlook & More Microsoft Office Home & Business 2021 …"
-  },
-  {
-   "id": "6ccc5903f507",
-   "title": "VPN.asia: 10-Year Subscription (92% discount)",
-   "link": "https://sharewareonsale.com/s/vpn-asia-10-year-subscription-92-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "This Reliable VPN Offers You Unrestricted Online Access Worldwide, Military-Grade Security & More DescriptionNOTE: This plan is only available to NEW users With a single click, you can protect yourself and free yourself while surfing the we…"
-  },
-  {
-   "id": "493f07faf4ca",
-   "title": "iOS UX & UI Design Course (75% discount)",
-   "link": "https://sharewareonsale.com/s/ios-ux-ui-design-course-80-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Learn How to Make Your Apps User-Friendly & Prototype Your Own Project DescriptionUser Experience (UX) and User Interface (UI) design are two very different fields that work toward the same goal: create a functional product that’s a breeze …"
-  },
-  {
-   "id": "c48549d272f9",
-   "title": "HotSpot Shield VPN Premium: 3-Yr Subscription (80% discount)",
-   "link": "https://sharewareonsale.com/s/hotspot-shield-vpn-premium-3-yr-subscription-80-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "This VPN Provides You Access to Sites & Streaming Content Over 115+ Locations All Around the World DescriptionNOTE: This is available to new users ONLY. Hotspot Shield is the #1 VPN for speed and security. Hotspot Shield helps keep you safe…"
-  },
-  {
-   "id": "c7d6726e407f",
-   "title": "The All-in-One Ethical Hacking Course Bundle (93% discount)",
-   "link": "https://sharewareonsale.com/s/the-2025-all-in-one-ethical-hacking-course-bundle-93-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Start Your Cybersecurity Career with 18 Courses on Ethical Hacking Fundamentals, Penetration Testing TryHackMe, Hack the Box, Linux, Metasploit & More DescriptionMaster Network Discovery with Nmap In this course, you’ll dive deep into using…"
-  },
-  {
    "id": "ac8db110af60",
    "title": "VidiFab Streaming Video Downloader 2.5.1 for Win",
    "link": "https://www.giveawayoftheday.com/vidifab-streaming-video-downloader-2-5-1-for-win/",
@@ -648,30 +540,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "Tipard DVD Creator is a Blu-ray and DVD burning program to create any video and audio into a Blu-ray or DVD/folder/ISO file. It supports many popular and rare video formats. You can also edit your video, such clipping, cropping, upscaling, …"
-  },
-  {
-   "id": "1311a359c89f",
-   "title": "100 Realistic Sky Photo Overlays",
-   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-21",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
-  },
-  {
-   "id": "064a6b837d71",
-   "title": "Coolmuster Mobile Transfer 5.0.37",
-   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "753a74951eea",
