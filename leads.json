@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:18:52.359Z",
+ "updated": "2026-11-30T01:23:05.966Z",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -18,8 +18,8 @@
   },
   {
    "name": "Opportunities Circle",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 415"
   },
   {
    "name": "After School Africa",
@@ -74,7 +74,7 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
@@ -104,7 +104,7 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0
+   "added": 4
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
@@ -140,7 +140,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
+   "foundAt": "2026-11-30T01:23:05.966Z",
    "tag": "Job",
    "score": 2,
    "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
@@ -152,7 +152,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-11-27",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
+   "foundAt": "2026-11-30T01:23:05.966Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
@@ -164,7 +164,7 @@
    "source": "Scholars4Dev",
    "date": "2026-11-23",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
+   "foundAt": "2026-11-30T01:23:05.966Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
@@ -176,7 +176,7 @@
    "source": "Scholars4Dev",
    "date": "2026-11-16",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
+   "foundAt": "2026-11-30T01:23:05.966Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
@@ -188,10 +188,82 @@
    "source": "Scholars4Dev",
    "date": "2026-11-16",
    "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
+   "foundAt": "2026-11-30T01:23:05.966Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
+  },
+  {
+   "id": "13d74c891b4e",
+   "title": "منح حق إدارة محطة ركاب ميناء الإسكندرية لتحالف تركي مصري",
+   "link": "https://news.google.com/rss/articles/CBMizgNBVV95cUxNNmtZLWE4dm1BMUV4QWFSeUZ6Z3RhdEhkUzNsMDNaSHd5WWlDR0VxSzlGMlFxeUh1dE1nVFlhci1VdHl5UHU4UVh2UzVVMFFpdVQySHM3NldQUGtoamRObGs5d2JCcVV2S0hwQTVJZ1FCcnJOR05FTDN3dUJSOUMteGNBVkgyNlRTQUJqdXJDME9kdDB3TjU5LUpTamlOT1ZTbjhXS2MtNXhiX0ttNE9OTFJaQnBwY3R3N1c2MXhSWXlkcmlKSHZuUWVCNGdRaFE0NW9GNklRa0E0bERQcFRYVmJnelZfNEU4WHo4SllhQzNLTzVCcTlxX3RaOURWZjBaOFJvNHotLTZQc2RWbFRsN2FTMENtN3hWR0lCSEd0VF8taXk5X09ocGdrOHBBcG5xVmhIQk01VUdwOFZmMGpCWkJ5OGhfNFFDcHQ2dmJucy05dk1ibE9HUExBYlhLMzF1N1R5YXpJd0hyVWxBamItNjRGdDNNSm45RnhVaWdKWURySmpfS0NEZzJ3YUo4X3VvNDI0OHAtMjI4Y3d0VWJBdUpLdWFBbmFnZC1jSzBRbldQX0FBZkZVZ18ta3ZFc19CUUVldTRQcU9ITkoyQ0HSAdMDQVVfeXFMT2c3a2t6aVc1cjdrYmYtaXJUamhEbHYxVDY2M3FEV2d4Q0cyYmlBb1F1RndFdmticGVibmhPVVdsQUV4NXZtVTV6TUFVOV9DcWcyWXdLT3dwN3R5UFBlY0tmYU9aMjFwWTFxakhPNFozMmM5NGhRdGRBdnNSR2NITGRlZGVvVFBubHlFZnJfVndacTU3anQ5VjRJWU5qUWlrTFVWU3lNeEJSd3FOeEIzeGtMVUpJX3R4SGM5eGltcVRpTU5VWF9ER2pqUE9vTW5SVEpWbi1PVE12M2Jzd2FycFZqVGo5aFdxT2FScV9HNmJfSFpnOC0yRU9jcl9fZmNJc0oyOWhTWDNHTy1MUmEwOGZRbWVVcG9yTGxEdGlmdWFfY25YVFhyQ1IzWnFjOTNhSDMxXzkwTjVlNDkyZGV3ZDYtWkFoWGFVbXlJc2R6Rlg0TVVzNWR0bHVOTHNVdFdYMUhHMkxET2J1MXUyWXE1eGJjNGRoOThseUpMNWhEeGpQd19TalhGRkZIUGdBSno5VEFWTVlfZjlkWXBWZzNHRlJZWEhtOUdGRk1rOEd6YmtUSFZhRkVGeG0yWFV3cElWc1VLR1V0cDJPZEUyN3JtWFo3MWM?oc=5",
+   "source": "العربي الجديد",
+   "date": "2026-11-26",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:23:05.966Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "7cac30e599a4",
+   "title": "البنك المركزي المصري يشترط موافقته المسبقة على منح وتجديد التسهيلات الائتمانية للشركات التي تتجاوز مليار جنيه",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPUTNzZDB2elZkdDlfZnFWN0JGMnFEYWJUY0dEbGJaQ0hYenBHZy04UVhjdlNMRmVOaDRXMk1qZkpxbGFMRjg5ZnIyYnp5MEZaZElYYVRYQ2lVRHo0V0ZMNlM1dy01RGpQRVE0bDJiNnMwSTFRNnBuRFhtUUNuNDVKR3VBNUJwSm5CWFFta1I2eVZJc0ZHR3ZjTkJiMzBRLW9OZk1ja28ya3ZLY0Y3Q0EyNk4zeUd1SUtRbzRVb1NBYXFRODBGWklLeDNaOUZTbHFNVEhNQi1GRWJMREcwYnlXamFrX09PZklJcWlPb1FFZ3dUcEdUX1A1YWlTSjFQMkRULVFrcVZmUGI3WjFsSGhKX0xSWXd3NkdwaHhRcGdObnB4bVIwa20zbXhRMmR5N0J4XzVPUHc1VVdaS0UxM0U2YQ?oc=5",
+   "source": "موقع متناهي",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:23:05.966Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "ac47822138d1",
+   "title": "رفض مصري لمقترح حوثي بشأن باب المندب.. القاهرة ترفض منح المليشيا اعترافاً ضمنياً",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5jdkFvbjMwX3FiVVB1aDQ5ai01YTdsbVlBX3pycmk5VXlDRlViQjFKN29BOFpGc293VXFpQVVHWFZNVWpWTTJiSW05SVIyMDA?oc=5",
+   "source": "الساحل الغربي",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:23:05.966Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "90e37a782329",
+   "title": "منح دراسية وخدمات متنوعة.. تفاصيل تدشين الجمعية الاقتصادية المصرية",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WTG5YeHhPTFctNzlJWkRuV1IxaWgwY2lxN3hHcG9wbEdXNFBGdGF0endZejFwNEV5Ul9mUUNDR2VKY1FadVMwZ1BBa3E0S0FLRlFaQVo1OEpEdGlT?oc=5",
+   "source": "الوطن",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:23:05.966Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1311a359c89f",
+   "title": "100 Realistic Sky Photo Overlays",
+   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:23:05.966Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
+  },
+  {
+   "id": "064a6b837d71",
+   "title": "Coolmuster Mobile Transfer 5.0.37",
+   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T01:23:05.966Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "cf4925068907",
@@ -204,30 +276,6 @@
    "tag": "Course",
    "score": 2,
    "summary": ""
-  },
-  {
-   "id": "1311a359c89f",
-   "title": "100 Realistic Sky Photo Overlays",
-   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-21",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
-  },
-  {
-   "id": "064a6b837d71",
-   "title": "Coolmuster Mobile Transfer 5.0.37",
-   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:18:52.359Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "d5343c023c6f",
