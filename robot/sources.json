@@ -48,7 +48,7 @@
       "kind": "remotive",
       "tag": "Job",
       "min": 1,
-      "must": "data|analyst|analytics|business intelligence|bi developer|power bi|tableau|sql|supply chain|logistics|procurement|operations|planning|planner|sap|inventory|demand|reporting",
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
       "locations": "worldwide|anywhere|emea|africa|egypt|mena|middle east"
     },
     {
@@ -57,7 +57,7 @@
       "kind": "remotive",
       "tag": "Job",
       "min": 1,
-      "must": "data|analyst|analytics|business intelligence|bi developer|power bi|tableau|sql|supply chain|logistics|procurement|operations|planning|planner|sap|inventory|demand|reporting",
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
       "locations": "worldwide|anywhere|emea|africa|egypt|mena|middle east"
     },
     {
@@ -65,7 +65,7 @@
       "url": "https://weworkremotely.com/remote-jobs.rss",
       "tag": "Job",
       "min": 1,
-      "must": "data|analyst|analytics|business intelligence|bi developer|power bi|tableau|sql|supply chain|logistics|procurement|operations|planning|planner|sap|inventory|demand|reporting"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
     }
   ],
   "searches": [

@@ -34,7 +34,7 @@ const WANT = [
   /data (analy|scien)|analytics|power bi|tableau|\bsql\b|python/i, /supply chain|logistics|procurement|\bsap\b/i,
   /engineering|materials/i, /photograph|film|video|documentar/i, /e-?commerce|online (store|shop)|entrepreneur|startup|small business|sme/i,
   /kostenlos|gratis|gratuit|deutschkurs|corso|sprachkurs|kairo/i,
-  /\bremote\b|work from home|freelanc|\bjob\b|hiring|analyst|\bengineer\b/i, /egypt|egyptian|cairo|alexandria|africa|mena|arab/i,
+  /\bremote\b|work from home|freelanc|hiring|analyst/i, /egypt|egyptian|cairo|alexandria|africa|mena|arab/i,
   /مجان/, /(?:^|[\s«"(])(?:منحة|منح|المنحة|المنح)(?=[\s»"),.:،]|$)/, /تدريب|دورة|شهادة|ورشة/, /مسابقة|جائزة/, /مبادرة/, /التسجيل|التقديم/, /مصر|المصري|القاهرة|الإسكندرية/,
 ];
 // Items that are clearly for somewhere else, for someone else, or not an offer are dropped.
@@ -49,20 +49,20 @@ const SKIP = [
   /\b(us|usa|u\.s\.|united states|canada|uk|eu) (only|based only)\b|must (be|reside|live) in the (us|united states|uk)|\bus citizens?\b|security clearance/i,
 ];
 // News headlines about results or funding rounds aren't open offers.
-const SKIP_NEWS = /\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|يفوز|فاز|تتويج/i;
+const SKIP_NEWS = /job cuts|layoffs?|scheduling software|compare top|\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|يفوز|فاز|تتويج/i;
 const SKIP_SOURCES = /vietnam\.vn|voi\.id/i;
 // A title that names another country, and nothing broader, is probably not open to you.
 const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;
 const OPEN = /egypt|(?<!south )africa|worldwide|all countries|developing countries|mena|arab|مصر/i;
 const TAGS = [
-  ['Language', /german|italian|goethe|deutsch|italiano|ألماني|إيطالي|الألمانية|الإيطالية/i],
+  ['Language', /\b(german|italian) (course|language|class|lessons)|goethe|deutsch|italiano|sprachkurs|ألماني|إيطالي|الألمانية|الإيطالية/i],
   ['Software', /giveaway of the day|sharewareonsale|100% (off|discount)|full version|\blicen[cs]e\b/i],
   ['Scholarship', /scholarship|fellowship|master'?s|\bphd\b|منح/i],
   ['Course', /course|training|certific|bootcamp|academy|learn|voucher|تدريب|دورة|شهادة|ورشة/i],
   ['Contest', /competition|contest|award|prize|challenge|hackathon|مسابقة|جائزة/i],
   ['Grant', /grant|funding|accelerator|incubat|startup|entrepreneur|small business|sme|تمويل|رواد/i],
   ['Event', /festival|exhibition|\bfair\b|conference|summit|museum|concert|مهرجان|معرض|متحف/i],
-  ['Job', /\bremote\b|\bjob\b|internship|hiring|freelanc|وظ/i],
+  ['Job', /\bremote (job|role|position)|hiring|internship|vacanc|freelanc|وظائف|وظيفة/i],
   ['Giveaway', /giveaway|free game/i],
 ];
 
@@ -99,13 +99,13 @@ function parseRemotive(json, locations) {
 
 async function get(url) {
   try { return await get1(url); }
-  catch (e) { if (/HTTP (403|429|5\d\d)|abort|fetch failed/i.test(String(e.message || e))) { await new Promise(r => setTimeout(r, 4000)); return await get1(url); } throw e; }
+  catch (e) { const m = String(e.message || e); if (/HTTP (403|406|415|429|5\d\d)|abort|fetch failed/i.test(m)) { await new Promise(r => setTimeout(r, 4000)); return await get1(url, /HTTP 41[5]|HTTP 406/.test(m) ? '*/*' : undefined); } throw e; }
 }
-async function get1(url) {
+async function get1(url, accept) {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), 20000);
   try {
-    const r = await fetch(url, { signal: ctl.signal, headers: { 'user-agent': 'Mozilla/5.0 (compatible; FreebiesScoutLeads/1.0; personal use)', accept: 'application/rss+xml, application/xml, text/xml, */*' } });
+    const r = await fetch(url, { signal: ctl.signal, headers: { 'user-agent': 'Mozilla/5.0 (compatible; FreebiesScoutLeads/1.0; personal use)', accept: accept || 'application/rss+xml, application/xml, text/xml, */*' } });
     if (!r.ok) throw new Error('HTTP ' + r.status);
     return await r.text();
   } finally { clearTimeout(t); }
@@ -148,7 +148,7 @@ let old = { leads: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 // Old leads are re-checked against today's rules, so tightening a filter also cleans the list.
 const bySource = new Map(SOURCES.filter(s => !s.news).map(s => [s.name, s]));
-const byId = new Map((old.leads || []).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).map(l => [l.id, l]));
+const byId = new Map((old.leads || []).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).map(l => { const s = bySource.get(l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; return [l.id, l]; }));
 const seenTitles = new Set([...byId.values()].map(l => key(l.title)));
 const report = [];
 
