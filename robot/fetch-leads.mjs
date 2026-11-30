@@ -87,6 +87,10 @@ function parseFeed(xml) {
 }
 
 async function get(url) {
+  try { return await get1(url); }
+  catch (e) { if (/HTTP (403|429|5\d\d)|abort|fetch failed/i.test(String(e.message || e))) { await new Promise(r => setTimeout(r, 4000)); return await get1(url); } throw e; }
+}
+async function get1(url) {
   const ctl = new AbortController();
   const t = setTimeout(() => ctl.abort(), 20000);
   try {

@@ -1,5 +1,5 @@
 // Freebies Scout service worker: keeps the app working offline.
-const V = 'freebies-scout-2026-11-30b';
+const V = 'freebies-scout-2026-11-30c';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', e => {

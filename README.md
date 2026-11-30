@@ -25,6 +25,18 @@ You need a free GitHub account. Do this on your PC in Chrome.
 From now on the robot runs every morning at about 05:23 Cairo time (GitHub sometimes starts it a little late).
 New finds appear in the app's **New leads** tab. Tap **Save** to add one to your freebies, or **Dismiss** to hide it.
 
+## Morning message on Telegram (optional, 5 minutes)
+
+Every morning at about 05:23 Cairo time you get one message: what's due this week, the best new leads, and free PC games. On Fridays it reminds you to review your weekly focus.
+
+1. In Telegram, open **@BotFather**, send `/newbot`, and pick any name. It replies with a **token** (a long code). Treat it like a password.
+2. Open your new bot and press **Start**.
+3. In this repository, go to **Settings → Secrets and variables → Actions → New repository secret**. Name it `TELEGRAM_BOT_TOKEN` and paste the token.
+4. Go to **Actions → Daily leads → Run workflow**. Your first message arrives within a minute.
+5. Open that run's **Morning message on Telegram** step. It shows your chat id. Save it as a second secret named `TELEGRAM_CHAT_ID`, so the bot never loses track of you.
+
+The message covers the built-in deadlines and Claude's checked ones. Deadlines you add yourself in the app stay on your device, so they aren't included.
+
 ## How the app stays up to date
 
 | What | How often | Needs Claude? |
@@ -45,6 +57,8 @@ so open each one and confirm it's free and open to you before you act.
 - **Reminders:** in **Deadlines**, tap **Add all upcoming to calendar**. Your calendar app then reminds you even when this app is closed.
 - **If the robot stops:** GitHub pauses scheduled robots in repositories that have had no activity for 60 days, and emails you when it does. Go to **Actions → Daily leads → Enable workflow**.
 - **To change where the robot looks,** edit `robot/sources.json` on GitHub (add an RSS feed or a Google News search), then commit. The app's **More** tab shows which sources answered on the last run.
+- **Weekly focus:** tap ☆ on up to 3 freebies to finish this week. They sit at the top of **Today**. On Sunday the app logs how you did, and anything unfinished carries over.
+- **Achievements:** when you claim a course or certificate, the app asks for the certificate link. **More → Achievements** turns them into a list you can paste into LinkedIn or your CV.
 - **Save links from anywhere:** in the installed phone app, use any app's **Share** button and pick **Freebies Scout**. The link opens as a new freebie, ready to save.
 - **To install a newer version of the app,** upload the new `index.html` over the old one. Your progress is kept.
 
@@ -71,6 +85,7 @@ No GitHub connection? Ask any AI for a CSV in the format described in `SCOUT.md`
 | `robot/sources.json` | The list of feeds and searches the robot checks |
 | `robot/fetch-leads.mjs` | The robot: reads the sources and keeps the relevant items |
 | `robot/list-names.mjs` | Lists everything already in the app, to avoid duplicates |
+| `robot/telegram.mjs` | Sends the morning message (only if you add the Telegram secrets) |
 | `.github/workflows/leads.yml` | Tells GitHub to run the robot daily and publish the app |
 
 Game giveaway data comes from GamerPower.com. News leads come from Google News searches and public opportunity sites.

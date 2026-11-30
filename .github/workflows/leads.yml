@@ -12,33 +12,52 @@ permissions:
   pages: write
   id-token: write
 
-concurrency:
-  group: leads-and-site
-  cancel-in-progress: false
-
 jobs:
-  run:
+  leads:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
-    timeout-minutes: 15
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+    timeout-minutes: 10
+    concurrency:
+      group: robot
+      cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
       - name: Collect leads
-        if: github.event_name != 'push'
         run: node robot/fetch-leads.mjs
       - name: Save leads.json
-        if: github.event_name != 'push'
         run: |
           git config user.name "leads-robot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add leads.json
           git diff --cached --quiet || git commit -m "Daily leads $(date -u +%F)"
+          git pull --rebase --quiet origin main
           git push
+      - name: Morning message on Telegram
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robot/telegram.mjs
+
+  deploy:
+    needs: leads
+    if: always() && (needs.leads.result == 'success' || needs.leads.result == 'skipped')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: pages
+      cancel-in-progress: true
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

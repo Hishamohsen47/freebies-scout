@@ -139,7 +139,7 @@ textarea{min-height:84px;resize:vertical;line-height:1.45}
 .row{display:flex;flex-wrap:wrap;gap:8px}
 /* list view + compact rows */
 .list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
-.lr{display:grid;grid-template-columns:10px minmax(0,1fr) auto auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
+.lr{display:grid;grid-template-columns:10px minmax(0,1fr) auto auto auto;gap:12px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line)}
 .lr.skip{opacity:.6}
 .dot{width:10px;height:10px;border-radius:50%;background:var(--paper);border:1px solid #17181c40}
 .f-T .dot{background:#ffcc29}.f-U .dot{background:#a8d8ff}.f-X .dot{background:#ffd3cc}
@@ -149,6 +149,20 @@ textarea{min-height:84px;resize:vertical;line-height:1.45}
 .sts{min-height:40px;width:auto;padding:4px 30px 4px 10px;font-size:15px;font-weight:600}
 .sts.s-Claimed{background:#1f7a3d;color:#fff;border-color:transparent}
 .sts.s-In{background:#ffcc29;color:#17181c;border-color:transparent}
+/* focus + achievements */
+.star{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--mute);font-size:20px;line-height:1;cursor:pointer}
+.star[aria-pressed=true]{background:#ffcc29;border-color:#ffcc29;color:#17181c}
+.mb{display:flex;gap:6px;align-items:center}
+.tc.focus{border:2px solid #ffcc29;background:linear-gradient(180deg,color-mix(in srgb,#ffcc29 14%,var(--card)),var(--card) 60%)}
+.hist{display:flex;gap:6px;flex-wrap:wrap;margin:6px 0 8px}
+.hist span{font:600 13px var(--text);padding:2px 8px;border-radius:999px;background:var(--soft);border:1px solid var(--line)}
+.hist span.full{background:#1f7a3d;color:#fff;border-color:transparent}
+.ach{list-style:none;margin:0 0 12px;padding:0;max-height:320px;overflow:auto}
+.ach li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;align-items:center;padding:8px 0;border-bottom:1px dotted var(--line)}
+.ach b{font:700 17px/1.2 var(--cond);color:var(--ink)}
+.ach span{display:block;font-size:13px}
+.proofbox{border:1px solid var(--line);border-radius:12px;padding:4px 12px 12px}
+.proofbox>summary{cursor:pointer;font-weight:600;padding:8px 0}
 /* today */
 .hello{font:700 28px/1.15 var(--cond);margin:0 0 4px}
 .hello+p{margin:0 0 18px;color:var(--mute)}
@@ -242,7 +256,7 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
   .filters .chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
   .tick{--stub:64px}.ev{grid-template-columns:62px minmax(0,1fr)}.ev .tags{grid-column:2;justify-content:flex-start}.day b{font-size:36px}
   .le{grid-template-columns:minmax(0,1fr)}.stat b{font-size:34px}.ld{grid-template-columns:minmax(0,1fr)}.ld .ab{justify-content:flex-start}.two,.three{grid-template-columns:1fr}
-  .lr{grid-template-columns:10px minmax(0,1fr) auto;gap:10px}.lr .ext{display:none}
+  .lr{grid-template-columns:10px minmax(0,1fr) auto auto;gap:8px}.lr .ext{display:none}
 }
 </style>
 </head>
@@ -322,6 +336,12 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
           <p>Follow your device, or pick light or dark.</p>
           <div class="seg2" role="group" aria-label="Theme"><button type="button" data-theme-set="auto">Auto</button><button type="button" data-theme-set="light">Light</button><button type="button" data-theme-set="dark">Dark</button></div>
         </div>
+        <div class="panel" id="ach-panel">
+          <h3>Achievements for your CV</h3>
+          <p id="ach-sum">Courses, certificates and wins you've claimed, ready for LinkedIn or your CV.</p>
+          <ul class="ach" id="ach-list"></ul>
+          <div class="row"><button type="button" class="btn" id="ach-copy">Copy for LinkedIn / CV</button><button type="button" class="btn o" id="ach-csv">Download (.csv)</button></div>
+        </div>
         <div class="panel">
           <h3>Back up your progress</h3>
           <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. The same file moves your progress between your phone and PC. <span id="lastbk"></span></p>
@@ -386,11 +406,26 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
     <label class="fld">When / deadline<input name="when" maxlength="300"></label>
     <label class="fld">Link<input name="link" inputmode="url" maxlength="1000" placeholder="https://…"><small>A web address, or leave as it is.</small></label>
     <label class="fld">Your note<textarea name="note" maxlength="2000" placeholder="Anything to remember: login, next step, results…"></textarea></label>
+    <details class="proofbox" id="fi-proof"><summary>Achievement for your CV</summary>
+      <label class="fld">Certificate or proof link<input name="purl" inputmode="url" maxlength="1000" placeholder="https://…"></label>
+      <div class="two"><label class="fld">Completed on<input type="date" name="pdate"></label><label class="fld">How it reads on your CV<input name="pnote" maxlength="200" placeholder="e.g. Microsoft PL-300: Power BI Data Analyst"></label></div>
+    </details>
     <p class="err" id="fi-err" hidden></p>
     <div class="dact"><div><button type="button" class="btn d" id="fi-del">Delete</button><button type="button" class="btn o" id="fi-dl">+ Deadline</button></div><div><button type="button" class="btn o" data-close>Cancel</button><button type="submit" class="btn">Save</button></div></div>
   </form>
 </dialog>
 <datalist id="cats"></datalist>
+
+<dialog id="dlg-proof" aria-labelledby="dp-title">
+  <form id="fp" novalidate>
+    <h2 id="dp-title">Claimed! Add it to your achievements?</h2>
+    <p class="muted" id="dp-name" style="margin:0"></p>
+    <label class="fld">Certificate or proof link<input name="purl" inputmode="url" maxlength="1000" placeholder="https://… (Credly, Coursera, Microsoft Learn…)"><small>Optional. Paste the share link of your certificate or badge.</small></label>
+    <div class="two"><label class="fld">Completed on<input type="date" name="pdate"></label><label class="fld">How it reads on your CV<input name="pnote" maxlength="200"></label></div>
+    <p class="err" id="fp-err" hidden></p>
+    <div class="dact"><button type="button" class="btn d" id="fp-undo">Undo claim</button><div><button type="button" class="btn o" id="fp-skip">Skip</button><button type="submit" class="btn">Save</button></div></div>
+  </form>
+</dialog>
 
 <dialog id="dlg-dl" aria-labelledby="dd-title">
   <form id="fd" novalidate>
@@ -471,7 +506,7 @@ const UIK=['cat','sort','fit','st','add','lv','hide','gws','theme','lsort'];
 function seedItems(){return DATA.catalog.map(r=>({name:r[0],cat:r[1],what:r[2],catch:r[3],fit:r[4],when:r[5],status:ST[r[6]]||'To do',link:r[7],added:ADD[r[8]]||'Original',on:r[9]||BASE}))}
 function seedDls(){return DATA.deadlines.map(r=>({date:r[0],start:r[1],end:r[2],when:r[3],what:r[4],todo:r[5],conf:r[6]}))}
 function uid(base,taken){const s=slug(base);let id=s,i=2;while(taken.has(id))id=s+'-'+i++;taken.add(id);return id}
-function blank(){return{v:2,seed:'',items:[],deadlines:[],deleted:{items:[],deadlines:[]},dismissed:[],ui:{},lastBackup:'',leadsSeen:'',scoutApplied:'',scoutNew:[],lastVisit:''}}
+function blank(){return{v:2,seed:'',items:[],deadlines:[],deleted:{items:[],deadlines:[]},dismissed:[],ui:{},lastBackup:'',leadsSeen:'',scoutApplied:'',scoutNew:[],lastVisit:'',focus:{start:'',ids:[]},focusLog:[]}}
 function fresh(){S=blank();mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}
 function mergeItems(list){
   let add=0,upd=0;const ids=[];const by=new Map(S.items.map(x=>[norm(x.name),x])),del=new Set(S.deleted.items),taken=new Set(S.items.map(x=>x.id));
@@ -493,7 +528,7 @@ function mergeDls(list){
   return{add,upd}}
 function valid(s){return s&&typeof s==='object'&&Array.isArray(s.items)&&Array.isArray(s.deadlines)}
 function adopt(s){const b=blank();S=Object.assign(b,s);S.deleted=Object.assign({items:[],deadlines:[]},s.deleted||{});
-  for(const k of['dismissed','scoutNew'])if(!Array.isArray(S[k]))S[k]=[];if(!S.ui||typeof S.ui!=='object')S.ui={};
+  for(const k of['dismissed','scoutNew','focusLog'])if(!Array.isArray(S[k]))S[k]=[];if(!S.focus||typeof S.focus!=='object'||!Array.isArray(S.focus.ids))S.focus={start:'',ids:[]};if(!S.ui||typeof S.ui!=='object')S.ui={};
   const ti=new Set(),td=new Set();
   S.items=S.items.filter(x=>x&&str(x.name)).map(x=>Object.assign({cat:'Other',what:'',catch:'',fit:'U',when:'',link:'',added:'Imported',on:BASE,status:'To do',note:'',edited:false,custom:false},x));
   for(const x of S.items){if(!FIT[x.fit])x.fit='U';if(!STS.includes(x.status))x.status='To do';if(!str(x.id)||ti.has(x.id))x.id=uid(x.name,ti);else ti.add(x.id)}
@@ -506,7 +541,7 @@ function load(){
   if(!S){fresh();}
   else if(str(S.seed)<DATA.version){const a=mergeItems(seedItems()),b=mergeDls(seedDls());S.seed=DATA.version;if(a.add+b.add)flash=`This version added ${a.add} freebies and ${b.add} deadlines to your list.`}
   for(const k of UIK)if(k in S.ui&&typeof S.ui[k]===typeof ui[k])ui[k]=S.ui[k];
-  prevVisit=S.lastVisit||'';S.lastVisit=new Date().toISOString();save();
+  prevVisit=S.lastVisit||'';S.lastVisit=new Date().toISOString();rollFocus();save();
 }
 function save(){if(!canSave)return false;try{localStorage.setItem(KEY,JSON.stringify(S));return true}catch(e){canSave=false;note('This browser won\'t let the app save. Use Export backup in More to keep your progress.','warn');return false}}
 const saveUI=()=>{for(const k of UIK)S.ui[k]=ui[k];save()};
@@ -534,6 +569,39 @@ function rel(x){const d=dueKey(x);if(!d||x.state==='Passed')return'';const n=day
 function weekList(){return dls.filter(x=>{if(x.state==='Passed')return false;const k=dueKey(x);if(!k)return false;const n=days(TODAY,k);return n>=0&&(x.state==='Open now'?n<=14:n<=7)}).sort((a,b)=>cmp(dueKey(a),dueKey(b)))}
 const stSel=x=>`<select class="sts s-${x.status.split(' ')[0]}" data-sid="${esc(x.id)}" aria-label="Status of ${esc(x.name)}">${STS.map(s=>`<option value="${s}"${x.status===s?' selected':''}>${STL[s]}</option>`).join('')}</select>`;
 
+/* ---------- weekly focus (week runs Sunday to Saturday) ---------- */
+const FOCUS_MAX=3;
+const weekStart=d=>addDays(d,-new Date(utc(d)).getUTCDay());
+const inFocus=id=>S.focus.ids.includes(id);
+function rollFocus(){const ws=weekStart(TODAY);if(S.focus.start===ws)return false;
+  const prev=S.focus;let keep=[];
+  if(prev.start&&prev.ids.length){const its=prev.ids.map(id=>S.items.find(x=>x.id===id)).filter(Boolean);const done=its.filter(x=>x.status==='Claimed').length;
+    S.focusLog.push({start:prev.start,done,total:its.length});S.focusLog=S.focusLog.slice(-26);keep=its.filter(x=>x.status!=='Claimed'&&x.status!=='Skip').map(x=>x.id);
+    if(its.length)flash=`New week. Last week you finished ${done} of ${its.length} focus items${keep.length?`; ${keep.length} carried over`:''}.`}
+  S.focus={start:ws,ids:keep};return true}
+function toggleFocus(id){const x=S.items.find(i=>i.id===id);if(!x)return;
+  if(inFocus(id)){S.focus.ids=S.focus.ids.filter(i=>i!==id);save();renderAll();toast(`Removed from this week's focus.`);return}
+  if(S.focus.ids.length>=FOCUS_MAX){toast(`Your focus is full (${FOCUS_MAX}). Finish or remove one first.`);return}
+  S.focus.ids.push(id);if(x.status==='To do')x.status='In progress';save();renderAll();toast(`Added to this week's focus.`)}
+const doable=x=>(/anytime|self-paced|rolling|always|any time/i.test(x.when)?2:0)-(/tba|watch|next round|next cohort|expected|check (the )?(current|next)|closed|usually/i.test(x.when)?2:0);
+function suggestFocus(){const tops=S.items.map((x,i)=>[x,i]).filter(([x])=>x.fit==='T'&&x.status==='To do').sort((a,b)=>doable(b[0])-doable(a[0])||a[1]-b[1]).map(([x])=>x);
+  const pick=[...S.items.filter(x=>x.status==='In progress'&&x.fit!=='X'),...tops].filter(x=>!inFocus(x.id));
+  for(const x of pick){if(S.focus.ids.length>=FOCUS_MAX)break;S.focus.ids.push(x.id);if(x.status==='To do')x.status='In progress'}save();renderAll()}
+const starBtn=x=>`<button type="button" class="star" data-focus="${esc(x.id)}" aria-pressed="${inFocus(x.id)}" aria-label="${inFocus(x.id)?'Remove from':'Add to'} this week's focus: ${esc(x.name)}" title="This week's focus">${inFocus(x.id)?'★':'☆'}</button>`;
+
+/* ---------- achievements ---------- */
+const LEARN=/course|certif|exam|voucher|supply chain|data tools|marketing|language|engineering|scholar|contest|portfolio|mentorship|egypt programs|remote work|academy|bootcamp|training/i;
+const isLearn=x=>LEARN.test(x.cat+' '+x.name);
+const achList=()=>S.items.filter(x=>x.status==='Claimed'&&(x.proof||isLearn(x))).sort((a,b)=>cmp((b.proof&&b.proof.date)||'',(a.proof&&a.proof.date)||''));
+const monY=d=>isDate(d)?MON[+d.slice(5,7)-1]+' '+d.slice(0,4):'';
+function achText(){const L=achList();if(!L.length)return'';
+  return'Certifications & training\n'+L.map(x=>{const p=x.proof||{};return'• '+(p.note||x.name)+(p.date?' — '+monY(p.date):'')+(p.url?' — '+p.url:'')}).join('\n')}
+let proofId=null,proofOld='';
+function openProof(x,old){proofId=x.id;proofOld=old;const f=$('#fp'),p=x.proof||{};$('#dp-name').textContent=x.name;f.purl.value=p.url||'';f.pdate.value=p.date||TODAY;f.pnote.value=p.note||x.name;$('#fp-err').hidden=true;$('#dlg-proof').showModal()}
+function readProof(f,errEl){const url=f.purl.value.trim(),date=f.pdate.value||'',note=f.pnote.value.trim();
+  if(url&&!urlOK(url)){errEl.textContent='The link should start with https://';errEl.hidden=false;return undefined}
+  return url||note||date?{url,date,note}:null}
+
 /* ---------- header + today ---------- */
 function renderFigs(){
   const it=S.items,top=it.filter(x=>x.fit==='T'&&x.status!=='Skip'&&x.status!=='Claimed').length,open=dls.filter(x=>x.state==='Open now').length,got=it.filter(x=>x.status==='Claimed').length;
@@ -549,7 +617,7 @@ function renderStrip(){
 }
 function greet(){const h=new Date().getHours();return h<5?'Up late':h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
 function ago(iso){const t=Date.parse(iso);if(isNaN(t))return'';const ms=Math.max(0,Date.now()-t);const m=Math.round(ms/6e4);if(m<2)return'just now';if(m<60)return m+' minutes ago';const h=Math.round(m/60);if(h<24)return h+(h===1?' hour ago':' hours ago');const d=Math.round(h/24);return d===1?'yesterday':d+' days ago'}
-const miniItem=(x,extra)=>`<li><div><b dir="auto">${esc(x.name)}</b><span>${esc(x.cat)}${x.when&&x.when!=='—'?' · '+esc(x.when):''}${extra||''}</span></div>${stSel(x)}</li>`;
+const miniItem=(x,extra)=>`<li><div><b dir="auto">${esc(x.name)}</b><span>${esc(x.cat)}${x.when&&x.when!=='—'?' · '+esc(x.when):''}${extra||''}</span></div><div class="mb">${starBtn(x)}${stSel(x)}</div></li>`;
 function renderToday(){
   const it=S.items,top=it.filter(x=>x.fit==='T'&&x.status!=='Skip'),done=top.filter(x=>x.status==='Claimed').length;
   const doing=it.filter(x=>x.status==='In progress');
@@ -559,9 +627,19 @@ function renderToday(){
   const nl=leadList().filter(l=>!l.gone&&isNewLead(l));
   const games=liveGW();
   const d=new Date();
-  let h=`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`;
+  const fIt=S.focus.ids.map(id=>it.find(x=>x.id===id)).filter(Boolean),fDone=fIt.filter(x=>x.status==='Claimed').length,dow=new Date(utc(TODAY)).getUTCDay();
+  const hist=S.focusLog.slice(-6).map(w=>`<span class="${w.total&&w.done===w.total?'full':''}" title="Week of ${esc(fmt(w.start))}">${esc(fmt(w.start))}: ${w.done}/${w.total}</span>`).join('');
+  let fh=`<section class="tc focus"><h3>This week's focus <span class="muted" style="font:600 14px var(--text)">${fIt.length?`${fDone} of ${fIt.length} done`:''}</span></h3>`;
+  if(fIt.length){fh+=`<ul class="mini">${fIt.map(x=>miniItem(x,firstUrl(x.link)?` · <a href="${esc(firstUrl(x.link))}" target="_blank" rel="noopener">open ↗</a>`:'')).join('')}</ul>`;
+    if(fDone===fIt.length)fh+=`<p><b>All done this week.</b> Add another, or enjoy the win.</p>`;
+    else if(dow>=4)fh+=`<p>Week review: the week ends Saturday night. Anything not claimed carries over to next week.</p>`;
+    if(fIt.length<FOCUS_MAX)fh+=`<p><button type="button" class="lnk" data-suggest>Fill the rest for me</button> · or tap ☆ on any freebie.</p>`}
+  else fh+=`<p>Pick up to ${FOCUS_MAX} freebies to finish this week. Small and done beats big and someday.</p><p><button type="button" class="btn s" data-suggest>Suggest 3 for me</button> <a class="lnk" href="#freebies">or choose with ☆</a></p>`;
+  if(hist)fh+=`<div class="hist" aria-label="Past weeks">${hist}</div>`;
+  fh+=`</section>`;
+  let h=`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
   h+=`<section class="tc"><h3>This week <a href="#deadlines">All deadlines</a></h3>${wk.length?`<ul class="mini">${wk.slice(0,6).map(x=>`<li><div><b dir="auto">${esc(x.what)}</b><span><span class="r">${esc(rel(x))}</span>${x.todo?' · '+esc(x.todo):''}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`).join('')}</ul>`:'<p>Nothing due in the next 7 days.</p>'}</section>`;
-  h+=`<section class="tc"><h3>Your progress</h3><div class="big"><div><b>${it.filter(x=>x.status==='Claimed').length}</b><span>claimed</span></div><div><b>${doing.length}</b><span>in progress</span></div><div><b>${done}/${top.length}</b><span>top picks done</span></div></div><div class="meter" role="img" aria-label="${done} of ${top.length} top picks claimed"><i style="width:${top.length?Math.max(2,Math.round(done/top.length*100)):0}%"></i></div><p>Mark something Claimed and it gets its stamp.</p></section>`;
+  h+=`<section class="tc"><h3>Your progress</h3><div class="big"><div><b>${it.filter(x=>x.status==='Claimed').length}</b><span>claimed</span></div><div><b>${doing.length}</b><span>in progress</span></div><div><b>${done}/${top.length}</b><span>top picks done</span></div></div><div class="meter" role="img" aria-label="${done} of ${top.length} top picks claimed"><i style="width:${top.length?Math.max(2,Math.round(done/top.length*100)):0}%"></i></div><p>${achList().length?`<a href="#more" data-goto-ach>${plural(achList().length,'achievement')} ready for your CV</a>`:'Mark something Claimed and it gets its stamp.'}</p></section>`;
   h+=`<section class="tc"><h3>Keep going <a href="#freebies" data-goto-st="In progress">See all</a></h3>${doing.length?`<ul class="mini">${doing.slice(0,6).map(x=>miniItem(x)).join('')}</ul>`:'<p>Nothing in progress. Set one of the picks below to Doing.</p>'}</section>`;
   h+=`<section class="tc"><h3>Start next <a href="#freebies" data-goto-fit="T">Top picks</a></h3>${next.length?`<ul class="mini">${next.map(x=>miniItem(x,firstUrl(x.link)?` · <a href="${esc(firstUrl(x.link))}" target="_blank" rel="noopener">open ↗</a>`:'')).join('')}</ul>`:'<p>You\'ve started every top pick.</p>'}</section>`;
   h+=`<section class="tc"><h3>New for you <a href="#leads">Leads</a></h3>`;
@@ -602,8 +680,8 @@ function card(x){
 <div class="stub"><span class="fit">${esc(FIT[x.fit]||x.fit)}</span><span class="no">No. ${String(pos.get(x.id)+1).padStart(3,'0')}</span><span class="cat">${esc(x.cat)}</span>${tag(x)}${x.status==='Claimed'?`<span class="stamp${lastClaim===x.id?' fresh':''}">Claimed</span>`:''}</div>
 <div class="bd"><h3 dir="auto">${esc(x.name)}</h3>${x.what?`<p dir="auto">${esc(x.what)}</p>`:''}${x.catch&&x.catch!=='—'?`<p class="catch" dir="auto"><b>Catch:</b> ${esc(x.catch)}</p>`:''}${x.when&&x.when!=='—'?`<p class="when">${CLOCK}<span>${esc(x.when)}</span></p>`:''}${x.note?`<p class="mynote" dir="auto"><b>Your note:</b> ${esc(x.note)}</p>`:''}<div class="links">${links(x.link)}</div>
 <div class="seg" role="group" aria-label="Status of ${esc(x.name)}">${STS.map(s=>`<button type="button" data-s="${s}" aria-pressed="${x.status===s}">${STL[s]}</button>`).join('')}</div>
-<div class="acts"><button type="button" class="lnk" data-edit="${esc(x.id)}">Edit or add a note</button></div></div></article>`}
-function lrow(x){const u=firstUrl(x.link);return`<li class="lr f-${esc(x.fit)}${x.status==='Skip'?' skip':''}"><span class="dot" title="${esc(FIT[x.fit])}"></span><button type="button" class="nm" data-edit="${esc(x.id)}">${esc(x.name)}<small>${esc(FIT[x.fit])} · ${esc(x.cat)}${x.when&&x.when!=='—'?' · '+esc(x.when):''}${x.note?' · has a note':''}</small></button>${u?`<a class="ext" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(x.name)}">↗</a>`:'<span></span>'}${stSel(x)}</li>`}
+<div class="acts"><button type="button" class="lnk" data-focus="${esc(x.id)}">${inFocus(x.id)?'★ In this week\'s focus':'☆ Focus this week'}</button><button type="button" class="lnk" data-edit="${esc(x.id)}">Edit or add a note</button>${x.proof&&x.proof.url?`<a class="lnk" href="${esc(x.proof.url)}" target="_blank" rel="noopener">Certificate ↗</a>`:''}</div></div></article>`}
+function lrow(x){const u=firstUrl(x.link);return`<li class="lr f-${esc(x.fit)}${x.status==='Skip'?' skip':''}"><span class="dot" title="${esc(FIT[x.fit])}"></span><button type="button" class="nm" data-edit="${esc(x.id)}">${esc(x.name)}<small>${esc(FIT[x.fit])} · ${esc(x.cat)}${x.when&&x.when!=='—'?' · '+esc(x.when):''}${x.note?' · has a note':''}</small></button>${u?`<a class="ext" href="${esc(u)}" target="_blank" rel="noopener" aria-label="Open ${esc(x.name)}">↗</a>`:'<span></span>'}${starBtn(x)}${stSel(x)}</li>`}
 function renderWall(){
   S.items.forEach((x,i)=>pos.set(x.id,i));
   const all=filtered(),list=all.filter(x=>!hiddenItem(x)).sort(SORTS[ui.sort]||SORTS.fit),hid=all.length-list.length;
@@ -634,8 +712,12 @@ function renderLog(){
   const g=new Map();for(const r of DATA.log){const e={date:r[0],type:r[1],item:r[2],details:r[3],link:r[4]};if(!g.has(e.date))g.set(e.date,[]);g.get(e.date).push(e)}
   $('#lg').innerHTML=[...g.keys()].sort().reverse().map(k=>`<section class="lg"><h3>${wd(k)} ${esc(fmtY(k))}</h3>${g.get(k).map(e=>`<div class="le"><div><span class="pill ${TYPECL[e.type]||''}">${esc(e.type)}</span></div><div><h4>${esc(e.item)}</h4><p>${esc(e.details)}</p><div class="links">${links(e.link)}</div></div></div>`).join('')}</section>`).join('');
 }
+function renderAch(){const L=achList(),withP=L.filter(x=>x.proof&&(x.proof.url||x.proof.note));
+  $('#ach-sum').textContent=L.length?`${plural(L.length,'achievement')}${L.length-withP.length?`, ${L.length-withP.length} still without certificate details`:''}. Courses, certificates and wins you've claimed, ready for LinkedIn or your CV.`:'Nothing yet. When you claim a course, certificate or contest, it lands here with its certificate link, ready for LinkedIn or your CV.';
+  $('#ach-list').innerHTML=L.map(x=>{const p=x.proof||{};return`<li><div><b dir="auto">${esc(p.note||x.name)}</b><span>${p.date?esc(monY(p.date)):'No date'}${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">certificate ↗</a>`:''}</span></div><button type="button" class="btn o s" data-proof="${esc(x.id)}">${p.url||p.note?'Edit':'Add details'}</button></li>`}).join('');
+  $('#ach-copy').disabled=$('#ach-csv').disabled=!L.length}
 function renderMore(){
-  applyTheme();
+  applyTheme();renderAch();
   $('#seedv').textContent=fmtY(DATA.version);
   $('#lastbk').textContent=S.lastBackup?`Last backup: ${fmtY(S.lastBackup)}.`:'You haven\'t exported a backup yet.';
   const rs=$('#robot-status'),ul=$('#robot-src');ul.innerHTML='';
@@ -665,7 +747,7 @@ function route(){let h=location.hash.slice(1);h=ALIAS[h]||h;const prev=ui.view;u
 
 /* ---------- status + editing ---------- */
 function setStatus(id,s){const x=S.items.find(i=>i.id===id);if(!x||!STS.includes(s)||x.status===s)return;const old=x.status;if(s==='Claimed')lastClaim=id;x.status=s;save();renderFigs();renderView();renderBadges();
-  if(s==='Claimed')toast(`Claimed: ${x.name}`,()=>{x.status=old;save();renderAll()})}
+  if(s==='Claimed'){if(isLearn(x)&&!x.proof)openProof(x,old);else toast(`Claimed: ${x.name}`,()=>{x.status=old;save();renderAll()})}}
 let edCtx=null;
 function openItem(id,preset){
   const f=$('#fi'),x=id?S.items.find(i=>i.id===id):null;edCtx={id:x?x.id:null,lead:preset&&preset.lead||null,link0:''};
@@ -673,6 +755,7 @@ function openItem(id,preset){
   $('#di-title').textContent=x?'Freebie details':'Add a freebie';
   f.name.value=v.name||'';f.cat.value=v.cat||'';f.fit.value=FIT[v.fit]?v.fit:'U';f.what.value=v.what||'';f.catch.value=v.catch&&v.catch!=='—'?v.catch:'';f.when.value=v.when&&v.when!=='—'?v.when:'';
   const u=firstUrl(v.link);edCtx.link0=u||(str(v.link)==='—'?'':str(v.link));f.link.value=edCtx.link0;f.note.value=v.note||'';
+  const pr=(x&&x.proof)||{};f.purl.value=pr.url||'';f.pdate.value=pr.date||'';f.pnote.value=pr.note||'';$('#fi-proof').open=!!(x&&(x.proof||x.status==='Claimed'));
   $('#fi-del').hidden=!x;$('#fi-dl').hidden=!x;$('#fi-err').hidden=true;$('#dlg-item').showModal();if(!x)f.name.focus();
 }
 function saveItem(e){
@@ -681,13 +764,14 @@ function saveItem(e){
   const dup=S.items.find(i=>norm(i.name)===norm(name)&&i.id!==edCtx.id);if(dup){err.textContent='You already have a freebie with this name.';err.hidden=false;return}
   const lk=f.link.value.trim();
   if(lk&&!urlOK(lk)&&lk!==edCtx.link0){err.textContent='The link should start with https://';err.hidden=false;f.link.focus();return}
+  const proof=readProof(f,err);if(proof===undefined){f.purl.focus();return}
   const vals={name,cat:f.cat.value.trim()||'Other',fit:f.fit.value,what:f.what.value.trim(),catch:f.catch.value.trim(),when:f.when.value.trim(),note:f.note.value.trim()};
   if(edCtx.id){const x=S.items.find(i=>i.id===edCtx.id);if(!x)return;
     if(lk!==edCtx.link0)vals.link=lk?mdLink(lk):'';
     const ed=IF.some(k=>k in vals&&vals[k]!==x[k])||vals.name!==x.name;
     if(norm(vals.name)!==norm(x.name)&&!x.custom)S.deleted.items.push(norm(x.name));
-    Object.assign(x,vals);if(ed)x.edited=true;toast('Saved.')}
-  else{const taken=new Set(S.items.map(i=>i.id));S.items.push(Object.assign(vals,{id:uid(name,taken),link:lk?(urlOK(lk)?mdLink(lk):lk):'',added:edCtx.lead?'From leads':'You',on:TODAY,status:'To do',edited:true,custom:true}));
+    Object.assign(x,vals);if(proof)x.proof=proof;else delete x.proof;if(ed)x.edited=true;toast('Saved.')}
+  else{const taken=new Set(S.items.map(i=>i.id));S.items.push(Object.assign(vals,{id:uid(name,taken),link:lk?(urlOK(lk)?mdLink(lk):lk):'',added:edCtx.lead?'From leads':'You',on:TODAY,status:'To do',edited:true,custom:true},proof?{proof}:{}));
     if(edCtx.lead&&!S.dismissed.includes(edCtx.lead))S.dismissed.push(edCtx.lead);toast('Added to your freebies.')}
   save();$('#dlg-item').close();renderAll()}
 function delItem(){const x=S.items.find(i=>i.id===edCtx.id);if(!x)return;const at=S.items.indexOf(x);
@@ -730,8 +814,8 @@ function importBackup(file){file.text().then(t=>{let s;try{s=JSON.parse(t)}catch
   if(!confirm(`Replace everything in the app with this backup (${s.items.length} freebies, ${s.deadlines.length} deadlines)?`))return;
   adopt(s);if(str(S.seed)<DATA.version){mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}save();renderAll();toast('Backup restored.')})}
 const csvCell=v=>{const s=String(v??'');return/[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
-function exportCSV(){const rows=[['Freebie','Category','What you get','Catch / limits','Fit for you','When / deadline','Status','Link','Added','Added on','Your note']];
-  for(const x of S.items)rows.push([x.name,x.cat,x.what,x.catch,FIT[x.fit],x.when,x.status,firstUrl(x.link)||x.link,x.added,x.on,x.note]);
+function exportCSV(){const rows=[['Freebie','Category','What you get','Catch / limits','Fit for you','When / deadline','Status','Link','Added','Added on','Your note','Certificate link','Completed on']];
+  for(const x of S.items)rows.push([x.name,x.cat,x.what,x.catch,FIT[x.fit],x.when,x.status,firstUrl(x.link)||x.link,x.added,x.on,x.note,(x.proof&&x.proof.url)||'',(x.proof&&x.proof.date)||'']);
   download(`freebies-scout-${TODAY}.csv`,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv');toast('Spreadsheet downloaded.')}
 function parseCSV(t){t=t.replace(/^\ufeff/,'');const rows=[];let row=[],f='',q=false;
   for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
@@ -831,6 +915,10 @@ document.querySelector('main').addEventListener('click',e=>{
   if((b=t.closest('#v-freebies .chip'))){ui[b.dataset.k]=b.dataset.v;saveUI();renderControls();renderWall();return}
   if(t.closest('#clear')){Object.assign(ui,{q:'',cat:'',fit:'',st:'',add:''});$('#q').value='';saveUI();renderControls();renderWall();return}
   if((b=t.closest('[data-lv]'))){ui.lv=b.dataset.lv;saveUI();renderControls();renderWall();return}
+  if((b=t.closest('[data-focus]'))){toggleFocus(b.dataset.focus);return}
+  if(t.closest('[data-suggest]')){suggestFocus();toast(S.focus.ids.length?'Picked from your in-progress items and top picks. Swap any with ☆.':'No top picks left to suggest.');return}
+  if((b=t.closest('[data-proof]'))){const x=S.items.find(i=>i.id===b.dataset.proof);if(x)openProof(x,'');return}
+  if(t.closest('[data-goto-ach]')){setTimeout(()=>{const p=$('#ach-panel');if(p)p.scrollIntoView({block:'start'})},60);return}
   if((b=t.closest('[data-edit]'))){openItem(b.dataset.edit);return}
   if((b=t.closest('.seg button'))){const k=b.closest('.tk');if(k)setStatus(k.dataset.id,b.dataset.s);return}
   if((b=t.closest('[data-ics]'))){icsOne(b.dataset.ics);return}
@@ -850,7 +938,14 @@ document.querySelector('main').addEventListener('click',e=>{
 });
 $('#hist').addEventListener('toggle',()=>{if($('#hist').open)renderLog()});
 $('#toast-u').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('#toast').hidden=true;if(f)f()});
-$('#fi').addEventListener('submit',saveItem);$('#fd').addEventListener('submit',saveDl);
+$('#fi').addEventListener('submit',saveItem);
+$('#fp').addEventListener('submit',e=>{e.preventDefault();const x=S.items.find(i=>i.id===proofId);if(!x)return;const p=readProof($('#fp'),$('#fp-err'));if(p===undefined)return;if(p)x.proof=p;save();$('#dlg-proof').close();renderAll();toast(p?'Saved to your achievements.':'Claimed.')});
+$('#fp-skip').addEventListener('click',()=>{$('#dlg-proof').close();toast('Claimed. You can add the certificate later in More → Achievements.')});
+$('#fp-undo').addEventListener('click',()=>{const x=S.items.find(i=>i.id===proofId);$('#dlg-proof').close();if(x&&proofOld){x.status=proofOld;save();renderAll();toast('Claim undone.')}});
+$('#ach-copy').addEventListener('click',()=>{const t=achText();if(!t)return;const fb=()=>{download('achievements.txt',t,'text/plain');toast('Saved as a text file you can paste from.')};
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>toast('Copied. Paste it into LinkedIn or your CV.'),fb);else fb()});
+$('#ach-csv').addEventListener('click',()=>{const L=achList();if(!L.length)return;const rows=[['Achievement','Freebie','Category','Completed on','Certificate link']];for(const x of L){const p=x.proof||{};rows.push([p.note||x.name,x.name,x.cat,p.date||'',p.url||''])}
+  download(`achievements-${TODAY}.csv`,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv');toast('Achievements downloaded.')});$('#fd').addEventListener('submit',saveDl);
 $('#fi-del').addEventListener('click',delItem);$('#fd-del').addEventListener('click',delDl);
 $('#fi-dl').addEventListener('click',()=>{const x=S.items.find(i=>i.id===edCtx.id);if(!x)return;$('#dlg-item').close();openDl(null,{what:x.name,todo:x.note||''})});
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
@@ -868,7 +963,7 @@ $('#prev').addEventListener('click',()=>step(-1));$('#next').addEventListener('c
 strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}else if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();if(ui.view!=='freebies')location.hash='freebies';setTimeout(()=>$('#q').focus(),0)}});
 window.addEventListener('hashchange',route);
-document.addEventListener('visibilitychange',()=>{if(document.hidden){if(ui.view==='leads')markLeadsSeen();return}const t=today();if(t!==TODAY){TODAY=t;renderAll()}if(ONLINE_APP){leads.status='idle';loadLeads(true);loadScout()}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden){if(ui.view==='leads')markLeadsSeen();return}const t=today();if(t!==TODAY){TODAY=t;if(rollFocus()){save();if(flash)toast(flash)}renderAll()}if(ONLINE_APP){leads.status='idle';loadLeads(true);loadScout()}});
 window.addEventListener('storage',e=>{if(e.key===KEY&&e.newValue){try{const s=JSON.parse(e.newValue);if(valid(s)){adopt(s);renderAll()}}catch(x){}}});
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e;$('#install').hidden=false});
 $('#install').addEventListener('click',async()=>{if(!deferredInstall)return;deferredInstall.prompt();try{await deferredInstall.userChoice}catch(e){}deferredInstall=null;$('#install').hidden=true});
