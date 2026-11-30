@@ -1,0 +1,15 @@
+{
+  "name": "Freebies Scout",
+  "short_name": "Freebies",
+  "description": "Hisham's freebies, deadlines and daily leads. Works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#d93a26",
+  "theme_color": "#d93a26",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

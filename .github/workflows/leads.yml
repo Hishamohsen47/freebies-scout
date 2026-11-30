@@ -1,0 +1,47 @@
+name: Daily leads
+
+on:
+  schedule:
+    - cron: '23 3 * * *'   # every day at 05:23 Cairo time (03:23 UTC)
+  workflow_dispatch:       # adds a "Run workflow" button so you can run it any time
+  push:
+    branches: [main]       # republish the app whenever you change a file
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: leads-and-site
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Collect leads
+        if: github.event_name != 'push'
+        run: node robot/fetch-leads.mjs
+      - name: Save leads.json
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "leads-robot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add leads.json
+          git diff --cached --quiet || git commit -m "Daily leads $(date -u +%F)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deploy
+        uses: actions/deploy-pages@v4
