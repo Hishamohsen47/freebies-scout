@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-30T00:12:45.056Z",
+ "updated": "2026-11-30T00:37:12.108Z",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 5
+   "added": 0
   },
   {
    "name": "Opportunities for Africans",
@@ -14,65 +14,665 @@
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 4
+   "added": 0
   },
   {
-   "name": "Scholars4Dev",
-   "ok": true,
-   "added": 5
-  },
-  {
-   "name": "Class Central",
+   "name": "Opportunities Circle",
    "ok": true,
    "added": 1
   },
   {
-   "name": "Google News",
+   "name": "After School Africa",
    "ok": true,
    "added": 0
   },
   {
-   "name": "Google News",
-   "ok": true,
-   "added": 2
-  },
-  {
-   "name": "Google News",
+   "name": "Scholars4Dev",
    "ok": true,
    "added": 3
   },
   {
-   "name": "Google News",
+   "name": "Class Central",
+   "ok": false,
+   "error": "HTTP 403"
+  },
+  {
+   "name": "SharewareOnSale (free software)",
+   "ok": true,
+   "added": 11
+  },
+  {
+   "name": "Giveaway of the Day (free software)",
    "ok": true,
    "added": 6
   },
   {
-   "name": "Google News",
+   "name": "Google News: Egypt free training registration",
    "ok": true,
-   "added": 7
+   "added": 0
   },
   {
-   "name": "Google News (Arabic)",
+   "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 5
+   "added": 0
   },
   {
-   "name": "Google News (Arabic)",
+   "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "ok": true,
-   "added": 19
+   "added": 4
   },
   {
-   "name": "Google News (Arabic)",
+   "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
    "ok": true,
-   "added": 6
+   "added": 0
   },
   {
-   "name": "Google News (Arabic)",
+   "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
+   "ok": true,
+   "added": 4
+  },
+  {
+   "name": "Google News: \"supply chain\" OR logistics free course certificate",
+   "ok": true,
+   "added": 3
+  },
+  {
+   "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
    "added": 2
+  },
+  {
+   "name": "Google News: Egypt startup OR \"small business\" grant applications open",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
+   "ok": true,
+   "added": 1
+  },
+  {
+   "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): تدريب مجاني التسجيل",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): منحة مجانية للمصريين",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
+   "ok": true,
+   "added": 3
+  },
+  {
+   "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
+   "ok": true,
+   "added": 1
+  },
+  {
+   "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
+   "ok": true,
+   "added": 0
+  },
+  {
+   "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
+   "ok": true,
+   "added": 4
   }
  ],
  "leads": [
+  {
+   "id": "288c89dea5b8",
+   "title": "SAP Young Professionals Program Nigeria 2027: Free Training, International Certifications and Career Opportunities for Graduates",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAxNldpbWNSNnQteGw3TkZtSDFlTzZCWENBRVNGTW1uTEZvV2NlSFV4REZ3akttdnc5Ry10am01V0dXR0wyVjJIMmEyNjBtN3p3Wnh5YlotbXg2ajVnMjBqcWhFWEdOeTgwMElwb09n?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "eec433a3431e",
+   "title": "Allavsoft 3.29 (Win&Mac)",
+   "link": "https://www.giveawayoftheday.com/allavsoft-8/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-22",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "Supported websites Downloads free videos from 100+ websites Downloads video in 4K 4096p, HD 1080p, HD 720p, 480p, 360p, 240p. Converts video to popular video or audio format. Built-in player plays downloaded movies, music in popular format.…"
+  },
+  {
+   "id": "0e52e70ec70d",
+   "title": "Exclusive giveaway - Enter Sony World Photography Awards for some incredible prizes AND $5,000!",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMm0wRnQwRUlvNkx0QVRYMUpiVENuRF85WU9xYXpwQnFzdTk0d1JQZHdHa2FvSHdxZXpKcUVWNTNKMWJONmNvSVFiODRDTzV6bUhXT1pyeHdhbUVfeUFUblRURnU5VjZHUFBiMWRVMHBLUjVRN0hUSlBMTVV0ZHMxTXRKWTlPSEVGVVNrbWxjeXJSRVZGUGx6c2Y2R0F5ekQ2Qll4ZzlSa3AxTTVxQ2t2U3ladUZSMFBmX3MzcmpsSTZhelBsQ1llajRYc3lrektGUWQ0UDBtTzM?oc=5",
+   "source": "Amateur Photographer",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "36bce1ff9783",
+   "title": "AI Filmmakers Can Enter Chroma Awards For Free As January Deadline Approaches",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZ2lIak11OXVIcG96YnpfTWJQdnhnZXREQ2ZhNk1tUGIwdzVoM3hJY0poVUNvOGJSMFZIYlBfbHFmTVF6eENEbGlhR0pjWEF2ZTlLSDRCSk5iTTFhd3VGTElNaTdXQURZeGZnYzJuX2xIVDJGNDZKV3hHZ2JGZjJPbXR5VkpkMU9RajFZWmJXZ2VwZXdTb210dmRqQXRmbEVQREtNT3cwU0lHeEhIS0Q4?oc=5",
+   "source": "SoaplandTV",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "8988a93b097a",
+   "title": "شروط وخطوات التقديم في ورشة التمثيل السينمائي باستوديو حسام داغر بالقاهرة والإسكندرية",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMdE9lNjBFRU9vVXdVWDhqYjZSNjNsanR1RmVVaENJMTBtUXBGakY1ODRCcWFCa1Q3dkhzb2t4NGlWMEx1cXlF?oc=5",
+   "source": "شبابيك",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "0b9df74bcf23",
+   "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
+   "link": "https://www.opportunitiesforafricans.com/the-national-geographic-society-the-nature-conservancy-marine-and-community-conservation-externship-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
+  },
+  {
+   "id": "aeac9532993e",
+   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
+   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
+  },
+  {
+   "id": "90b2980d9e01",
+   "title": "RSF Berlin Fellowship Program 2027 in Germany | Fully Funded",
+   "link": "https://www.opportunitiescircle.com/rsf-berlin-fellowship-program/",
+   "source": "Opportunities Circle",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "RSF Berlin Fellowship Program 2027 in Germany is a unique opportunity for reporters worldwide. Reporters Without Borders Germany is accepting applications for its Berlin Fellowship Program 2027 for Digital Security for Journalists, which ca…"
+  },
+  {
+   "id": "96430b6699ec",
+   "title": "Top 20+ Scholarships in Sweden for International Students",
+   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
+  },
+  {
+   "id": "8b4caeed996c",
+   "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
+   "link": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
+  },
+  {
+   "id": "ece97966124c",
+   "title": "Politecnico di Milano Merit-Based International Scholarships",
+   "link": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
+  },
+  {
+   "id": "99c3ae90795a",
+   "title": "The 2026 AWS Certified Cloud Practitioner & Architect Certification Bundle (94% discount)",
+   "link": "https://sharewareonsale.com/s/the-2025-aws-certified-cloud-practitioner-architect-certification-bundle-94-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Upgrade Your IT Skills with 7 Courses on Essential AWS Certifications: Cloud, Big Data, ECS & More DescriptionLearning AWS VPC would be your stepping stone into an AWS career. A good understanding of the VPC and its components is a MUST goi…"
+  },
+  {
+   "id": "4a45141ae877",
+   "title": "The 2026 Graphic Design for Beginners Bundle (93% discount)",
+   "link": "https://sharewareonsale.com/s/the-2025-graphic-design-for-beginners-bundle-93-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Kick Off Your Graphic Design Career with 4 Courses on the Industry Basics, Adobe Illustrator, Visual AI Art Tools & iMovie Filmmaking DescriptionStart Your Own Graphic Design Business and Lead It to Success Transform your graphic design tal…"
+  },
+  {
+   "id": "fa19b2facf3d",
+   "title": "The Mastering Mathematics Training Prep Bundle (70% discount)",
+   "link": "https://sharewareonsale.com/s/the-mastering-mathematics-training-prep-bundle-98-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Train with 96 Hours of Essential Math Content and Its Applications from Highly-Rated Instructors DescriptionFully equip yourself with the art of applied machine learning using MATLAB. This course is also for you if you want to apply the mos…"
+  },
+  {
+   "id": "df9ebbe521ca",
+   "title": "Attain Valuable Technical Expertise with 40 Hours of Content on AWS Principles, Technical & More! (75% discount)",
+   "link": "https://sharewareonsale.com/s/the-2021-amazon-web-services-certification-training-bundle-97-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "With 40 Hours of Content on DescriptionIn this AWS training course, you will be introduced to the fundamentals of Amazon Web Services or AWS cloud platform and ensure that you are fully proficient in identifying AWS terminologies, concepts,…"
+  },
+  {
+   "id": "1cd72b2043c2",
+   "title": "TranscribeIt: Audio & Video to Text Transcriber 1.3.0",
+   "link": "https://www.giveawayoftheday.com/transcribeit-audio-video-to-text-transcriber/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-26",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "TranscribeIt turns your audio and video recordings into accurate, editable text right on your own PC - no uploads, no cloud, no monthly subscription. Just drop in meetings, interviews, lectures, webinars, podcasts, voice notes or any MP3, W…"
+  },
+  {
+   "id": "c756642989b1",
+   "title": "Who Gets Remembered in Art History? New Free Online Course Explores Women Who Shaped Indonesian Art",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUHlkcWEwTkdkNDJtQ2gwQ1pBbFdZUHpBbFpxZURrODNGZDdVMnFSbi1CMmo5UEM5dXFHZmd2bkpOMmRjYzFhbGxVb0ZCZWtWeFFJcnMtMnhPU1FsQ0s3QUN6WldhV1VOT0FaRUZPMk5UQlhOdlByVkNWZmR3Y1E4Ql8xYndBcmdaQVQ0ejhQeDZUUFJMRFRJNGNHQTRiQ3RrUEZnS1QySUlyemgzMWcyX1JLbVNocVREVVIxdkdvZ3NtelU?oc=5",
+   "source": "Hyperallergic",
+   "date": "2026-11-17",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1a866081038c",
+   "title": "EU4Green Recovery East: free online course on circular economy for Ukrainian businesses now available",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObnIzUUk4dl9BOEJsaUxMY0lfU2FiUUctcVZPcktDeXp3SjFsaGVBdU5sdTNGQjlBUWVsMTBhd21zeEVYa1RaU2tDOW5iNmRmVkc5b2VoQUNKaTNkRkJyaWI3YVlKWm11aFQtMWdiVkJUR3RVNjlXYmQxb1RJLXZORW04MnBhdVhoYlNnVG53OXBhNEhzak5ibmpxSlMxeHpONjNFVEFmVTZiTzdMVW5Zc1k0RGcwbGNwcXdyaFdRT095eEhtRURHNXkxSFNMb1c2dkIzMWR3UWtKRE0?oc=5",
+   "source": "EU NEIGHBOURS east",
+   "date": "2026-11-25",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "0c5245ca7bb6",
+   "title": "Protein Diversification Academy opens free course in four languages",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSnZERnViYTAycm01RGxuaE5jTFJuX1IwUGdWWElCRi1qbzRMSnI5RUdvTFBFbUoyWVlxVmVKbElibDhVbk1TTEVyLVZnYTZZYjVRRy1FTzZxM0pLTUlHeXlzYW9QclNiaE9qZUtCMkFySGVHcmwxaC0xNWEyWTJXMEYwTjNaZ2FrTHI0TjVIUjQ2UjRBLUxxNUhYQktkSUFa?oc=5",
+   "source": "Protein Production Technology International",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2407c702799e",
+   "title": "University of Glasgow Launches Free Online Course For Crime Fiction Enthusiasts",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXprN3VqR3hBUlJ6bXp4clBZcF8ydFhLajJJS0NhUHlxY0NLS1otZWlYdzFWMXpFTjZSSFNNUWxoaF8tOHoxWExwNnpwVWVyaWoxMFhKb2ltbGxJRXJoMURxUTN3VjNkLVdwVkR3LUZLNGpId3ZLRFpjQ0VhSlBXc0VDZXpPaDVtTmRSUzZ5YXpFMEZjVHhUUFl5MFU0YWVmaTFqVjN6Y2FEeVpZYlA4UVdHQkFmV1VTc1hj0gHDAUFVX3lxTE1oa3Ata3hFV1lHeEpjb3JpWi1HcFdkTVZxdWlZX2hJb1dlNTN4QkNUN01zTTRwTjk0cnFMdERGUTVWaDM3c1YzRTlydFNEOFIybUhYTnNzcmJldmhLaVFVdFhGVWp5aXliSXNqc0xxNzdjTUFqQklqX0pCTnE4RVg2bU5IcUg4UkN4ZjRjVTAtX3FqR2xEMnlkYWk1UC1GdVVodVJ1MlAxN1REbmpYQWtLSEhzUHYxQkM5OVVTUW5faGRJUQ?oc=5",
+   "source": "NDTV",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "c4730564b9e4",
+   "title": "SAP Job Cuts: H-1B and L-1 Workers Face a Grace Period in Flux - immigration-analytics.com",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB6UUFKQkd6UWkxR29PSnY3emtwcGRhWVpGUlR2bl9NNjJpVUlPRE9WX1BZeGFIeWo1dEVwQmtNTEZIUTFLeElyTUVVUlJPSk5sRUFLdXpEMzc0ZlRRQzNnRTI3WjkyYTl3UmIxclduMkhPXzF6MXc?oc=5",
+   "source": "immigration-analytics.com",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b2b1230cfe8c",
+   "title": "SAP Joule Certification in 2026: Where the New C_JSD Exam Fits Halaman all",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX3B3OTZDSG1aRVg0bi1kcnJRYTFNUlBYQW90VzNBNlVYNEhDWWp0eE90c0xOS0J6U21oXzRLWUthNENCVkR6RUYwQzdEeHN5aEczV2sybmVfR0tpZURhdWdVOE5td0dDR3lvaHJ6SlF3c3ZXSG9KczJ3VUNtOUllZ2Y5TktkUUZvVUlBQjBUM3BCcXhpR0F1VWtJdjFRYzZzTEFLS01wYm9zbmVyWkZKcjZmNTlVRVFQenp5SnppaE5aY0JhUEFOME4yaUd6WXRsZmZrRQ?oc=5",
+   "source": "Kompasiana.com",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "bdb93b8478fb",
+   "title": "Delphi Computech to Host Free Live SAP Career Webinar for Freshers and Professionals on 12 December 2026",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOakhNREwweTZ5UTZPRF9lR0ltd01LN2FIU0lyYWRaMWtKS0R0bzJEaDdzQWhaUy1uUVNBUXJZS2I2ZUNBZWZ4WDRFMUpfWmtrYUhmWFk0ZkIxcTVRdjN5bUREcHpHUllLdmhpSjcwNFJNa1poMzllTHBfRFBfczh3YnZSSTZjN1hHUjE3OWlwRWJiV3Z0NnhZYWlNd0hUTmluVW5VQTZtWFRzNHdnSGZubWxTOEJGRzBjOEZseHl2ak9HTFA1dHBjbl9VZGNEU3BuQXJ6bnc1VHg0cnlvTW5uSw?oc=5",
+   "source": "Issuewire.com",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "5f8d9aee756c",
+   "title": "5 Supply Chain Certifications to Know in 2027",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6VmJiTlhOZGpJXzdCNk0wcjdUZXpfLXZBWldqMGx5MTAyOFhWclNnRVN6b1FEb0lZUnpxRGo3NFduZTRZV0poV0xaSEw2eEstSUtCT1ltZzI5MURTM2NSbklzWXBrcGkyMXMyNA?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b9abed910dc5",
+   "title": "Top AI Ethics and Governance Certification Courses 2027 - AICERTs - Empower with AI Certifications",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVZtSDdVQ1FWS2xTOXlmQzFPMGNoZlhOWk5FRFRFRWJuOUxiVS03N2laV19BYkRBalFsQlJtZk5zVVVybzIxaFVVX2tmd3BTemJud3NIaGE3WWxUdWRwZkZubGNtY0VHLWF1VmFwUVU5ejZUYldrQjJLWXl0WTluWTQwNDhsZXdlT2RMcUdR?oc=5",
+   "source": "AICERTs",
+   "date": "2026-11-17",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "86d6d1e600d9",
+   "title": "Online IIM Courses & Certificate Programmes 2026: Fees, Duration & Eligibility",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hdl9ZU2JONkV5cmRQZ2xzOTFoLVp6MmtiZWppeE5EdEE4d1owcGN5NUtQMTMyLWhKMTZkQXJIMzNETTlrRkh3YjUwRmQ1OUZfVGxRNHdQUEpJQXEzVGpRTjJUXzg3Vl9vcXc?oc=5",
+   "source": "PW",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b29013c71f3c",
+   "title": "Apply Now: Fellowship for Advancing Science Journalism in Africa and the Middle East",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEJOTktmY2lJV3cxX2kxVkVwNmpXODhKYzMzdXg4WlJseURfNXlYODF4Qmc5TzJ1TlNTUFNiWUZqdXlEeE9uMGhudXFlLTVtaXdFSjR5RnFoTmV0Z014VmpGN0xFWG5HWUUyLThZN0Rycklnd0p0dkJVb3NBOWVHTm9Xa01ob3BLWWhpRlpUMFpCdUdoZE40bnJYQTg0akMwOEFpT01VbkpmaXhIYWNiMG1n0gG3AUFVX3lxTE5mQUlSX2lXTWxnSXZDZGU2OG1zWTZPdkh0QmNzUTJ4aU9hQWJ6aWw1elFLdXdlVEtEampFdWswdmZ6MkNhbWxYV0ZDYTAzS3Bmd2hfOHhxLWlZQnh5YTNzRXJrRDI2V1FqVHpOaGQtWFN4M0hjVlo3TFAyUlRuQlo1dzQ4Z0kxVjdlU3o4X2xrTTZRX0Q1OHpWY3Btb2RWNXNiMFNKeDhFRGI4SGRrOFZnYmtwN3R3dw?oc=5",
+   "source": "fundsforNGOs",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "5d537ff8563a",
+   "title": "المصرية للاتصالات تشارك في ملتقى التوظيف الأول لمبادرة «الرواد الرقميون – DIGILIANS» | صور",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82VzRSNkdNQ3JZQmxCS3YzSGVGVW5STlpiaFJ6X0JMMkpWcDFpSEE4WVh1RkJ0OHUzUXMwWlBhYmVMR2M2VmlGZ0ZMUHJrX2RFUTlMaDNn?oc=5",
+   "source": "بوابة الأهرام",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "80700c7954f6",
+   "title": "الأكاديمية العسكرية المصرية ووزارة الإتصالات تنظمان الملتقى التوظيفي الأول لمبادرة الرواد الرقميون",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9RTzRBX3BzSmx0T1UtUEJpUTVLWjBKSW15QWlqMnVGX3liblJVTXVfLTZFUkt5MlZFV0VyZHZ0RTc5YXRn?oc=5",
+   "source": "جريدة الطريق",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "5f75a16ba830",
+   "title": "المصرية للاتصالات تشارك في ملتقى التوظيف لمبادرة الرواد الرقميون",
+   "link": "https://news.google.com/rss/articles/CBMizgJBVV95cUxObmxyMlRaZ2ZiZ1hSZEhPWEtzSVB0WnJVU2VFQUhwM1hCemZScjRMMEgtWkF1cjB4Wl8wYlZ2dVhHV1ZGNlhteHlCSWVTc0p1TFV0aXNfLXRrcHdyaEdrdm01MmxvQnhBWnVRUnBTUHJ1WWtOcHVNNnBiMndFb2IzRXBMam16b3c2NUM5aXVtcXVycFJfZjRLRkVpWUYteElTZEMzeE1taHZ3LXZ0dk1yYk1fSjhpc3B0dFBueWlqRnR5Q1lCNzVXb2RBREZUcmxrQmhSNmxOVjNoQUM4VFNDVTdUODIxRF9Td1JXUGM3Q2xXZFVSUWVQdlRTTnhDcl9WdUtkTUFPaVB5R0lHeWJMUDVhN3dQSkZ3U2JPVENRXzFoLXM0am1zdlVPWWRDa3VUM040d0hEOXZJWXFOSjhOVnZyQUlGcmRGOGltOUdR?oc=5",
+   "source": "الاستاد الرياضي",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "cb1dae13506c",
+   "title": "«معهد تكنولوجيا المعلومات» يطلق مبادرة «أثر» لتأهيل أكثر من 500 أكاديمي بالجامعات المصرية",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tSE9PYlZUR3B1dGktdWUxWTIzbFFTOHg0VlNpRndZOGM1R3B1RjlFT21zVUptbTVHalRJNTZwdWVkQWdWUFBuSTd3?oc=5",
+   "source": "بوابة التكنولوجيا المالية",
+   "date": "2026-11-16",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "8daba1a55b6c",
+   "title": "أكاديمية الفنون بالإسكندرية تطلق ورشة للتأليف المسرحي ضمن مهرجان المسرح العربي",
+   "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPX1BaNW1WUHAtTUN5UXJOQjJ1U01yY3JMcmh5WC1ES2JoZUQtZjJqTl8xSUtLaWFVdjdhanF3MkNmUjRBek1yaGppU1lBX3pZZmN2WFZ5RFUtdjU4cldxRFNtNVpGRWdsRXZCTGliQjFJejBRQzdPUlpzbFhGaWlNRngyMzc1Q0pkUmNoUWFvaEVfekJXUlVOOW5xMFBmZXlZclhlVno3THViZTNVS3lBOVZSVUljMGllZ1VkVEN3djB6MTNaY08yMll1U2YzNDBtYnE5Zl9LUGJVUTVReVZaMFY5ZENWOEdWdVNLd2lTS0I0aWRfcGtiVVdoVmY3RTl4dHVNUGk3bENqSXR2R0JfTDVOT0V4RVV2NXNBeDl3RHdxLXVnNmE5aGl0QURJNjRqbWswNUJEdWF2QmVzbUJidkRXZnF2ZFNTSDhSV3ljZjJzdTVGV2swRDR6aDhWY2NxWVl0cndyZmd1SVBCVVhKUF94ZkNBSWZ4d2N0ZllB?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "01119d60d0ea",
+   "title": "إيلي الصعيبي يكشف لـليالينا عن كواليس فيلم ورشة بمهرجان القاهرة السينمائي الـ47",
+   "link": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOMXJqMVgxWnF1RVdYQmtCNm1zSGFEOFdXQXRrNnZtczl2S0VGdk1sRW5ZcnM2UVZ6S2hKbkl2SXhnM1plNUZzbk0td2I5RExWRE9hTmdsT1dLVzhBVU93UVFtUHJYZmN2MVpod3dKekxJUG5TZFNhTDBvbndLM0h1Z19YbTEtRTlsenp3LUZMN3RDejRKUzgxTHVxYXJOaGlFZXlfNFJaYXY5SEN6OGhFN0RRdlllNjMxLWlyeEFOQlA5SXZVY0xCcmlNRUg0QXFzMXdLUk44TVhtWjh4SzY4MnBZSkh1ZEMxWWZ3Wlc2T1AxcllwTDh3bmxpMncxUGxubW9vbEN3ZjdtMXRCdUdENVExeWk2eUtleFRhUExhcGJldWhqWkZCQUppcVNBaVFkTGRuR2lGZzY0Q2VZTm9uUERyODhtbUlhYmlReDdhUTJMSWx6Nzd0RFhjckFkVm5uSm9kSkRfVTUxRnBqeC1hME9jeW0yclJnWkNQaW9oNzFmM1BSYUtJbUlEc1pOLXFDQmhxUExNbGJsV2pOYWNFLUdVYWgwTmFLT1dXX3EzQ0hJWEVGZjlqZmstODgxTDBGLWdVODhDZEVjRllnOGsxRWFWZzBlcGk2UDlhWGtpV3BVNWV2eHpHS20zeEctWDVBSUE3dlBxOHhFeGhSOS0wUV85QWdNTFc0cEJTbVhvTGU2N0ZXX2txOElIZ2kxVHhnYW52TmdCekZLSXFYNWZxcnFmVWdkWXFjNENSSHp4a3VnYkxjVVhud2MxV1RIZkc5WFJCRHdzR0JubzBFXzdyYlRXOUtsWFHSAecEQVVfeXFMTjFyajFYMVpxdUVXWEJrQjZtc0hhRDhXV0F0azZ2bXM5dktFRnZNbEVuWXJzNlFWektoSm5Jdkl4ZzNaZTVGc25NLXdiOURMVkRPYU5nbE9XS1c4QVVPd1FRbVByWGZjdjFaaHd3SnpMSVBuU2RTYUwwb253SzNIdWdfWG0xLUU5bHp6dy1GTDd0Q3o0SlM4MUx1cWFyTmhpRWV5XzRSWmF2OUhDejhoRTdEUXZZZTYzMS1pcnhBTkJQOUl2VWNMQnJpTUVINEFxczF3S1JOOE1YbVo4eEs2ODJwWUpIdWRDMVlmd1pXNk9QMXJZcEw4d25saTJ3MVBsbm1vb2xDd2Y3bTF0QnVHRDVRMXlpNnlLZXhUYVBMYXBiZXVoalpGQkFKaXFTQWlRZExkbkdpRmc2NENlWU5vblBEcjg4bW1JYWJpUXg3YVEyTElsejc3dERYY3JBZFZubkpvZEpEX1U1MUZwangtYTBPY3ltMnJSZ1pDUGlvaDcxZjNQUmFLSW1JRHNaTi1xQ0JocVBMTWxibFdqTmFjRS1HVWFoME5hS09XV19xM0NISVhFRmY5amZrLTg4MUwwRi1nVTg4Q2RFY0ZZZzhrMUVhVmcwZXBpNlA5YVhraVdwVTVldnh6R0ttM3hHLVg1QUlBN3ZQcTh4RXhoUjktMFFfOUFnTUxXNHBCU21Yb0xlNjdGV19rcThJSGdpMVR4Z2Fudk5nQnpGS0lxWDVmcXJxZlVnZFlxYzRDUkh6eGt1Z2JMY1VYbndjMVdUSGZHOVhSQkR3c0dCbm8wRV83cmJUVzlLbFhR?oc=5",
+   "source": "فيديو ليالينا",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2b08ccd52c85",
+   "title": "«المصري أصلي».. مبادرة بالقاهرة لدعم المنتج المحلي وتنمية مهارات الشباب",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRdFJZRWQ5VkNfLS1EV2VnUFFsYjJvYlFqc05Uak9hS3QzYU9MeWRmenUyTF9fYTNDeUgzbWFyY3U2WkI1cU51RUxXTThXUQ?oc=5",
+   "source": "بوابة روز اليوسف",
+   "date": "2026-11-25",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6a431e33c0d1",
+   "title": "Microsoft Windows 11 Pro (94% discount)",
+   "link": "https://sharewareonsale.com/s/microsoft-windows-11-pro-69-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Microsoft-Verified Partner! Upgrade Your Windows OS and Enjoy Enhanced UI, Better Multitasking, and Improved Security DescriptionPlease check all system requirements before purchasing. Check your computer compatibility with Windows 11 with …"
+  },
+  {
+   "id": "41e720456795",
+   "title": "Microsoft Windows 11 Home (92% discount)",
+   "link": "https://sharewareonsale.com/s/microsoft-windows-11-home-92-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Microsoft-Verified Partner! Upgrade Your Windows OS & Enjoy Enhanced UI, Better Multitasking, and Improved Security DescriptionPlease check all system requirements before purchasing. Check your computer compatibility with Windows 11 with th…"
+  },
+  {
+   "id": "771fdaafe91b",
+   "title": "Microsoft Office Home & Business for Mac 2021: Lifetime License (54% discount)",
+   "link": "https://sharewareonsale.com/s/microsoft-office-home-business-for-mac-2021-lifetime-license-72-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Say hello to a lifetime of productivity! Secure all the MS Office 2021 apps with just one smart purchase from a Microsoft-verified partner. DescriptionClassic Office for Mac—Word, Excel, Outlook & More Microsoft Office Home & Business 2021 …"
+  },
+  {
+   "id": "6ccc5903f507",
+   "title": "VPN.asia: 10-Year Subscription (92% discount)",
+   "link": "https://sharewareonsale.com/s/vpn-asia-10-year-subscription-92-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "This Reliable VPN Offers You Unrestricted Online Access Worldwide, Military-Grade Security & More DescriptionNOTE: This plan is only available to NEW users With a single click, you can protect yourself and free yourself while surfing the we…"
+  },
+  {
+   "id": "493f07faf4ca",
+   "title": "iOS UX & UI Design Course (75% discount)",
+   "link": "https://sharewareonsale.com/s/ios-ux-ui-design-course-80-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-29",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Learn How to Make Your Apps User-Friendly & Prototype Your Own Project DescriptionUser Experience (UX) and User Interface (UI) design are two very different fields that work toward the same goal: create a functional product that’s a breeze …"
+  },
+  {
+   "id": "c48549d272f9",
+   "title": "HotSpot Shield VPN Premium: 3-Yr Subscription (80% discount)",
+   "link": "https://sharewareonsale.com/s/hotspot-shield-vpn-premium-3-yr-subscription-80-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "This VPN Provides You Access to Sites & Streaming Content Over 115+ Locations All Around the World DescriptionNOTE: This is available to new users ONLY. Hotspot Shield is the #1 VPN for speed and security. Hotspot Shield helps keep you safe…"
+  },
+  {
+   "id": "c7d6726e407f",
+   "title": "The All-in-One Ethical Hacking Course Bundle (93% discount)",
+   "link": "https://sharewareonsale.com/s/the-2025-all-in-one-ethical-hacking-course-bundle-93-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Start Your Cybersecurity Career with 18 Courses on Ethical Hacking Fundamentals, Penetration Testing TryHackMe, Hack the Box, Linux, Metasploit & More DescriptionMaster Network Discovery with Nmap In this course, you’ll dive deep into using…"
+  },
+  {
+   "id": "ac8db110af60",
+   "title": "VidiFab Streaming Video Downloader 2.5.1 for Win",
+   "link": "https://www.giveawayoftheday.com/vidifab-streaming-video-downloader-2-5-1-for-win/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-28",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Tired of downloads expiring, shows leaving your watchlist, or ads interrupting your favorite series? VidiFab Streaming Video Downloader is a desktop app for Windows and Mac that saves movies, series and originals from Netflix, Disney+, Hulu…"
+  },
+  {
+   "id": "cea6a6a417ba",
+   "title": "Tipard DVD Creator 5.3.32",
+   "link": "https://www.giveawayoftheday.com/tipard-dvd-creator-5-3-32/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-24",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Tipard DVD Creator is a Blu-ray and DVD burning program to create any video and audio into a Blu-ray or DVD/folder/ISO file. It supports many popular and rare video formats. You can also edit your video, such clipping, cropping, upscaling, …"
+  },
+  {
+   "id": "1311a359c89f",
+   "title": "100 Realistic Sky Photo Overlays",
+   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
+  },
+  {
+   "id": "064a6b837d71",
+   "title": "Coolmuster Mobile Transfer 5.0.37",
+   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-20",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T00:37:12.108Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
+  },
   {
    "id": "753a74951eea",
    "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
