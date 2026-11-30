@@ -51,7 +51,7 @@ const SKIP_NEWS = /\b(award-winning|inspires|wins|won|winners? (announced|reveal
 const SKIP_SOURCES = /vietnam\.vn|voi\.id/i;
 // A title that names another country, and nothing broader, is probably not open to you.
 const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;
-const OPEN = /egypt|(?<!south )africa|international|global|worldwide|all countries|developing countries|mena|arab|online|مصر/i;
+const OPEN = /egypt|(?<!south )africa|worldwide|all countries|developing countries|mena|arab|مصر/i;
 const TAGS = [
   ['Software', /giveaway of the day|sharewareonsale|100% (off|discount)|full version|\blicen[cs]e\b/i],
   ['Scholarship', /scholarship|fellowship|master'?s|\bphd\b|منح/i],
@@ -101,14 +101,17 @@ try { const c = JSON.parse(await readFile(CONFIG, 'utf8')); if (Array.isArray(c.
 catch (e) { console.log('robot/sources.json missing or invalid, using the built-in list:', e.message); }
 const BLOCK = (cfg.block || []).filter(w => typeof w === 'string' && w.trim()).map(w => w.trim().toLowerCase());
 
+function mustRe(m) { if (typeof m !== 'string' || !m.trim()) return null; try { return new RegExp(m.split('|').map(w => w.trim().replace(/[.*+?^${}()[\]\\]/g, '\\$&')).filter(Boolean).join('|'), 'i'); } catch { return null; } }
+
 const SOURCES = [
-  ...(cfg.feeds || []).filter(f => f && /^https?:\/\//.test(f.url || '')).map(f => ({ name: f.name || f.url, url: f.url, min: f.min ?? 2, tag: f.tag })),
-  ...(cfg.searches || []).filter(s => s && s.q).map(s => ({ name: s.lang === 'ar' ? 'Google News (Arabic)' : 'Google News', label: s.q, url: gnews(s.q, s.lang, s.days || 7), news: true, min: s.min ?? 2, tag: s.tag })),
+  ...(cfg.feeds || []).filter(f => f && /^https?:\/\//.test(f.url || '')).map(f => ({ name: f.name || f.url, url: f.url, min: f.min ?? 2, tag: f.tag, must: mustRe(f.must) })),
+  ...(cfg.searches || []).filter(s => s && s.q).map(s => ({ name: s.lang === 'ar' ? 'Google News (Arabic)' : 'Google News', label: s.q, url: gnews(s.q, s.lang, s.days || 7), news: true, min: s.min ?? 2, tag: s.tag, must: mustRe(s.must) })),
 ];
 
 // Returns a relevance score (0 = drop). News items are judged on the headline alone,
 // because Google News descriptions only repeat the headline and the publisher's name.
-function passes(title, desc, news, source, min = 2) {
+function passes(title, desc, news, source, min = 2, must = null) {
+  if (must && !must.test(title)) return 0;
   const blob = title + ' ' + desc;
   const low = blob.toLowerCase();
   if (BLOCK.some(w => low.includes(w))) return 0;
@@ -129,7 +132,8 @@ const key = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 let old = { leads: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 // Old leads are re-checked against today's rules, so tightening a filter also cleans the list.
-const byId = new Map((old.leads || []).filter(l => passes(l.title, l.summary || '', !l.summary, l.source, l.tag === 'Software' ? 1 : 2)).map(l => [l.id, l]));
+const bySource = new Map(SOURCES.filter(s => !s.news).map(s => [s.name, s]));
+const byId = new Map((old.leads || []).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).map(l => [l.id, l]));
 const seenTitles = new Set([...byId.values()].map(l => key(l.title)));
 const report = [];
 
@@ -146,7 +150,7 @@ for (const s of SOURCES) {
         else if (it.src) source = it.src;
       }
       const desc = s.news ? '' : it.desc;
-      const score = passes(title, desc, s.news, source, s.min);
+      const score = passes(title, desc, s.news, source, s.min, s.must);
       if (!score) continue;
       const day = isoDay(it.date) || today;
       if (day < cutoff) continue;
