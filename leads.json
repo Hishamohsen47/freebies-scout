@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-30T01:57:20.719Z",
+ "updated": "2026-11-30T13:58:31.603Z",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 403"
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "After School Africa",
@@ -29,7 +29,7 @@
   {
    "name": "Scholars4Dev",
    "ok": true,
-   "added": 3
+   "added": 4
   },
   {
    "name": "Class Central",
@@ -59,22 +59,22 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Egypt free training registration",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
@@ -99,7 +99,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
@@ -114,7 +114,7 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0
+   "added": 11
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
@@ -124,7 +124,7 @@
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -174,7 +174,7 @@
   {
    "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
@@ -194,7 +194,7 @@
   {
    "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
@@ -204,10 +204,370 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 7
+   "added": 0
   }
  ],
  "leads": [
+  {
+   "id": "b2319d3344fd",
+   "title": "SAP Young Professionals Program 2027",
+   "link": "https://opportunitydesk.org/2026/11/30/sap-young-professionals-program-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": "Deadline: Unspecified Applications are open for the SAP Young Professionals Program 2027. The SAP Young Professionals program is a free, full-time training initiative for recent graduates who are unemployed or underemployed and eager to lau…"
+  },
+  {
+   "id": "d28b46f9ba36",
+   "title": "Sage Impact Entrepreneurship Program 2027",
+   "link": "https://opportunitydesk.org/2026/11/30/sage-impact-entrepreneurship-program-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Deadline: January 15, 2027 Applications are open for the Sage Impact Entrepreneurship Program 2027. The Sage Impact Entrepreneurship Program, delivered in partnership with Sage Foundation, supports early-stage startups developing B2B softwa…"
+  },
+  {
+   "id": "3ef3704b6ea4",
+   "title": "The Merck Group Innovation Cup 2027 for postgraduate students Worldwide (€25,000 prize and fully funded trip to Darmstadt, Germany)",
+   "link": "https://www.opportunitiesforafricans.com/merck-group-innovation-cup-2027-for-postgraduate-studentts/",
+   "source": "Opportunities for Africans",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": "Application Deadline: January 31, 2027 Applications are now open for the 2027 Merck Group Innovation Cup. At the Innovation Cup, several teams run in parallel, covering the areas described below. Based… The post The Merck Group Innovation C…"
+  },
+  {
+   "id": "2901ecb83512",
+   "title": "Ruth First Scholarship for Southern Africans at Durham University",
+   "link": "https://www.scholars4dev.com/ruth-first-scholarships-for-southern-africans-at-durham-university/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "The Ruth First Scholarship is open to students from southern Africa with a commitment to community and voluntary work. The full scholarship covers tuition, a living allowance, accommodation and meals, and flights for a one-year taught Maste…"
+  },
+  {
+   "id": "cdaf55535571",
+   "title": "وزارة النقل تطلق الدورة الرابعة من مبادرة «سائق واعٍ.. لطريق آمن» للتدريب المجاني",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpV001cVpGaUtxeEwwNUpzZWJXTHlYZEpoLTRTczhWSHBQZjJPeGw3akRXdGsxOFB2dHI3ZGE5a05JejctWWxOV0tmbkk1cERQbUdvR2JB?oc=5",
+   "source": "بوابة الأهرام",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "65414ca61e0b",
+   "title": "تدريب مجاني وفرص عمل.. وزارة النقل تطلق الدورة الرابعة من مبادرة «سائق واعٍ.. لطريق آمن»",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBiOWRQV2ZhSk1pdVAxT3dLM08zeE5nanFkTTlHNWZ0ZjZybm5rMzhwTWdaaURING05ZW1YVWlOTVNYTXh5QkE?oc=5",
+   "source": "مستقبل وطن نيوز",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "fe74366d90ff",
+   "title": "النقل تطلق الدورة الرابعة من مبادرة «سائق واعٍ.. لطريق آمن».. تدريب مجاني وفرص عمل للمتميزين",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoNF9MTmRaQ2VaSWpSSnk0czcwSGEtMDB0T1E4NlBMXzM4MlR3WW1EZzJIYWlpMzZuRk95ckEtRklRU2JfbFd0SlhIWXRLV2t2M1E?oc=5",
+   "source": "أصول مصر",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "316ce06f0a7d",
+   "title": "النقل تطلق الدورة الرابعة من مبادرة «سائق واعٍ.. لطريق آمن» لتدريب سائقي النقل الثقيل والحافلات مجانًا",
+   "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNNWRLc1kxTEFBSnJqZHdGTHRZWkw0MUdYWW15YUs0WUwtZkZ2aVZ5SnhyLVpZRHFDYS1ocGJnajVpWkxlOHd6U1ExNlA5cC1rMU0xSnlCMFY3N2RCV1BvMC1wTjYyRUJMRDVmZGdSdVRGWlE5NjFILXhhS1RSbTNITmRGV2pCaDFGRk5kVld5b3UtUDZaNHRQWk5BQ1lnNlp2SVUxVXgzeVFIZFB5NFJHVXJJUk9ldlRiNXhDT2s1SWJLRHktMWg2ci00bGVWVzlWRlhjRDBCS1U3YmtlOTlJNGFfVGhUTkNMei14Vk1ITzM2NEU5NmNzZEdaZ2JBWEZCYllSeXJfMktjaGVUZE5XZEpYR2ZZZi1FWlc5UlJGUWlhMkVEZlM0UnBQTVBRRUwzMDFlMjhvR2gwcjFZeDJr?oc=5",
+   "source": "اوان مصر",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "4846ea121fab",
+   "title": "النقل تطلق الدورة الرابعة من مبادرة «سائق واعٍ.. لطريق آمن» مجانًا.. وفرص عمل للمتميزين",
+   "link": "https://news.google.com/rss/articles/CBMi-ARBVV95cUxPLWpvc213T2o3OVhwWlNkdFA1N1lrTTFyUjkwUWJVLVdydGZaMDByS2xJdk8tcWhaWFhNNDhKZng2NTJCTHdPV0xEZWRrVldxQzE5MkE0TlhzM0ZaS2NRSFpCTlVNUnpkUEgtTHpiUDhvX1dqYUdRYmpBa1VvRkZPQmppdUstOHlDZ1huV0ZDSW1nR0F5MWFFT3lzR2toNkMyRWZPYTd6d2hTeHhIS3QwMG9QTWxkN1lUSm1MWU5oUV94X2p3V2o5VTU5TDczbE8xZWppMUVxWGtTM0NZekpmeHh2VWYwank2UmdBTEMwX2VZd01odmZzRmxfSnlYRHVkWkxMV2w2YjVQVl9YWUFLUTVWdjhoMzZlTGVuOTVBeWp1b2tPUmtYbFZ2a2tTTm5iR0FzR016bm1ZZEtoMkpTYlhacjI3QjMzRmRWbXJzamU2cHVGQ1B6Q1VCQUUwUTVkd1VhUGF4Z3piazlZY0Z0VEVOLW5ZREM0S2lLRFRBUVN2ZXVCY3JuMkE2VktxMFBpcnNrUXNkbzJZWHNTTjBkS1JYR2xldEhuYk1KQ2YtamtxVzZuRnVEVkh2OXJMVGlLLXVGdUdPSVZJTFBsUWlBcjZtTEF3RnRBcVZJQ1duaXBKOUJGNjZuM0t4aDM2eFJ1R1FRRlFkZmxDV3g0aTVXUjM0eUVSSjZVcnJQLTJzY2tOZkNCOG1vNm43VGRJeEs3Y2tXeXF6MXFQbEEtM0l6QTg2cldnNksxekZQTHhNUjhLNHBYa25MSk16UHI0WGVqUnlpczQwakw1eVp6TWNDazYwTWR2UXlocEF6Z3h3U2xCTGwydVlxNQ?oc=5",
+   "source": "مبتدا",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "80e369db6991",
+   "title": "النقل تطلق الدورة الرابعة من مبادرة \"سائق واعٍ.. لطريق آمن\" مجانا - صوت الأمة",
+   "link": "https://news.google.com/rss/articles/CBMivwRBVV95cUxPWEs3N0NRQjk4YWM0a21oTkQ0NDcwNXFjbHB5MElEUVlEMG8yOEZxbjZPMndVdE1xSVFXWlBFWll3WWF6dld2dkdRX2pwWWxvQmhoYTI2blhTS1pVVXBfNXNwODlpR1dvdDVFdkRtdWNpYlA5Qy1IYnBKRVR0cXZGVENDd3VfSlgzeWJPLWtibDFBWk5JNzJObG00YlNycHBlVkt4SER0cVRNcXZFb2ZBVzZPdVhLaWV5Zm1BUGxTdDdOMWdRTHdncHItUFJpOXJGYXBkUHh6UUZiVXBQbk10X1V6djJwU1pVa25mRkpkckRiVWY1YkFLLWNCMkRYZUloYTR2SWJmd1hla3NTekNvNjVxV1o1QV9HTzZJalpwQXhTV0djbHZBOER4OXhWQVpvXy1UNzJUakZva240ZDFPWk56elh6STgxcEs0ekV0a1V2RGtvTWRXSlIyR2NjTW5LeDRzWmJjYXpDQ1BjWWtZRnNpQzdXSXNYREp1R1lHMlV1MC1QcktYalprTWVrRi00M2Vqd25EaWYzaHFKYjlqWlJxNGdRYlN0NXJia0pLMTJ2bGt6VmVtLVFqUkhEVTZ2VG5VM1lzOUE0eVJEdkpHQVdoWXBSZWxWRnN5ajc1bzlxdXhqZzlsaFNIamExRVZvN2JsWkh4dEo5WkJ3SDBKNF9ZWW5zZ1hVRDVXN2lVcVB5RFUzZUJmSFJYWXlTWjhPWDNHc0JJSU1ROXAycjZWcG9CcFFhTjYxUzRPMWY2MA?oc=5",
+   "source": "اخبارك نت",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "8127cb646ed2",
+   "title": "النقل تطلق الدورة الرابعة من مبادرة «سائق واع.. لطريق آمن» لتدريب سائقي النقل الثقيل والحافلات مجانا",
+   "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNbDZic1RSZkZTTVllaW41cjZnSWVIbVBlYXRwRXg3cVczMGxsVUgwajUxejlzc0VUMk5wdDRySXZJcUEtcEUtTk1zZHFPS3lGNkhHb0x2YjVndGJHZFhDdXZXRkpBNm1PVWVMN0hRSjFHa1dTS3R0T0RTdklzRkdZNG9Ec0NTM3VaTFNqdXpGYTFTRGpZa2NpdllKa2tyNVU1VW9MZFVEbDktSWVHOWtOT0xlbU45RUdVYnVzaS1UNmhSQTJFTk9PVTF1QmdRMUl0N1ZLSkxhX294cjJicmJ3RkM4VDFtUVNhYlNOeDRHbVhyekFQS1hyQkJZSW02Tl9haWljamU4akE1d0p2bG1sb1hBVC1Pci11ZVU5emU5S1lVQ3R2Y0RmSV9GTHpVaUU?oc=5",
+   "source": "موقع الموقع",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "97b2760d10b8",
+   "title": "رابط التقديم في براعم مصر الرقمية 2026.. الشروط والأوراق المطلوبة و3 مستويات تدريبية",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55cjNVS1paWmVmSUVMd0xBWWVleG9UbDNpNGlfMWZpeEpCc1YtSTdxcy11Q1g3UHRrdU5VekdoVE41Nkk3M0UxMw?oc=5",
+   "source": "الأسبوع",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "04488e764181",
+   "title": "Ghent University Scholarships in Belgium 2027 | Fully Funded",
+   "link": "https://www.opportunitiescircle.com/ghent-university-scholarships/",
+   "source": "Opportunities Circle",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Looking to study in Belgium? Applications are open for the fully funded Ghent University Scholarships 2027. The Ghent University Doctoral Scholarships 2027 are an excellent opportunity for international students who want to pursue doctoral …"
+  },
+  {
+   "id": "eeca63b88379",
+   "title": "Top 15+ UK Scholarships for International Students",
+   "link": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Do you want to study in the UK for free? The British Government and UK Universities provide scholarships for international students who wants to study in United Kingdom. See the Top 15+ UK Scholarships that are available to international st…"
+  },
+  {
+   "id": "4bc0012c6b2d",
+   "title": "ASBS Global Impact Scholarship",
+   "link": "https://www.scholars4dev.com/asbs-global-impact-scholarship/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Brief description: The Adam Smith Business School (ASBS) Global Impact Scholarship seeks to attract exceptional students from diverse backgrounds who aspire to make a meaningful difference in the world. This award supports individuals who h…"
+  },
+  {
+   "id": "96430b6699ec",
+   "title": "Top 20+ Scholarships in Sweden for International Students",
+   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
+   "source": "Scholars4Dev",
+   "date": "2026-11-23",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
+  },
+  {
+   "id": "deb22d33b291",
+   "title": "AbbVie: Data Science Program Lead II",
+   "link": "https://weworkremotely.com/remote-jobs/abbvie-data-science-program-lead-ii",
+   "source": "We Work Remotely",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Headquarters: North Chicago, IL, United States Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomo…"
+  },
+  {
+   "id": "4a1d295cab22",
+   "title": "Over 130,000 learners sign up for free AI workplace training across the Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTTltakxXd0YtV2xkWXVnN1hRVnhDSDdxekt5dFFaX0VGQVRnWHFRSTdtZDBncmZvX0hGamhCdGx0MmxWcTUwejBnclRYMzNYNXY1Sjh5Tk5hNnVBSHM2eWZRRkctYlh1ZTU2bEdqaUYySFNkM0VyYm1jZWJ5QzZUYjZXbGZFVFBORk9INFEwTXFySUNCUDNpRVV3YXpvbFBtNnlmRFp2UHZTQ0M3YTBVRk5yeGtqZ3gtbHN6RFJTWkpFNHJZckU5MjZHdzM3WWpjRTlmRkE5bE12RC1tWWtuX0ttbw?oc=5",
+   "source": "People Matters Global",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "699629eef79f",
+   "title": "Tamil Nadu plans fully funded overseas study scholarship",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTRWclVsV0hVdDRLcXN1VHV4alRDaEJCN3otb2FuSjZrYVFuWXYwZmpmQ1dZMTR6RHhVSEtHTTFCNDdqZjN6ejFmQmVHS3Ixa011RFMycDRFZV9oaDltNmxtekJabGp1Ni1XeHBWQThWTmw2NXltMW1uMmZLTFZZYlpwTXZLQ0lyTGU0bmppdnMyTWxNaGRTeEpvckxON3QyZkYwWHFadGVaNlhEZzZIREdvS0FUOTh1Nnp6UzZQY1JVMmM?oc=5",
+   "source": "British Council Global",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a5d77cc151e5",
+   "title": "HarvardX CS50’s Introduction to Cybersecurity 2026: Enrol in Harvard’s Popular Free Online Course on edX",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZbTVIVXZ0OGZ4QkdhRmllVDZrVU5GWlNFUTd5TzBybzN2ZFpIanNvTmhPNFpRc2VTLVNjbUQ2eFRCNEpwdS1aLVpwTUVidGljaEh5QlBPczBPSUVHdTFCTDR3LXctdUFyZGY4QWxB?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "50475fb05313",
+   "title": "From Classroom to Corporate: How Free SAP Learning is Shaping Careers for Students",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMVBKc1pTRFMwS2wxaE0yRHpjVGN0UnhWNFlBNW1WT0Zhdl9UU0l2ZV81NGdrU2hzOVlQcE1LQXB4bHQ0bWotUFdCa1o1N2MxTUFNTmE1d2JEbkYyekg3QWl2T2haTWNDSnFTU3hvdmtvanFqMkVSWS0wVzhCUU80QU1Ec3A5ci1SMXFySGFPWmRnd0dWNHpkaTJPSVhxR0dvNVVmUlRGM2RBRXhjcjRLYWlzVjVqX1pwWkhmdnFxejEwMzB4STdRajdJWVU?oc=5",
+   "source": "ANI News",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "39cf18e5e4f2",
+   "title": "5 Startup Grants to Launch or Grow Your Business",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWNnUDZ4MkdSZmJiMGFPNnl6VkdZR2w3aFA5MDFLZUZXVHhGVXVOR3NPT2Z1cThMWGNaRHFBYVJNYVNuaWpnZHJHbXdWeXZMWTBNb2xqc1Q1ejloX3gyQ3hvcmplY2h5RnVTdzlSYlUzY2ZEU05mZHloVkFpN1RKMlRmc243M3B1X0hCZjY0SQ?oc=5",
+   "source": "GrantWatch",
+   "date": "2026-11-27",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a6dac23095c7",
+   "title": "النقل تطلق الدورة الرابعة من المبادرة الوطنية “سائق واع … لطريق آمن”",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPNjV3cnlhdHpyRGxORTVFclZBOE1BSkY2cDliUW0tUUVpeXR1OGQyOTNIZzNpUXhSX3AwM0RxYWZSUjJLSTFLSERTSVl5bjQ4SFB2cGhLamxGOEJSdVQ3c0w4TGJ1NmZZU21TS3Y1SmVHSXNUTkZGYUs5RTF6Snc5UnBadlFVTFJVeUx0ZGIxdVphbVM2eUdpbWZ5alpzNkQyS3VjbC1CNU8yZjM0TzI2eGJPcVZIMXFicG9OMzRFd1NFNGJta2FxTmZTd191VENiNmpaQlljbUh2OEQ4R3F6dlAycHZlSWJ5LU1nTlVpN29SWFRHbDlRbmsxY2VPT3NsaF9sS1ZGQkpQXy1HM2U5ZEdvUDY3SFl0WGZ5M1pUQWh6aEItRHNOQnFEVW9ZcHcwbThFRkNubXJRc0tWenc?oc=5",
+   "source": "قناة النيل للأخبار",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "9ef8619a95fe",
+   "title": "وزارة النقل: تدريب مجاني وتأهيل مهني لسائقي النقل الثقيل والحافلات",
+   "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPbHB4T1NMM3AxYVdxQ1lxTUlvV0NITWEzcHJaTjZ1X2tfWWxpYVdEZk5OM0lDWmF1RVhkY2RiZXhIcEVCRWFaTUR6VlRsbWQ3Z2o5NnpaWTQwOWhoMmlRSXZERFNUWXA1dGhDQndGUFFpb09VMmhWTENVdVZPWG1YUk5aSFpUbWxEc3A0dWxZYXZ1bVg0cjNDbE5xZHVRQVJqdGlpZGlmczZ6ZHhtTUNBMFBKOU1yZUEweHJYZENUZ0daREVBdm9pOE45al9zcnpfNzVVUF9fX0ZrU2lNSjVSci1uSjF3WVZaQ1k5UUdFbVB5U2Q4ZzlmZGlQSU1NamFFZVBzRlpJY0ZvOGJVT2RsVTJxbHB3OUM4RE0wTFFFWWQ4TnRMeUVXa0RWZUI4RFJfdF84U01Ud3hIWTRpY0luUzhaaGEtdDhQLUtXX05DZ1AtS3NrdzZna0VnRTBnM0JNcW1yN1lnS29jZzAwczRzakV0cHVuNF9DMVZiQ0I0aFdsa0h6U2w5b3N4cXRDbml0QVo3MmRUSHhDaXdLRm1FTXZjZEtMVXRXTk55aDA2Mm80TVhYOTV5Xzh6MjhlSnlGRXVtM2s1c2hXUi0tNjJZZmh2YlY3YU5DRWl1UGcxbjZyaWRzQVFUQW9vU0ZuWjFCbndwandpeG15bGNkRUl3cHNQUjJtZ3g3ektORWZfVVMxcEU2bGhFcXRuTWFmOGprOHYxS3pBUE82dWJPemRMNkhMMTB3RVNwNVlxT3pUTnJVR3AwVGVZ0gHHBEFVX3lxTE9scHhPU0wzcDFhV3FDWXFNSW9XQ0hNYTNwclpONnVfa19ZbGlhV0RmTk4zSUNaYXVFWGRjZGJleEhwRUJFYVpNRHpWVGxtZDdnajk2elpZNDA5aGgyaVFJdkREU1RZcDV0aENCd0ZQUWlvT1UyaFZMQ1V1Vk9YbVhSTlpIWlRtbERzcDR1bFlhdnVtWDRyM0NsTnFkdVFBUmp0aWlkaWZzNnpkeG1NQ0EwUEo5TXJlQTB4clhkQ1RnR1pERUF2b2k4TjlqX3Nyel83NVVQX19fRmtTaU1KNVJyLW5KMXdZVlpDWTlRR0VtUHlTZDhnOWZkaVBJTU1qYUVlUHNGWkljRm84YlVPZGxVMnFscHc5QzhETTBMUUVZZDhOdEx5RVdrRFZlQjhEUl90XzhTTVR3eEhZNGljSW5TOFpoYS10OFAtS1dfTkNnUC1Lc2t3NmdrRWdFMGczQk1xbXI3WWdLb2NnMDBzNHNqRXRwdW40X0MxVmJDQjRoV2xrSHpTbDlvc3hxdENuaXRBWjcyZFRIeENpd0tGbUVNdmNkS0xVdFdOTnloMDYybzRNWFg5NXlfOHoyOGVKeUZFdW0zazVzaFdSLS02MllmaHZiVjdhTkNFaXVQZzFuNnJpZHNBUVRBb29TRm5aMUJud3Bqd2l4bXlsY2RFSXdwc1BSMm1neDd6S05FZl9VUzFwRTZsaEVxdG5NYWY4ams4djFLekFQTzZ1Yk96ZEw2SEwxMHdFU3A1WXFPelROclVHcDBUZVk?oc=5",
+   "source": "Masrawy",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a8e0df7e26ad",
+   "title": "إطلاق الدورة الرابعة لتدريب سائقي النقل الثقيل والحافلات مجانًا",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBNUnBhZ2owakFDc3FyeG16aW5QV01obEhGZUE5U2lFQ2pUZXh3enRxTzRCWG1IYm4waVJtQ1pLelhLVHNmVzZaS1dEY3hZZ3JIZXB3?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b6c5829658a4",
+   "title": "وزارة النقل تطلق الدورة الرابعة المجانية لتأهيل سائقي النقل الثقيل والحافلات",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vbXNmOWRtS2dfaWNkR09RaXBTaE9Tdm1xT2ItXzQtd1laMVBieUVZTkZtOExZNnZ0WkJYQzRKOEJ3cnBqOWFfMEc4MURmME5ubjBF?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "4463bbbe383f",
+   "title": "بنك القاهرة يطلق شبكة شركاء SME+ لتقديم عروض حصرية وخدمات قيمة مضافة لعملاء المشروعات الصغيرة والمتوسطة",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iLUVFSEdHUk44RlFnYXBlMHZZNlBOSENMTW5EWmVEUjhCUUhCSnFIY1drRHdwbVUyM182clNqZkhncGltam1F?oc=5",
+   "source": "بنكي",
+   "date": "2026-11-26",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "fe0277468680",
+   "title": "iReaShare Android Manager 2.4.58",
+   "link": "https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Android Manager, featured-packed data transfer and management software for Android phones and tablets, helps users efficiently transfer, back up, restore, and manage their contacts, SMS, photos, videos, music, apps, etc. * Preview, select a…"
+  },
+  {
+   "id": "1311a359c89f",
+   "title": "100 Realistic Sky Photo Overlays",
+   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-11-21",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-11-30",
+   "foundAt": "2026-11-30T13:58:31.603Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "2bc966d7b646",
    "title": "The African Research Universities Alliance (ARUA) Early Career Research Fellowship Programme 2027 for early-career African researchers (Fully Funded, plus US$2,000 monthly stipend)",
@@ -269,66 +629,6 @@
    "summary": ""
   },
   {
-   "id": "0b9df74bcf23",
-   "title": "The National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship 2027 for young people worldwide ($500 Stipend, Part-time and fully remote)",
-   "link": "https://www.opportunitiesforafricans.com/the-national-geographic-society-the-nature-conservancy-marine-and-community-conservation-externship-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Application Deadline: January 24, 2027 Applications are now open for the 2027 National Geographic Society & The Nature Conservancy Marine and Community Conservation Externship. The National Geographic Society + The Nature… The post The Nati…"
-  },
-  {
-   "id": "aeac9532993e",
-   "title": "The International Capital Market Association (ICMA) Scholarship Programme 2027 for young professionals.",
-   "link": "https://www.opportunitiesforafricans.com/the-international-capital-market-association-icma-scholarship-programme-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 International Capital Market Association (ICMA) Scholarship Programme. The International Capital Market Association (ICMA) offers an annual scholarship programme……"
-  },
-  {
-   "id": "96430b6699ec",
-   "title": "Top 20+ Scholarships in Sweden for International Students",
-   "link": "https://www.scholars4dev.com/scholarships-in-sweden-for-international-students/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-23",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Do you want to study in Sweden? There are a considerable number of scholarships that are being offered by the Swedish Government and Swedish Universities to attract international students like you. Read more » See also 15 Development-relate…"
-  },
-  {
-   "id": "8b4caeed996c",
-   "title": "EPFL Excellence Fellowships for Bachelor’s and Master’s Students",
-   "link": "https://www.scholars4dev.com/epfl-excellence-fellowships/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "2027-28 EPFL Master Excellence Fellowships are open to outstanding students of any nationality. The fellowships pay CHF 10,000 a semester for a Master's degree at École Polytechnique Fédérale de Lausanne in Switzerland. Your Master's applic…"
-  },
-  {
-   "id": "ece97966124c",
-   "title": "Politecnico di Milano Merit-Based International Scholarships",
-   "link": "https://www.scholars4dev.com/politecnico-milano-merit-based-international-scholarships/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "2027-28 Politecnico di Milano Merit-Based International Scholarships are open to international students. The scholarships are towards English-taught Master of Science programmes at Politecnico di Milano in Italy. Deadline is 15 December 202…"
-  },
-  {
    "id": "e717af4e2d13",
    "title": "SAP (XTRA:SAP) Stock Forecast & Analyst Predictions",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZkY0eWVFREladGxvQmJBWXktWHBKTGVqTUNSSXV2d3hESmZxcEtGaHZmNFdnR1VRak15QU5ZWkRBV2cwSDBJQk93dzR5bUh1MFFualdsbExJUU5xLThSTFVYNnJMLUxYWU5PbGZOMUlIakM5?oc=5",
@@ -363,30 +663,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": ""
-  },
-  {
-   "id": "1311a359c89f",
-   "title": "100 Realistic Sky Photo Overlays",
-   "link": "https://www.giveawayoftheday.com/100-realistic-sky-photo-overlays/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-21",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Turn every photo into a masterpiece with over 100 Realistic Sky Overlays. Speed up your workflow with a universe of cinematic photo overlays! Transform every photo into a masterpiece with these overlays! Adding overlays to your photos can h…"
-  },
-  {
-   "id": "064a6b837d71",
-   "title": "Coolmuster Mobile Transfer 5.0.37",
-   "link": "https://www.giveawayoftheday.com/coolmuster-mobile-transfer-5-0-37/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Have no idea about how to copy data from an old phone to a new one since they are coming from different manufacturers? Mobile Transfer is an outstanding tool to help you move data from one device to another without damage. NB: one-year lice…"
   },
   {
    "id": "e1cb75223bac",
