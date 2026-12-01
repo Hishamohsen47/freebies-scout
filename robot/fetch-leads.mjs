@@ -52,8 +52,8 @@ const SKIP = [
 const SKIP_NEWS = /job cuts|layoffs?|scheduling software|compare top|\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|يفوز|فاز|تتويج/i;
 const SKIP_SOURCES = /vietnam\.vn|voi\.id/i;
 // A title that names another country, and nothing broader, is probably not open to you.
-const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;
-const OPEN = /egypt|(?<!south )africa|worldwide|all countries|developing countries|mena|arab|مصر/i;
+const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southern africa|west africa|east africa|sub-saharan|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;
+const OPEN = /egypt|(?<!(south|southern|west|east|central|sub-saharan) )africa|worldwide|all countries|developing countries|mena|arab|مصر/i;
 const TAGS = [
   ['Language', /\b(german|italian) (course|language|class|lessons)|goethe|deutsch|italiano|sprachkurs|ألماني|إيطالي|الألمانية|الإيطالية/i],
   ['Software', /giveaway of the day|sharewareonsale|100% (off|discount)|full version|\blicen[cs]e\b/i],
@@ -143,12 +143,18 @@ const now = new Date().toISOString();
 const today = now.slice(0, 10);
 const cutoff = new Date(Date.now() - KEEP_DAYS * 864e5).toISOString().slice(0, 10);
 const key = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+// Near-duplicates: the same story from several publishers. Two titles sharing most words count as one.
+const toks = s => new Set(key(s).split(' ').filter(w => w.length > 2));
+const kept = [];
+function isDup(title) { const a = toks(title); if (a.size < 3) return false;
+  for (const b of kept) { let n = 0; for (const w of a) if (b.has(w)) n++; if (n / Math.min(a.size, b.size) >= 0.6) return true; }
+  kept.push(a); return false; }
 
 let old = { leads: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 // Old leads are re-checked against today's rules, so tightening a filter also cleans the list.
 const bySource = new Map(SOURCES.filter(s => !s.news).map(s => [s.name, s]));
-const byId = new Map((old.leads || []).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).map(l => { const s = bySource.get(l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; return [l.id, l]; }));
+const byId = new Map((old.leads || []).filter(l => !isDup(l.title)).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).map(l => { const s = bySource.get(l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; return [l.id, l]; }));
 const seenTitles = new Set([...byId.values()].map(l => key(l.title)));
 const report = [];
 
@@ -172,7 +178,7 @@ for (const s of SOURCES) {
       if (day < cutoff) continue;
       const id = createHash('sha1').update(it.link).digest('hex').slice(0, 12);
       const tk = key(title);
-      if (byId.has(id) || seenTitles.has(tk)) continue;
+      if (byId.has(id) || seenTitles.has(tk) || isDup(title)) continue;
       const tag = s.tag || (TAGS.find(([, r]) => r.test(title + ' ' + desc + ' ' + s.name)) || ['Other'])[0];
       const summary = desc ? desc.slice(0, 240) + (desc.length > 240 ? '…' : '') : '';
       byId.set(id, { id, title, link: it.link, source, date: day, firstSeen: today, foundAt: now, tag, score, summary });
@@ -190,7 +196,7 @@ const leads = [...byId.values()]
   .sort((a, b) => (b.foundAt || b.firstSeen || '').localeCompare(a.foundAt || a.firstSeen || '') || (b.score || 0) - (a.score || 0))
   .slice(0, MAX_LEADS);
 
-await writeFile(OUT, JSON.stringify({ updated: now, sources: report, leads }, null, 1) + '\n');
+await writeFile(OUT, JSON.stringify({ updated: now, lastMessage: old.lastMessage || '', sources: report, leads }, null, 1) + '\n');
 const added = report.reduce((a, r) => a + (r.added || 0), 0);
 console.log(`leads.json: ${leads.length} leads (${added} new today)`);
 for (const r of report) console.log(`${r.ok ? 'ok ' : 'ERR'} ${r.name}${r.ok ? ` +${r.added}` : ' ' + r.error}`);

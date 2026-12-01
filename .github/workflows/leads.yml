@@ -3,6 +3,7 @@ name: Daily leads
 on:
   schedule:
     - cron: '23 3 * * *'   # every day at 05:23 Cairo time (03:23 UTC)
+    - cron: '41 5 * * *'   # backup run at 07:41 Cairo in case GitHub skips or delays the first (sends no second message)
   workflow_dispatch:       # adds a "Run workflow" button so you can run it any time
   push:
     branches: [main]       # republish the app whenever you change a file
@@ -27,6 +28,13 @@ jobs:
           node-version: '20'
       - name: Collect leads
         run: node robot/fetch-leads.mjs
+      - name: Morning message on Telegram
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: node robot/telegram.mjs
       - name: Save leads.json
         run: |
           git config user.name "leads-robot"
@@ -35,13 +43,6 @@ jobs:
           git diff --cached --quiet || git commit -m "Daily leads $(date -u +%F)"
           git pull --rebase --quiet origin main
           git push
-      - name: Morning message on Telegram
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: node robot/telegram.mjs
 
   deploy:
     needs: leads

@@ -31,6 +31,11 @@ if (!CHAT) {
 // ---- dates in Cairo
 const cairo = new Intl.DateTimeFormat('en-CA', { timeZone: 'Africa/Cairo', year: 'numeric', month: '2-digit', day: '2-digit' });
 const TODAY = cairo.format(new Date());
+// One message a day: a backup schedule may run the workflow twice; a manual run always sends.
+import { writeFile } from 'node:fs/promises';
+const LEADS = new URL('../leads.json', import.meta.url);
+let leadsDoc = {}; try { leadsDoc = JSON.parse(await readFile(LEADS, 'utf8')); } catch { /* none */ }
+if (process.env.GITHUB_EVENT_NAME === 'schedule' && leadsDoc.lastMessage === TODAY) { console.log('Already sent today\'s message.'); process.exit(0); }
 const utc = s => { const p = s.split('-').map(Number); return Date.UTC(p[0], p[1] - 1, p[2]); };
 const days = (a, b) => Math.round((utc(b) - utc(a)) / 864e5);
 const MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
@@ -91,4 +96,5 @@ let text = parts.join('\n');
 if (text.length > 4000) text = text.slice(0, 3990) + '…';
 
 await api('sendMessage', { chat_id: CHAT, text, parse_mode: 'HTML', disable_web_page_preview: true });
+if (leadsDoc && leadsDoc.leads) { leadsDoc.lastMessage = TODAY; await writeFile(LEADS, JSON.stringify(leadsDoc, null, 1) + '\n'); }
 console.log(`Morning message sent: ${week.length} deadlines, ${leads.length} new leads, ${games.length} games.`);
