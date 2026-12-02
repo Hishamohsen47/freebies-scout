@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-01T21:32:20.069Z",
- "lastMessage": "2026-12-01",
+ "updated": "2026-12-02T00:15:55.315Z",
+ "lastMessage": "2026-12-02",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 5
+   "added": 0
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "After School Africa",
@@ -40,12 +40,12 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -74,8 +74,8 @@
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-   "ok": true,
-   "added": 0
+   "ok": false,
+   "error": "HTTP 429"
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
@@ -90,7 +90,7 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
@@ -120,7 +120,7 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 1
+   "added": 3
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
@@ -130,7 +130,7 @@
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
@@ -140,7 +140,7 @@
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
@@ -185,7 +185,7 @@
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
@@ -195,7 +195,7 @@
   {
    "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
@@ -209,6 +209,90 @@
   }
  ],
  "leads": [
+  {
+   "id": "a2689c84897d",
+   "title": "Her Startup Cohort 2.0 Offers Up to $5,000 in Funding for African Women Entrepreneurs",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRF9jZkN0MW96dHlwRHBRaGJPZHZHdTVGckszTE5pOXZaQ3lNMERWdTdOX3AzRXVTQlJWTWhNX0g2MzM3ZlAta2d1WWpCRDFIWFNLS0dTU0o5b3pQVzVLY2dKdHNjbEdwNkl6MXhOeVZuMGVFejVSY2c2TUM4TU9mQXc2R1MwLVpoazFMUkx1dzZvanVWVlVjVDEzdTVHeTVRbm9zb2h4Q0dYU3N5S21McDJzOA?oc=5",
+   "source": "Tech In Africa",
+   "date": "2026-11-27",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3ad5adc77eae",
+   "title": "Call for Applications: Zoom AI Launchpad Startup Grants 2027 (Up to $150,000 in Credits)",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVDNPOXRXZzA3UkY5WC0xMlZGY3paUXpoTHVoWUI0MEpjMEwzTUM1RE9pTDNlTndzLUlWYWQwNWF3dG1ZNDBRR0Z2ZUdTTU9HTF82M2FyRVFqOHVURmJyYlpkV3lrQVBYVDBXRkI4MDFZdmU2WnZIeUZ5Q2x0Vlg1T2c3eklqZ3k1NjltdU8xVTZGUE5YbHdDUHZoZ29Rek9ueDNTNGRVZlNEM3VVYWRzWHpIaw?oc=5",
+   "source": "MSME Africa",
+   "date": "2026-11-18",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "8893144b5128",
+   "title": "طلب منحة تعليمية داخلية لغير السعوديين.. الشروط وخطوات التقديم والأوراق المطلوبة",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aeTd6MkFucDB3MlNfckRubU94YkNhYmd3cmRVTm9ENmpTU0FvRFRub3d2NDBwaEcwTk9YWUhDOUZDa05HWGFUVHU4cm5ZRkZFYnh4S0t0N3EyVWh0dXFR?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-01",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "990cb778f8cc",
+   "title": "بإجمالي 885 منحة واستثمارات مجتمعية 56 مليون دولار.. \"المصرية للتكرير\" تحتفل بمرور 11 عامًا على إطلاق \"مستقبلي\"",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxOOERWUHp0OXlXSTdySHN1dGZNc0lmWlJkQVVnU3FDbVB6Z3VOYjVEX3ItZ0NpTHhSRjNFQWdMd1FIa3pvcWM4QlA5djZxZDZfa0lpV1lCaVVURTRLTVI2SExqRkJqZ0U5OFZWcWVTb3JfNTR3ZHR2QnQ5YzBPWWhTd3RZcFRMT21vT0tWQmZnU2kwN0xYWkxSSlQ2bFNsTXhOWk5YR2w0YXBkSmE4ZGxUdWpVNXgtSUpUUGN0ZEFIODlzalNPMUtnZ3FEMG1zS2dlRlBKR2NPVEhyT1FoMzRJUVRUa0ktSlJVZXZoTDVYejBicVJ1N0ZWbHFUOUFpX3N4VnhvZmdRWFEzZmo3SFRxX21mQ2FMaXFMSWt6VnlBME9JcEFhWWJYZld2MWoyV3BKSEtxWE5zd1k5Y3pDUjg3b3c5VXBYWmZabXJzc2RKWHJybHV6OWN5TWF5RU4tWm1BZVB5UFdOem56MzZ0b0h3Sg?oc=5",
+   "source": "تليجراف مصر",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b4241cded572",
+   "title": "بحضور نائب محافظ البحيرة.. «مرونة» يختتم فعالياته بأبو المطامير بتسليم منح مجانية لـ45 أسرة ريفية",
+   "link": "https://news.google.com/rss/articles/CBMixAVBVV95cUxQZ1hiZ2hiai1JWVBybVh5SUdGSmNNVjY1dERweUlsbGxNTllaRDdvZTV0dFNrNlNnTnJoN3ZRQzl4R24wNld1aUdDZlZLLVBucUUxUmM5dDRvZUlRYTNRNlVvZDNsemdXXzJ0VlVfSzBwS2ZsU3dtVjVGZXBGSldibWFFd2FDTFItdURadWNHcmJQbktWaDJCQXlqeTZBTjV6VlhpSmlRa2h1WDh5ekpkbER6Z2dpWWlqVHg1S19kYVN5dTFtSWxRa3lBem9PdWFmSWNKbWtEYi03QjlUUW53c1A2eExmalh4NHZfWGVFRG41dmtETVN3dWpEOVRaam5OUHBNV2U2eDhuSFRZa0prNVpRODRPWnJNUjN6blJIWUFHNFcwT3Z4UFI1aWVVblRUYUE3MWNYakFLSkJpdllQRHNLSDRvVUJ1NXI1VkFlM1pYeEdKUGJtNkhobFdwdFdJbTZIenhSdGYwQzlMXzdZeXBzVjVNX0t0N1lMRG1XbkpSQndEMXVqQ2FQYU9tY1Fpc0hvWkNRT2dtTTF1REpBVS1neG1sbnFBMVZOYmZmUUY4dU1iek5qenpQNmJrSzAtazFsaDRZNDZkUDhpT0Y5WTJ5cDNjaDFWMzJnaUR4ZDB3RENUdy0zWEpSYTU0Njd1MjY4UWt3SEZ0VWN4cTk0N0ZPVENvTzZ5Rlp2b0pCb2tnajREMEs2Wk80V29EcTVNaHRkOTd0dUhCUGdMZDJGeW5fTFdIeWk3M3dudFEwSm1CdGM1dkw0S0E2Q1hDYXNEdzVoaGNMaXI4NVNLbmVyOHlFYjI1b09oR0ZoazRRcGNwa2d0OXItbFJTZDZfeHlQdk9wUGZGejhFSXNqblBnZ21RNlhmWUVQUVVJV0tWcTVvR3Zld3VKazZZNG9OV2pnZ2hmY1ZuSFJTd19WbmFiNDVxc3Q?oc=5",
+   "source": "الخبر لايف",
+   "date": "2026-12-01",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e25795ce79fd",
+   "title": "وزير الشباب والرياضة يشهد مراسم توقيع مذكرة تفاهم ثلاثية بين الوزارة و«اتصالات مصر» و«المنتور» لإطلاق مبادرة «عبور» لتمكين 30 ألف شاب وشابة بمهارات تواكب سوق العمل",
+   "link": "https://news.google.com/rss/articles/CBMi-whBVV95cUxNOV9PQ0owaDFpcnFfdW9STU5IeE5wbzdLUF9VMkVmcG4tOGhERW16cUZTbHpLQzdHUTlzUEhhalFvWmtPU1JfUWk0QUY2OG5hYVZKYjQzZG1uRFZ3RWRTZkNjXzBjdHQwckxzM0UzblZxcTQxd3J0OXBzVjF0UkRRTjNWWGlDdHhMRW9KeWRmcGM3VVU1WEZGVzRuckZPcDVlZ1d0WVF0aUNzaHUwTzI1WFdzb1pxWUw1bDJXeURrNkFuTFR4ZVRFQUpxQ1pBa3dDQVcycEhNRkFKNG1TLWpmYXRHU0tJYTJHLUt0YlMybmpvN050UFVYRi03X2RTdDBNb1JtM3hIUDcyWHlYajJMUmp1dFlvMDNhdzFNekFOM3NnVmotT1o4LTFBSXpJUF9zM1YyX2NIelZDMVpUeEpYSGZLUERUekhKN0dPX3hUYWJFdDNiY21QS3F4cER6cWVjb0p0ZzJnMTRRWl9RaHRNQmU3UUwtOUVUdzNtbTlHSEN6bndUNHQwb0NPYjQwd1ZwTGRVNWY5RjVpcFBISmdXWXVUSlJZT0g3OXlRMnNqQ2k2enc5eWxfdE4yR29JR0JVZmRVNjR5YkxzNzdUZk5zSWxoU2UyNVlMbVhrTXp3ZG45Smp4cFJxWHk4OGpvX1BCMnN1QllzbUVMTzJnVnAwekxyT0RobXMtVm1CcjhvOEJWcnN1dFNvTFAxRkM5eXFpa3RkcHBQQ2JCVHBUVVR3ZlluejgwcUpzOEN5ZEtnRUNhQzJhckY4YTB0blMyaWU3eXhBOEtpa21vS3dYNFJRd1pidFJ0QjZDc2c2RGU0WDItenJKc2RsVzAwb3lCa01yLUpPUTlVUmtOUmJUQ0RwYkxvbjZWeVBFdU5qakwxTTRKLXNtQnQ2RVJWVkxrVzhtSFUtVGE0T2NjbDZPYTdkRjh5ODRCQUNqNHczak5TUmJyRjJjandtNDZHQ2tkVUI2YW93Z1ZWRlRzS1h6MEdCTWNXZlZFYXBHdVJfU1dxZDZlc0c5RndieWVzWEh3aGxsZWFvd0t3LVFGMjh2MldKT1VFbFBXSlhfQTBaM0VQRFcxbUU3d1dIQTZVXzNzSEg0NW41d1ZTd2JhcnhoY1pZcVZFYkNDeUJiQWI0TEhZMnVkWmxGU2RWVU45c0xnWi1KSndzRTRFSzdkM3k0R0o0TzdBWVZsck41RFBXNExwMEFhUXF5VHpKRF9uWkNLck5mZXlXejVCTE94ZDRIV0lzeXVHZUtPUWNKSkNpeTRWNGMwUUZxNkJIR3NrVUdoZmozd0VyWnR6NThOVlBlN3Q3MDhVbGJWVHhjd0g0UFNrUGZmZ29IYl80UkRfNVZWRDRwXzRfUkZxZ0lCMGZDbDJIWmtweHdfOWg2M1AtR2E3eTdKRG9ncVpUMXRnQ3lsa2pLbUk5Mjg2aC1wWElmNDI4d0d3WEZFTjN1N0ZEdHRuVzR3ZmpzcEc5UzlIbi1fWTJOZGx1eXc5OENpSl9DZmNpN19WMmdWXzlob21B?oc=5",
+   "source": "وزارة الشباب والرياضة",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-02",
+   "foundAt": "2026-12-02T00:15:55.315Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "e80ee76d4b4b",
    "title": "TaiwanICDF’s International Higher Education (Undergraduate, Graduate and PhD) Scholarship Program 2027 for study in Taiwan (Fully Funded)",
@@ -282,18 +366,6 @@
    "summary": "Deadline: December 9, 2026 Applications are invited for the United Nations ECA Senior Fellowship Programme 2027. ECA is the regional arm of the United Nations in Africa. Its mandate is to promote the economic and social development of Afric…"
   },
   {
-   "id": "81f705905cbf",
-   "title": "The AstraZeneca Young Health Programme 2027 AFS Youth Assembly Scholarships for young Leaders worldwide (Funded to AFS Youth Assembly in New York, USA and Geneva, Switzerland)",
-   "link": "https://www.opportunitiesforafricans.com/the-astrazeneca-young-health-programme-2027-afs-youth-assembly-scholarships/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-01",
-   "firstSeen": "2026-12-01",
-   "foundAt": "2026-12-01T21:32:20.069Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: December 15, 2026 Applications are now open for the 2027 AstraZeneca Young Health Programme AFS Youth Assembly Scholarships. The Young Health Programme (YHP) supports young leaders aged 18-35*… The post The AstraZeneca…"
-  },
-  {
    "id": "599fb60ba8de",
    "title": "The UNESCO-Equatorial Guinea Fellowship Programme 2027 for Young Women Scientists in Africa.",
    "link": "https://www.opportunitiesforafricans.com/the-unesco-equatorial-guinea-fellowship-programme-2027-for-young-women-scientists-in-africa/",
@@ -316,18 +388,6 @@
    "tag": "Grant",
    "score": 2,
    "summary": "Application Deadline: 18 December 2026, 11:59 PM WAT Applications are now open for the Aspire Coronation Trust Foundation 2027 Grants cycle. Are you a registered nonprofit organisation, social enterprise or… The post The Aspire Coronation T…"
-  },
-  {
-   "id": "9f4d548d606e",
-   "title": "Air Force Science & Technology Fellowship Program (AF STEP) 2027: Earn a $95,000+ Annual Stipend Through Postdoctoral and Senior Research Opportunities in the United States",
-   "link": "https://opportunitiesforyouth.org/2026/12/01/air-force-science-technology-fellowship-program-af-step-2027-earn-a-95000-annual-stipend-through-postdoctoral-and-senior-research-opportunities-in-the-united-states/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-01",
-   "firstSeen": "2026-12-01",
-   "foundAt": "2026-12-01T21:32:20.069Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "The Air Force Science & Technology Fellowship Program (AF STFP) offers an exceptional opportunity for postdoctoral researchers and experienced scientists to advance scientific discovery, contribute to cutting-edge technological innovation, …"
   },
   {
    "id": "ee3d5da488d4",
