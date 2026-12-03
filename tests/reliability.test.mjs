@@ -73,3 +73,32 @@ test('checked updates preserve user edits, status and deletion markers', () => {
   assert.equal(regular.status, 'Claimed');
   assert.equal(S.items.length, 2);
 });
+
+test('verified cards include only checked, eligible, still-open offers', () => {
+  const app = read('index.html');
+  const start = app.indexOf('function verifiedOffers(');
+  assert.ok(start >= 0);
+  const code = app.slice(start, app.indexOf('function renderToday()', start));
+  const today = '2026-12-04';
+  const offer = { name: 'Example', cost: 'Free', eligibility: 'Worldwide', checkedOn: today, link: 'https://example.com/' };
+  const items = [offer, { ...offer, name: 'Expired', closesOn: '2026-12-03' }, { ...offer, name: 'Open now', closesOn: '2027-01-05' }, { ...offer, name: 'Unverified', checkedOn: '' }, { ...offer, name: 'Skipped' }];
+  const result = vm.runInNewContext(code + '\nverifiedOffers(items).map(x => x.name).join(",")', {
+    items, TODAY: today,
+    S: { items: [{ name: 'Skipped', status: 'Skip' }], deleted: { items: [] } },
+    norm: s => String(s).toLowerCase(), str: s => String(s ?? ''),
+    urlOK: s => /^https?:/.test(s), isDate: s => /^\d{4}-\d{2}-\d{2}$/.test(s),
+  });
+  assert.equal(result, 'Open now,Example');
+});
+
+test('the news collector rejects roundups and awards already announced', () => {
+  const collector = read('robot/fetch-leads.mjs');
+  const rule = collector.match(/^const SKIP_NEWS = (.+);$/m)[1];
+  const rejects = vm.runInNewContext(rule);
+  for (const title of [
+    '5 SQL Certifications for Your Data Career in 2027',
+    'Why a Sales Analyst Certification Is the Key to Advancing Your Career in 2027',
+    '«أسرارنا» يحصد جائزة يوسف شاهين لأفضل فيلم قصير',
+  ]) assert.ok(rejects.test(title), title);
+  assert.equal(rejects.test('Applications open for a free SQL certification exam voucher'), false);
+});

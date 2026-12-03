@@ -1,6 +1,6 @@
 {
  "_format": "Checked finds for the app. See CLAUDE.md. Each item: name, category, what, catch, fit (Top pick | Useful | Nice to have | Not for you), when, link, addedOn (YYYY-MM-DD). Each deadline: what, date, start, end (YYYY-MM-DD or null), when, todo, confidence (Confirmed | Expected | Recurring). Change 'updated' every time you edit, or the app won't pick the changes up.",
- "updated": "2026-12-03T15:57:08.598Z",
+ "updated": "2026-12-03T23:14:13.944Z",
  "by": "Codex (checked scout)",
  "items": [
   {
@@ -11,8 +11,99 @@
    "fit": "Useful",
    "when": "Self-paced",
    "link": "https://sqlbolt.com/",
-   "addedOn": "2026-12-03"
+   "addedOn": "2026-12-03",
+   "cost": "Free lessons",
+   "eligibility": "Online, available in Egypt",
+   "checkedOn": "2026-12-03"
+  },
+  {
+   "name": "SAP Expert Lectures",
+   "category": "Courses & certificates",
+   "what": "Study SAP topics through official lectures and former openSAP courses.",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "addedOn": "2026-12-04",
+   "checkedOn": "2026-12-04",
+   "eligibility": "Online, available in Egypt",
+   "cost": "Free courses",
+   "catch": "Course badges and SAP certification are separate.",
+   "link": "https://learning.sap.com/expert-lectures-former-opensap"
+  },
+  {
+   "name": "Microsoft Learn",
+   "category": "Courses & certificates",
+   "what": "Use Microsoft’s Power BI and Fabric learning path to practice building reports and develop a portfolio project.",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "addedOn": "2026-12-04",
+   "checkedOn": "2026-12-04",
+   "eligibility": "Online, available in Egypt",
+   "cost": "Free learning path",
+   "catch": "Certification exam is separate.",
+   "link": "https://learn.microsoft.com/en-us/training/paths/data-analytics-microsoft/"
+  },
+  {
+   "name": "HubSpot Academy Ecommerce Marketing",
+   "category": "Marketing training",
+   "what": "Build an inbound e-commerce plan for Onza, from attracting qualified traffic to improving conversion and retention.",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "addedOn": "2026-12-04",
+   "checkedOn": "2026-12-04",
+   "eligibility": "Online, available in Egypt",
+   "cost": "Free course",
+   "catch": "A free HubSpot Academy account is required to enroll.",
+   "link": "https://academy.hubspot.com/courses/ecommerce-marketing"
+  },
+  {
+   "name": "Sony World Photography Awards",
+   "category": "Contests & grants",
+   "what": "Enter the 2027 Single Image competition with photographs taken in 2026.",
+   "fit": "Useful",
+   "when": "5 January 2027, 18:00 Cairo",
+   "addedOn": "2026-12-04",
+   "checkedOn": "2026-12-04",
+   "eligibility": "Open worldwide, including Egypt",
+   "cost": "Up to three images free",
+   "catch": "See the organizer’s image and entry rules. The free limit is three images.",
+   "closesOn": "2027-01-05",
+   "link": "https://www.worldphoto.org/sony-world-photography-awards/single-image"
   }
  ],
- "deadlines": []
+ "deadlines": [
+  {
+   "what": "AFAC Arab Documentary Photography Program",
+   "date": "2025-12-10",
+   "start": null,
+   "end": null,
+   "confidence": "Confirmed",
+   "when": "Previous call closed 10 December 2025",
+   "todo": "Watch AFAC for a new call. A new date has not been verified."
+  },
+  {
+   "what": "Sony World Photography Awards (free Open competition)",
+   "date": "2027-01-05",
+   "start": "2026-06-01",
+   "end": "2027-01-05",
+   "confidence": "Confirmed",
+   "when": "Single Image closes 5 January 2027 at 18:00 Cairo",
+   "todo": "Choose up to three eligible images and submit on the official competition page."
+  },
+  {
+   "what": "Sony World Photography Awards (Series competition)",
+   "date": "2027-01-12",
+   "start": "2026-06-01",
+   "end": "2027-01-12",
+   "confidence": "Confirmed",
+   "when": "Series closes 12 January 2027 at 18:00 Cairo",
+   "todo": "Check the Series rules and submit work distinct from your Single Image entries."
+  }
+ ],
+ "watchlist": [
+  {
+   "name": "AFAC Arab Documentary Photography Program",
+   "link": "https://www.arabculturefund.org/Programs/17/",
+   "note": "Next application window unconfirmed. Checked 4 December 2026."
+  }
+ ]
 }

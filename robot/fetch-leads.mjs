@@ -49,7 +49,7 @@ const SKIP = [
   /\b(us|usa|u\.s\.|united states|canada|uk|eu) (only|based only)\b|must (be|reside|live) in the (us|united states|uk)|\bus citizens?\b|security clearance/i,
 ];
 // News headlines about results or funding rounds aren't open offers.
-const SKIP_NEWS = /job cuts|layoffs?|scheduling software|compare top|\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|يفوز|فاز|تتويج/i;
+const SKIP_NEWS = /job cuts|layoffs?|scheduling software|compare top|\b(award-winning|inspires|wins|won|winners? (announced|revealed)|shortlist|reveals|crowned|raises|secures|pre-seed|seed funding|series [ab])\b|^\d+\s.{0,50}\b(?:certifications?|courses?)\s+for\b|^why\s.{0,100}\bcertification\b|يفوز|فاز|تتويج|يحصد (?:جائزة|جوائز)/i;
 const SKIP_SOURCES = /vietnam\.vn|voi\.id/i;
 // A title that names another country, and nothing broader, is probably not open to you.
 const ELSEWHERE = /\b(nigeria|kenya|ghana|india|pakistan|philippines|bangladesh|uganda|tanzania|zambia|zimbabwe|rwanda|ethiopia|south africa|\bsa\b|malaysia|indonesia|sri lanka|nepal|cameroon|liberia|sierra leone|malawi|botswana|namibia|lesotho|mozambique|vietnam|southern africa|west africa|east africa|sub-saharan|southeast asia|latin america|caribbean|pacific|europe)|سوريا|السعودية|الإمارات|الكويت|قطر|العراق|الأردن|لبنان|المغرب|تونس|الجزائر|ليبيا|السودان|اليمن|البحرين|فيتنام|موزمبيق/i;

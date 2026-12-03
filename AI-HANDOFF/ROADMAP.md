@@ -14,3 +14,7 @@
 4. **Source health history.** Track consecutive source failures and surface the last successful collection time. Keep useful older leads available during an upstream outage.
 
 Keep each upgrade independently reviewable. Confirm that browser storage and offline access still work before broad UI or data changes.
+
+## December 4 update
+
+Today shows verified offers and a watchlist from scout.json. Added official learning options and corrected the Sony and AFAC timing using organizer pages. The automated lead tests now cover three real headline false positives. Remaining priorities are a wider deadline audit, browser backup and offline tests, and multi-run source yield tracking.
