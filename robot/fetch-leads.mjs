@@ -154,7 +154,7 @@ let old = { leads: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 // Old leads are re-checked against today's rules, so tightening a filter also cleans the list.
 const bySource = new Map(SOURCES.filter(s => !s.news).map(s => [s.name, s]));
-const byId = new Map((old.leads || []).filter(l => !isDup(l.title)).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).map(l => { const s = bySource.get(l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; return [l.id, l]; }));
+const byId = new Map((old.leads || []).filter(l => (l.firstSeen || l.date) >= cutoff).filter(l => { const s = bySource.get(l.source); return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).filter(l => !isDup(l.title)).map(l => { const s = bySource.get(l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; return [l.id, l]; }));
 const seenTitles = new Set([...byId.values()].map(l => key(l.title)));
 const report = [];
 

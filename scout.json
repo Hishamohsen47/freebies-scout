@@ -1,7 +1,18 @@
 {
  "_format": "Checked finds for the app. See CLAUDE.md. Each item: name, category, what, catch, fit (Top pick | Useful | Nice to have | Not for you), when, link, addedOn (YYYY-MM-DD). Each deadline: what, date, start, end (YYYY-MM-DD or null), when, todo, confidence (Confirmed | Expected | Recurring). Change 'updated' every time you edit, or the app won't pick the changes up.",
- "updated": null,
- "by": "",
- "items": [],
+ "updated": "2026-12-03T15:57:08.598Z",
+ "by": "Codex (checked scout)",
+ "items": [
+  {
+   "name": "SQLBolt interactive SQL lessons",
+   "category": "Courses & certificates",
+   "what": "Practice SELECT, filters, joins and aggregations with interactive exercises in your browser.",
+   "catch": "Free public lessons. Use them for SQL practice and portfolio preparation.",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "link": "https://sqlbolt.com/",
+   "addedOn": "2026-12-03"
+  }
+ ],
  "deadlines": []
 }

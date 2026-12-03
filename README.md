@@ -22,12 +22,12 @@ You need a free GitHub account. Do this on your PC in Chrome.
    - **Phone (Android, Chrome):** open that address → menu **⋮** → **Install app** (or **Add to Home screen**).
    - **PC (Chrome or Edge):** click the install icon at the right end of the address bar.
 
-From now on the robot runs every morning at about 05:23 Cairo time (GitHub sometimes starts it a little late).
+The collector runs at 03:23 UTC each morning, with a backup at 05:41 UTC. In Cairo that is 05:23 and 07:41 in standard time, or 06:23 and 08:41 during daylight saving. GitHub can start either run late.
 New finds appear in the app's **New leads** tab. Tap **Save** to add one to your freebies, or **Dismiss** to hide it.
 
 ## Morning message on Telegram (optional, 5 minutes)
 
-Every morning at about 05:23 Cairo time you get one message: what's due this week, the best new leads, and free PC games. On Fridays it reminds you to review your weekly focus.
+The first successful scheduled digest each Cairo day sends one message: what's due this week, the best new leads, and free PC games. On Fridays it reminds you to review your weekly focus.
 
 1. In Telegram, open **@BotFather**, send `/newbot`, and pick any name. It replies with a **token** (a long code). Treat it like a password.
 2. Open your new bot and press **Start**.
@@ -42,7 +42,7 @@ The message covers the built-in deadlines and Claude's checked ones. Deadlines y
 | What | How often | Needs Claude? |
 | --- | --- | --- |
 | New leads (scholarships, courses, contests, grants, Egyptian news) | Every morning, automatically | No |
-| Free PC game giveaways | Every time you open the Game giveaways tab | No |
+| Free PC game giveaways | On Today or Games when the local cache is over three hours old | No |
 | Your own freebies and deadlines | Whenever you add or edit them | No |
 | Checked finds from any Claude account | Whenever it updates `scout.json` (see below) | Yes, any account you connect |
 | Rows from a spreadsheet (e.g. your Claude sheet) | When you use **More → Import CSV** | No |
@@ -89,3 +89,7 @@ No GitHub connection? Ask any AI for a CSV in the format described in `SCOUT.md`
 | `.github/workflows/leads.yml` | Tells GitHub to run the robot daily and publish the app |
 
 Game giveaway data comes from GamerPower.com. News leads come from Google News searches and public opportunity sites.
+
+## Maintaining the project
+
+Start with [AI-HANDOFF](AI-HANDOFF/README.md). Run `node --test` with Node.js 24. The **Checks** workflow runs the same tests on pull requests and pushes to main.

@@ -380,7 +380,7 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
           <p>Tips: press <b>/</b> to search. On your phone, share a link from any app to <b>Freebies Scout</b> to save it (installed version). Game giveaways come from <a href="https://www.gamerpower.com" target="_blank" rel="noopener">GamerPower.com</a>.</p>
         </div>
       </div>
-      <details class="lg" id="hist"><summary class="lnk" style="font-size:16px">History: what Claude's scout found before the app went solo</summary><div id="lg"></div></details>
+      <details class="lg" id="hist"><summary class="lnk" style="font-size:16px">History: what the scout found before the app went solo</summary><div id="lg"></div></details>
     </section>
 
     <footer class="foot">
@@ -645,7 +645,7 @@ function renderToday(){
   h+=`<section class="tc"><h3>Keep going <a href="#freebies" data-goto-st="In progress">See all</a></h3>${doing.length?`<ul class="mini">${doing.slice(0,6).map(x=>miniItem(x)).join('')}</ul>`:'<p>Nothing in progress. Set one of the picks below to Doing.</p>'}</section>`;
   h+=`<section class="tc"><h3>Start next <a href="#freebies" data-goto-fit="T">Top picks</a></h3>${next.length?`<ul class="mini">${next.map(x=>miniItem(x,firstUrl(x.link)?` · <a href="${esc(firstUrl(x.link))}" target="_blank" rel="noopener">open ↗</a>`:'')).join('')}</ul>`:'<p>You\'ve started every top pick.</p>'}</section>`;
   h+=`<section class="tc"><h3>New for you <a href="#leads">Leads</a></h3>`;
-  if(scoutNew.length)h+=`<p>${scoutNew.length} checked find${scoutNew.length>1?'s':''} from Claude's scout:</p><ul class="mini">${scoutNew.slice(0,4).map(x=>miniItem(x)).join('')}</ul><p><button type="button" class="lnk" data-clear-new>Mark as seen</button></p>`;
+  if(scoutNew.length)h+=`<p>${scoutNew.length} checked find${scoutNew.length>1?'s':''} from the scout:</p><ul class="mini">${scoutNew.slice(0,4).map(x=>miniItem(x)).join('')}</ul><p><button type="button" class="lnk" data-clear-new>Mark as seen</button></p>`;
   if(ONLINE_APP){h+=nl.length?`<p>${nl.length} new lead${nl.length>1?'s':''} from the robot since you last looked:</p><ul class="mini">${nl.slice(0,3).map(l=>`<li><div><b dir="auto">${esc(l.title)}</b><span>${esc(l.tag||'Other')} · ${esc(l.source||'')}</span></div><a class="btn o s" href="#leads">Review</a></li>`).join('')}</ul>`:(scoutNew.length?'':'<p>No new leads since your last look. The robot checks every morning.</p>')}
   else if(!scoutNew.length)h+='<p>Daily leads arrive in the hosted version of the app.</p>';
   h+=`</section>`;
@@ -744,7 +744,7 @@ function route(){let h=location.hash.slice(1);h=ALIAS[h]||h;const prev=ui.view;u
   if(prev==='leads'&&ui.view!=='leads')markLeadsSeen();
   for(const v of VIEWS){$('#v-'+v).hidden=v!==ui.view;$('#t-'+v).setAttribute('aria-current',v===ui.view?'page':'false')}
   document.body.classList.toggle('slim',ui.view!=='today');
-  if(ui.view==='leads'){leadsSince=str(S.leadsSeen);loadLeads()}if(ui.view==='games')maybeGW();if(ui.view==='freebies')$('#filters').open=matchMedia('(min-width:641px)').matches||['fit','st','add'].some(k=>ui[k]);
+  if(ui.view==='leads'){leadsSince=str(S.leadsSeen);loadLeads()}if(ui.view==='games'||ui.view==='today')maybeGW();if(ui.view==='freebies')$('#filters').open=matchMedia('(min-width:641px)').matches||['fit','st','add'].some(k=>ui[k]);
   renderView();renderBadges();if(prev!==ui.view)window.scrollTo(0,0)}
 
 /* ---------- status + editing ---------- */
@@ -881,7 +881,7 @@ function applyScout(){const d=scout.data;if(!d||!d.updated||String(d.updated)===
   for(const x of items)if(!x.fit)delete x.fit;
   const dl=(Array.isArray(d.deadlines)?d.deadlines:[]).filter(x=>x&&str(x.what)).map(x=>{const o={what:x.what,date:isDate(x.date)?x.date:null,start:isDate(x.start)?x.start:null,end:isDate(x.end)?x.end:null,when:str(x.when),todo:str(x.todo)};if(CONFS.includes(x.confidence))o.conf=x.confidence;return o});
   const a=mergeItems(items),b=mergeDls(dl);S.scoutApplied=String(d.updated);S.scoutNew=[...new Set([...S.scoutNew,...a.ids])].slice(-200);save();derive();
-  if(a.add+b.add+a.upd+b.upd)toast(`Claude's scout: ${[a.add?plural(a.add,'new freebie'):'',b.add?plural(b.add,'new deadline'):'',a.upd+b.upd?(a.upd+b.upd)+' updated':''].filter(Boolean).join(', ')}.`)}
+  if(a.add+b.add+a.upd+b.upd)toast(`Scout: ${[a.add?plural(a.add,'new freebie'):'',b.add?plural(b.add,'new deadline'):'',a.upd+b.upd?(a.upd+b.upd)+' updated':''].filter(Boolean).join(', ')}.`)}
 
 /* ---------- game giveaways (GamerPower) ---------- */
 const gw={status:'idle',list:[],at:0};
@@ -889,8 +889,9 @@ try{const c=JSON.parse(localStorage.getItem(GWKEY)||'null');if(c&&Array.isArray(
 function maybeGW(){if(gw.status!=='loading'&&Date.now()-gw.at>3*36e5)fetchGW()}
 function fetchGW(){gw.status='loading';if(ui.view==='games')renderGW();
   const ctl=typeof AbortController==='function'?new AbortController():null;const tm=setTimeout(()=>ctl&&ctl.abort(),15000);
-  fetch('https://www.gamerpower.com/api/giveaways?type=game&platform=pc&sort-by=date',ctl?{signal:ctl.signal}:{}).then(r=>r.json()).then(d=>{
-    gw.list=(Array.isArray(d)?d:[]).filter(g=>g&&str(g.title)).slice(0,80).map(g=>({t:str(g.title),w:str(g.worth),p:str(g.platforms),e:str(g.end_date),u:urlOK(str(g.open_giveaway_url))?g.open_giveaway_url:(urlOK(str(g.gamerpower_url))?g.gamerpower_url:''),i:urlOK(str(g.thumbnail))?g.thumbnail:''}));
+  fetch('https://www.gamerpower.com/api/giveaways?type=game&platform=pc&sort-by=date',ctl?{signal:ctl.signal}:{}).then(r=>{if(r.status===201)return [];if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(d=>{
+    if(!Array.isArray(d))throw new Error('Invalid giveaways response');
+    gw.list=d.filter(g=>g&&str(g.title)).slice(0,80).map(g=>({t:str(g.title),w:str(g.worth),p:str(g.platforms),e:str(g.end_date),u:urlOK(str(g.open_giveaway_url))?g.open_giveaway_url:(urlOK(str(g.gamerpower_url))?g.gamerpower_url:''),i:urlOK(str(g.thumbnail))?g.thumbnail:''}));
     gw.at=Date.now();gw.status='ok';try{localStorage.setItem(GWKEY,JSON.stringify({list:gw.list,at:gw.at}))}catch(e){}})
   .catch(()=>{gw.status='error'}).finally(()=>{clearTimeout(tm);renderBadges();if(ui.view==='games'||ui.view==='today')renderView()})}
 function liveGW(){return gw.list.filter(g=>{const d=g.e.slice(0,10);return!isDate(d)||d>=TODAY})}
