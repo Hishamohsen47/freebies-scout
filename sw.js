@@ -1,12 +1,12 @@
 // Freebies Scout service worker: keeps the app working offline.
-const V = 'freebies-scout-2026-11-30c';
+const V = 'freebies-scout-2026-12-03';
 const CORE = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(V).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', e => {
-  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('freebies-scout-') && k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim()));
 });
 
 const fresh = async req => { // network first, cache as fallback

@@ -2,8 +2,8 @@ name: Daily leads
 
 on:
   schedule:
-    - cron: '23 3 * * *'   # every day at 05:23 Cairo time (03:23 UTC)
-    - cron: '41 5 * * *'   # backup run at 07:41 Cairo in case GitHub skips or delays the first (sends no second message)
+    - cron: '23 3 * * *'   # primary run at 03:23 UTC
+    - cron: '41 5 * * *'   # backup run at 05:41 UTC
   workflow_dispatch:       # adds a "Run workflow" button so you can run it any time
   push:
     branches: [main]       # republish the app whenever you change a file
@@ -23,9 +23,11 @@ jobs:
       cancel-in-progress: false
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       - name: Collect leads
         run: node robot/fetch-leads.mjs
       - name: Morning message on Telegram

@@ -1,0 +1,31 @@
+# Freebies Scout maintenance handoff
+
+Start here for app or automation changes. Use [SCOUT.md](../SCOUT.md) for researching offers. [README.md](../README.md) explains how to use the app.
+
+## Where to work
+
+| Change | Entry point |
+| --- | --- |
+| Dashboard, local progress, imports or deadline logic | [index.html](../index.html), including its embedded seed and browser script |
+| Install and offline loading | [sw.js](../sw.js) and [manifest.webmanifest](../manifest.webmanifest) |
+| Sources, ranking and retention | [robot/sources.json](../robot/sources.json) and [robot/fetch-leads.mjs](../robot/fetch-leads.mjs) |
+| Checked offers and corrections | [scout.json](../scout.json) and the contract in [CLAUDE.md](../CLAUDE.md) |
+| Telegram or deployment | [robot/telegram.mjs](../robot/telegram.mjs) and [Daily leads](../.github/workflows/leads.yml) |
+
+## Compatibility
+
+- Keep the browser storage keys, origin and backup format compatible. Real progress stays on the user's device. Use fixtures or a separate browser profile when testing imports and restores.
+- The app matches catalog entries by normalized name and deadlines by description. Use the existing name or description for a correction. Keep IDs, local edits, statuses and deletion markers working across updates.
+- Advance the seed version when publishing embedded catalog changes. Advance the scout timestamp whenever publishing checked changes. Keep the seed script tag compatible with the Node readers.
+- Treat leads.json as generated output. Keep its lead IDs and Telegram date marker compatible with previous runs. Verify eligibility, dates and cost with the organizer before adding a lead to scout.json.
+- GitHub Pages is public. Keep personal backups, credentials and private notes out of repository files and job logs.
+
+## Verify and release
+
+1. Use Node.js 24. Run `node --test` and `node robot/list-names.mjs`. Run `node --check` on edited scripts.
+2. Serve the checkout over HTTP on localhost. Open Today, Leads, Games and Deadlines. For a storage change, import a fixture backup, reload and confirm notes and status persist. For a cache change, wait for service worker control, switch offline, and reload the app.
+3. Merge through a pull request after Checks passes. A push to main republishes Pages. Confirm the deploy job and open the live app.
+4. When changing the collector, inspect the next scheduled run and the source report under More. Manual Daily leads runs may send a Telegram digest, so use fixtures for routine tests.
+5. Revert the offending change if a rollout fails. Keep the previous storage format readable so existing backups remain usable.
+
+See [the upgrade backlog](ROADMAP.md) for follow-up work. Update those notes when shipping a change.

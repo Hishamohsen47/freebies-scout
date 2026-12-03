@@ -1,5 +1,7 @@
 # Freebies Scout — notes for Claude (or anyone helping Hisham)
 
+For app development and future upgrades, begin with [AI-HANDOFF](AI-HANDOFF/README.md).
+
 This repository is a personal web app that tracks free opportunities for **Hisham** (31, Egypt).
 It runs entirely on GitHub Pages: no server, no accounts, no Claude needed to use it.
 
@@ -16,9 +18,9 @@ It runs entirely on GitHub Pages: no server, no accounts, no Claude needed to us
 | `scout.json` | **Checked finds** added after the built-in data. The app merges them on every launch | Claude / a human researcher |
 | `leads.json` | Unchecked headlines collected daily by the robot | The robot only, never by hand |
 | `robot/sources.json` | Feeds and Google News searches the robot reads | Anyone; add or remove sources freely |
-| `robot/fetch-leads.mjs` | The robot itself (Node 20, no dependencies) | Rarely |
+| `robot/fetch-leads.mjs` | The robot itself (Node 24, no dependencies) | Rarely |
 | `robot/list-names.mjs` | Prints everything the app already has, to avoid duplicates | Run it, don't edit |
-| `.github/workflows/leads.yml` | Runs the robot daily at 03:23 UTC and republishes the site on every push | Rarely |
+| `.github/workflows/leads.yml` | Runs the robot daily at 03:23 UTC with a 05:41 UTC backup and republishes the site on every push | Rarely |
 
 User progress (statuses, notes, own items) lives in each device's browser storage, **never in this repository**. Nothing you change here can wipe it. The app matches items **by name**, so don't rename an existing item; if a name must change, add the new one and leave the old.
 
