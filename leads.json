@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T02:40:05.139Z",
+ "updated": "2026-12-03T05:32:14.694Z",
  "lastMessage": "2026-12-03",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "name": "Opportunities Circle",
@@ -40,7 +40,7 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Giveaway of the Day (free software)",
@@ -60,7 +60,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -85,12 +85,12 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
@@ -105,7 +105,7 @@
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
@@ -115,17 +115,17 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -185,7 +185,7 @@
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
@@ -195,7 +195,7 @@
   {
    "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
@@ -205,10 +205,70 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1
+   "added": 0
   }
  ],
  "leads": [
+  {
+   "id": "5b57ec06ecb7",
+   "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
+   "link": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T05:32:14.694Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internships The World Trade Organization (WTO) has announced exciting internship opportu…"
+  },
+  {
+   "id": "8b4c9375563d",
+   "title": "5 SQL Certifications for Your Data Career in 2027",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02X0p2c3hCcTR0R0RPQWY0c0hMREZoQ3BMMktualZ1Q3M5UUUzSW5XbkJzakFZTHpEXzNndXhDcVM0M1pKVGhuLUYxX3hEemV0V2I5bjlWY2ZOTUw1RFFuWExQVnpOS3FTeXFwU2NGTWZIa1l2TWJ0ai1nMmw2Zw?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T05:32:14.694Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a3bf6e6c7b5f",
+   "title": "Why a Sales Analyst Certification Is the Key to Advancing Your Career in 2027",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44T19iSTdYY1pFZk1DS0tOV0hUT2hYcjVSWEJOOVY5aVRFS2JrRS1KSjB1T3JZUFJreEhrR3lSb1Jxc1l1MzRTZDNiVVpETmRVOWZWSWxhWHN4XzJDN0wtUEdHTVdsWDlfOE5EZG5B?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T05:32:14.694Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "84d95d690db1",
+   "title": "«أسرارنا» يحصد جائزة يوسف شاهين لأفضل فيلم قصير بحفل ختام مهرجان القاهرة السينمائي",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNd2k0OWxHQVdabWE0VXdMMlBFVUt6NUFlckVxMkprS0dSUHZibHg0Y0QzQkh5Sl82ZmVrYlJfT24zSzBzZDdIT1l0SWJ4UG1WM3JLWmk3NnY1UDU2blc5Mmd1OVlZSjNoMGpzOFRLeGpCZG5CX3Z6NXVTZEw1a3lMN3dmUWFCZkhYYk9hTVFUdVdqU1hnQjZIQndTTVZBZFJQNjVDTDFVd2U3S2JFYlkzdVpaOGhaN0J4cENZNkpJY3lLWERSN2lEMExyVlM4enVjNzZoSnV1YnBmVzVqR05weC10ZUNfazZjWUxqZ2NyWFo4WnU0VjRFNXhPQU14ek1tTmxUbXBrYlNJY25nOWtDTGxJazdGQS1QVDczdFg3YkptTFVpRTl4M0tMZWQ2ZVJCbzlFRTFmM2NpRWNnRDlPT2dMcW5zZmN5d1lteTR4cVVlem1taUFWTDBLb08ySDVqUHhkeVRFM240U0N2dFhnVA?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "date": "2026-11-20",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T05:32:14.694Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T05:32:14.694Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "86b1935d6d62",
    "title": "Think Ahead: Business Quality Analyst",
