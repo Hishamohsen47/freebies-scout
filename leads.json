@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-02T00:15:55.315Z",
- "lastMessage": "2026-12-02",
+ "updated": "2026-12-03T02:40:05.139Z",
+ "lastMessage": "2026-12-03",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Opportunities Circle",
@@ -40,7 +40,7 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Giveaway of the Day (free software)",
@@ -60,7 +60,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -74,8 +74,8 @@
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-   "ok": false,
-   "error": "HTTP 429"
+   "ok": true,
+   "added": 0
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
@@ -85,7 +85,7 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
@@ -100,12 +100,12 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
@@ -115,7 +115,7 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0
+   "added": 2
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
@@ -125,7 +125,7 @@
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -195,7 +195,7 @@
   {
    "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
@@ -205,10 +205,286 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 0
+   "added": 1
   }
  ],
  "leads": [
+  {
+   "id": "86b1935d6d62",
+   "title": "Think Ahead: Business Quality Analyst",
+   "link": "https://weworkremotely.com/remote-jobs/think-ahead-business-quality-analyst",
+   "source": "We Work Remotely",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Job",
+   "score": 6,
+   "summary": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transforma…"
+  },
+  {
+   "id": "46bd83ccaa87",
+   "title": "Affirm: Compliance Analyst II, Fair Lending",
+   "link": "https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending",
+   "source": "We Work Remotely",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Job",
+   "score": 4,
+   "summary": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Legal, Compliance, and Publ…"
+  },
+  {
+   "id": "9d838c33efcc",
+   "title": "Royal Society Africa Prize 2027 (£15,000 grant)",
+   "link": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027. The Africa Prize is awarded to scientists based in Africa who are making an innovative contribution to the biological or physical sciences which contr…"
+  },
+  {
+   "id": "4b0bbb9011e0",
+   "title": "ISHR Human Rights Defenders Advocacy Programme 2027 for Human Rights Defenders (Scholarships Available)",
+   "link": "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "Application Deadline: 12 January 2027, noon CET (Geneva time) Applications are now open for the 2027 ISHR Human Rights Defenders Advocacy Program. For the last 10 years, this flagship training… The post ISHR Human Rights Defenders Advocacy …"
+  },
+  {
+   "id": "a45d6e65d255",
+   "title": "JSPS-UNU Postdoctoral Fellowship Programme 2027 for young scholars and policymakers (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "Application Deadline: 31 January 2027 (23:59 JST). Applications are now open for the 2027 JSPS-UNU Postdoctoral Fellowship Programme. UNU offers Postdoctoral Fellowships to provide young scholars and policymakers, especially from… The post …"
+  },
+  {
+   "id": "2359964bbf5a",
+   "title": "Bayer Foundation Women Entrepreneurs Award 2027: Win €25,000 in Funding and Join a Six-Month Global Accelerator for Women Entrepreneurs",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/bayer-foundation-women-entrepreneurs-award-2027-win-e25000-in-funding-and-join-a-six-month-global-accelerator-for-women-entrepreneurs/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": "The Bayer Foundation Women Entrepreneurs Award 2027 is inviting applications from women founders, co-founders, and senior business leaders across Africa, Asia, Latin America, and the Middle East who are building innovative businesses addres…"
+  },
+  {
+   "id": "fbf51364e3f5",
+   "title": "Harvard Growth Lab Policy Research Fellowship 2027: Paid One-Year Research Opportunity in Economic Development and Public Policy at Harvard University, USA",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/harvard-growth-lab-policy-research-fellowship-2027-paid-one-year-research-opportunity-in-economic-development-and-public-policy-at-harvard-university-usa/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "The Harvard Growth Lab Policy Research Fellowship is an opportunity for qualified economists, policy researchers, development specialists, and data analysts to contribute to applied economic research at Harvard University in Cambridge, Mass…"
+  },
+  {
+   "id": "08cde58dc47f",
+   "title": "التسجيل في برنامج سفراء الذكاء الاصطناعي 2026.. تدريب مجاني للشباب ومنح للمتفوقين بالتعاون مع هواوي",
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORld4WGRRaC0xaXZlZDk1Zk9CaXhlSl9pOGtRNThmTGE0ZkNxU21qdlVCTFRzYkowRXQ3VUEtaFRWbGlFWVdvQ3dqZVdQQTlQR3hsaWEwbVJseGV3Y2s0TDI3dURUYmRjT0pnaUFtbVpubC1Ra244ZjRYVFZURGJkbTBINXRuS3BGcTF0ODdWSk5pYlcxdEdWRm0zbVF2em1oYWM0TnE1cF84VlZmRklkSW4xT2ZSc0JuRlBGemxHXy1lTHBTd2E4M2tENXVfN2pfRDN0VUNqMmE5akl1Y2RjR1NGeUgxOHVlYTZQSE1QZEViZXJQajBvaERYWXE5bE1vRlU4M1pGNlBQblBFMXJ1NzlaVWtlSTFvU01FM1pPb0V6UFFpVllqX3k4MXpFVU9NdE1sVjRQV1ZzT1h1NWRuR25nOTZLMzE1LWN4SjJTd0RiQjFHZVIxREJrVDN4ZUljMU1RY0o2SnJoaU9T?oc=5",
+   "source": "مصر الآن",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "b60208f2c8fc",
+   "title": "منح مجانية بالتعاون مع هواوي.. فتح باب التقديم في برنامج سفراء الذكاء الاصطناعي للشباب",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQdTdPTTJzaDNwODlPam5jMFA4Uzg2R1FsRzRJVnp1YXhheml4RFpmZzc4eC1lY1B6aEF3aFVSaUVNQ2RONHJ6Q3dKTGJRdzJuTjZjdU1xMENzVlpqSjVXSG9qRmk3ZWQxb1oyZGlRTVBHZVY1bEdyTDJPNF9jWDhra3RXeDdpVG1ja2hLYXJUdlZCOUU5VklaclFiT0dPcU1oQmd1bXdnaTNVektHY1Ixd3ZQV01pc3JBNUNwRnVmQXZqbDRXX1NlR1BxZmZkT1NYc2hrc0ZKRHRHaFd3NGd6M3ZmZnRLdE5aVWktdHFsakpQaW9KQkc1SDRPcWR3QlpBQy1IeHNXRGVhSkNFYmdZNm9WbU9qSDExSWp0YjJ3bEpMX2lDU1E5cTVESWlSSGJqamE4UmFLOWt4LWROcC1EaQ?oc=5",
+   "source": "اوان مصر",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "727a1cb8eaf9",
+   "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
+   "link": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders fr…"
+  },
+  {
+   "id": "42a8aa08ec81",
+   "title": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
+   "link": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027. With support from its “Special Research Fund” (BOF) Ghent University grants a…"
+  },
+  {
+   "id": "9c24da4d0f70",
+   "title": "AESP/IPA Pan-Africa Policy Challenge 2026 for African Undergraduate Students (USD $1,000 in Prizes)",
+   "link": "https://www.opportunitiesforafricans.com/aesp-ipa-pan-africa-policy-challenge-2026/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: December 18, 2026 Applications are now open for the 2026 AESP/IPA Pan-Africa Policy Challenge. Organized by the African Economic Scholars Program (AESP) and Innovations for Poverty Action (IPA),… The post AESP/IPA Pan-…"
+  },
+  {
+   "id": "374a6da105b6",
+   "title": "Research Grant Opportunity: US$10,000 Funding and Professional Development for Female Early-Career Researchers in Early Childhood Development and the Future of Work in Africa",
+   "link": "https://opportunitiesforyouth.org/2026/12/02/research-grant-opportunity-us10000-funding-and-professional-development-for-female-early-career-researchers-in-early-childhood-development-and-the-future-of-work-in-africa/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Overview: Research Grants and Capacity-Building Programme for Female Researchers Female early-career researchers across Africa have an exciting opportunity to advance their academic careers, contribute to evidence-based policymaking, and st…"
+  },
+  {
+   "id": "086e2eda5297",
+   "title": "What Is SAP Certification? 2027 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14V0xUU01XUUVrdEdhS291WkJFMXBEM0VWczJ3ekVURWRKcDZEdGh1WThUeDRSN2VTSmhuenhCbU4yWE90VF9MV2JGcWpwM2dsODEwSkFwQnA2VTRtQ3VEMA?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "33a4b3cbd7ea",
+   "title": "10 Best Data Analytics Certifications In 2026",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmR2cy1tY1B6UHpXdTlxNUtFNWRFOWEyOUVmck42RXp4M0c5cS1ySnBMd2Z6bDJ4TF9GMF9SUy1oajIyRE1sRWd1VTVBcGliYnZ1YXFWejlzWTB5b0tlc0VwQVFDSWtTc0NmRjBaWE94Y2phNEZzZUJzbk5JVDhXVmxyMFFlaW5Jdk5ReW5CWVMzWElOM2c?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-01",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e891d00624c3",
+   "title": "Applications Open for International Prize “Women, Entrepreneurship and Digital”!",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdmhqa0JGRzZmdEMtNnhiVDZyTFFlekRzS3Y1UFNNSTFrb0s5VGtmclg1M01melZlT2xoNFloYlR3dU95WjRaZVBydG1EaUcxbTQyN3QzQjVNUTNRbTc2ZFV1dEhEemNxNU95anBDbVd6UUhCVGVKRzdfYTBDVWtSdGpiQ1F6R21mNzFBX0FWLXE2RUx5OGxHcEFjNENKdnlBUC1ocTZ1SHlpNkF4M1FROFpYQ20tcGxpSWtaM3Q1MUxWNjdQanfSAboBQVVfeXFMTUlMNUtTeHVGS0RkZ0ZhMmY4aUt3YzRuT2VqNl93T2hBeWQ5REJyeGhZRzFwRngyNGNpYXFYLTRuTGNRN05RMWJUUTk3THF6M2xDWmtOZ2ZQdGdfZGxnTG40VXpsRUVpRmhTeTg1cjFpb2NHUk50dFFaMU1DVnFFWW1YSk9BcWxSeXpic0dpNlVIZmhqWEJsN2hpQjUtcTFjaVAyMm5CQjZJUEMxYUpfRUYxNmJMSEkzQ2RR?oc=5",
+   "source": "fundsforNGOs",
+   "date": "2026-12-01",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "66090d89d2ad",
+   "title": "فرصة جديدة للشباب لتعلم تقنيات الذكاء الاصطناعي.. منح مجانية للمتفوقين بالتعاون مع «هواوي»",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qQjRCUDNFSnJWUmRQdVJobngxWWtLMUNrV0VsS0pmNWEzUENaNHZfa1pSQnVtZnQxcXdkVUZnZUhTeXpxNG9OYnhCZUZHdw?oc=5",
+   "source": "التعمير",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "4e1feebab293",
+   "title": "فرصة جديدة للشباب.. «الاتصالات» تفتح باب التسجيل ببرنامج سفراء الذكاء الاصطناعي ومنح مجانية للمتفوقين",
+   "link": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxNT2VSUzR4aTVrdjNtZkVaZVpPMTBiZkdTSERmMjU5dk5ROHRmWTlGTUJ6aHZiNUxta2lzT3c2SjRueVIwem5vS3c5WVhmcEZXX255Q295WDN4NlNIclRTN0UzU1FXa01INk5sNEhIc0NEVGROM2RWWmtUeVlIZE5NNkdSaWk0d3FBTDR5U2ZxUEQ5dFV3ZUk1a2xJRHEtaUZWNnctbUxOMHNCdjNuMDJwUzlvM0dJOU5UNmh4T2tqN0RjTkdqbFJYQ3JVcGp2enA0cHliSnBORWdPTkFMX1RyNzRyWm5DMFpvYmVsWHZDV1h6Z0lfeHZTa0RMcDBabjhkX05HYm1VMXpsRjlOTXAwX3lUbHo5RmlJVEg3NzBrR3NHMTBuOWVPTkcxSVR0ekUwekNfSUM2a3htbTRkUVNQZnFyQ054akZtMHBiaU9CYTJTaUQ4R3RsdFpDQzBWc3ZtQzJCUEFQdDhEbDh0YnZkU213ZkdoX28?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "973191b62005",
+   "title": "تعلم الذكاء الاصطناعي من الصفر.. تدريب لغير المتخصصين ومنح مجانية بالتعاون مع هواوي",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9Kbkd5Q05Qb2xONUtlVmpXazh4X3M2dndjV0lhWUw0RDlBaDNJVGFtVHFqOWJnXzFQMmxXNFFxMmlhcUtORWpKUFBiUVItVEo2UVM4?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6e046dbdd351",
+   "title": "خريطة جديدة لوظائف المستقبل.. كيف تفتح مبادرة «الرواد الرقميون» أبواب القطاع المصرفي أمام الشباب؟",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ER19XX3ZhR25KZzdTeDBiT2hnTnFGdXJGU2QxMHdURXhLUDJybmkxdnI1LVJqQVRsb0JfWE9Oc2NVYVFJV3gzbk5EbTIyUnVVQmpV?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6a7629059bb8",
+   "title": "المعهد القومي للاتصالات يفتح باب التقديم لدورة جديدة من برنامج سفراء الذكاء الاصطناعي",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1zUEhQd3JQcDVHZFB2eTkxZGhVY2xpT1o2N2kxMHVZRVlUeEY0Mmo5RDJ4REdvcFB6R1JLc2VELXBEb3Bh?oc=5",
+   "source": "خبري نيوز",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e9d92a63d7e8",
+   "title": "Victoria Chick PhD Scholarship 2027: Fully Funded 3.5-Year Doctoral Opportunity in the United Kingdom",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwLVJzeFJra213LWJOT3J4YUt4STJpYnJybzQ2YU51UENuQ3J1c0ZpOFVTSk9CZ3RaZkQ4ZU1rb3ZjZGxaNjJkUGpoazdDdXRBQlFmWDBKaEJ4aHlQQUNzdkxlTm1XZHFVaTc3SUt4b3Mydw?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "7bab8db46c1a",
+   "title": "Rookion Pro (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-rookion-pro-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-03",
+   "foundAt": "2026-12-03T02:40:05.139Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Rookion is an AI chess coach that goes through your own games with you and helps you understand why you missed the better move. You know the feeling: You lose a chess game, open the engine analysis, and it immediately shows you a better mov…"
+  },
   {
    "id": "a2689c84897d",
    "title": "Her Startup Cohort 2.0 Offers Up to $5,000 in Funding for African Women Entrepreneurs",
@@ -279,18 +555,6 @@
    "foundAt": "2026-12-02T00:15:55.315Z",
    "tag": "Other",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-02",
-   "foundAt": "2026-12-02T00:15:55.315Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
