@@ -258,6 +258,11 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
   .le{grid-template-columns:minmax(0,1fr)}.stat b{font-size:34px}.ld{grid-template-columns:minmax(0,1fr)}.ld .ab{justify-content:flex-start}.two,.three{grid-template-columns:1fr}
   .lr{grid-template-columns:10px minmax(0,1fr) auto auto;gap:8px}.lr .ext{display:none}
 }
+
+.verified-panel{margin:0 0 16px;border-inline-start:4px solid var(--accent,var(--line))}
+.verified-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:0;padding:0;list-style:none}
+.verified-list li{border:1px solid var(--line);border-radius:12px;padding:12px}
+.verified-list li p{margin:6px 0}
 </style>
 </head>
 <body>
@@ -618,6 +623,22 @@ function renderStrip(){
 function greet(){const h=new Date().getHours();return h<5?'Up late':h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
 function ago(iso){const t=Date.parse(iso);if(isNaN(t))return'';const ms=Math.max(0,Date.now()-t);const m=Math.round(ms/6e4);if(m<2)return'just now';if(m<60)return m+' minutes ago';const h=Math.round(m/60);if(h<24)return h+(h===1?' hour ago':' hours ago');const d=Math.round(h/24);return d===1?'yesterday':d+' days ago'}
 const miniItem=(x,extra)=>`<li><div><b dir="auto">${esc(x.name)}</b><span>${esc(x.cat)}${x.when&&x.when!=='—'?' · '+esc(x.when):''}${extra||''}</span></div><div class="mb">${starBtn(x)}${stSel(x)}</div></li>`;
+
+function verifiedOffers(items){
+  const hidden=new Set([...S.deleted.items,...S.items.filter(x=>x.status==='Skip'||x.status==='Claimed').map(x=>norm(x.name))]);
+  return (Array.isArray(items)?items:[]).filter(x=>x&&str(x.name)&&str(x.cost)&&str(x.eligibility)&&
+    isDate(x.checkedOn)&&x.checkedOn<=TODAY&&urlOK(str(x.link))&&
+    (!x.closesOn||(isDate(x.closesOn)&&x.closesOn>=TODAY))&&!hidden.has(norm(x.name)))
+    .sort((a,b)=>(a.closesOn||'9999').localeCompare(b.closesOn||'9999')||b.checkedOn.localeCompare(a.checkedOn));
+}
+function renderVerified(data){
+  const offers=verifiedOffers(data?.items).slice(0,6);
+  const watch=(Array.isArray(data?.watchlist)?data.watchlist:[]).filter(x=>x&&str(x.name)&&urlOK(str(x.link)));
+  if(!offers.length&&!watch.length)return '';
+  const cards=offers.map(x=>`<li><strong dir="auto">${esc(x.name)}</strong><p>${esc(x.what||'')}</p><p>${esc(x.cost)} · ${esc(x.eligibility)}</p><p>${x.closesOn?'Closes '+esc(fmtY(x.closesOn)):'Self-paced'} · Checked ${esc(fmtY(x.checkedOn))}</p><a href="${esc(x.link)}" target="_blank" rel="noopener">Official page ↗</a></li>`).join('');
+  const watching=watch.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)}</a> · ${esc(x.note||'')}</li>`).join('');
+  return `<section class="tc verified-panel"><h3>Verified and open</h3>${cards?'<ul class="verified-list">'+cards+'</ul>':'<p>No open offers to show.</p>'}${watching?'<h4>Watch for opening</h4><ul>'+watching+'</ul>':''}</section>`;
+}
 function renderToday(){
   const it=S.items,top=it.filter(x=>x.fit==='T'&&x.status!=='Skip'),done=top.filter(x=>x.status==='Claimed').length;
   const doing=it.filter(x=>x.status==='In progress');
@@ -639,8 +660,8 @@ function renderToday(){
   fh+=`</section>`;
   const touched=it.some(x=>x.status!=='To do'||x.note||x.custom),bkDays=S.lastBackup?days(S.lastBackup,TODAY):999;
   const bk=touched&&bkDays>=30?`<div class="bar" style="background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px"><p>${S.lastBackup?`Your last backup was ${bkDays} days ago.`:'You haven\'t backed up your progress yet.'} It lives only in this browser.</p><button type="button" class="btn s" data-backup>Back up now</button></div>`:'';
-  let h=bk+`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
-  h+=`<section class="tc"><h3>This week <a href="#deadlines">All deadlines</a></h3>${wk.length?`<ul class="mini">${wk.slice(0,6).map(x=>`<li><div><b dir="auto">${esc(x.what)}</b><span><span class="r">${esc(rel(x))}</span>${x.todo?' · '+esc(x.todo):''}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`).join('')}</ul>`:'<p>Nothing due in the next 7 days.</p>'}</section>`;
+  let h=renderVerified(scout.data)+bk+`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
+  h+=`<section class="tc"><h3>Coming up <a href="#deadlines">All deadlines</a></h3>${wk.length?`<ul class="mini">${wk.slice(0,6).map(x=>`<li><div><b dir="auto">${esc(x.what)}</b><span><span class="r">${esc(x.conf==='Expected'?'Estimated · '+rel(x):rel(x))}</span>${x.todo?' · '+esc(x.todo):''}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`).join('')}</ul>`:'<p>Nothing due in the next 7 days.</p>'}</section>`;
   h+=`<section class="tc"><h3>Your progress</h3><div class="big"><div><b>${it.filter(x=>x.status==='Claimed').length}</b><span>claimed</span></div><div><b>${doing.length}</b><span>in progress</span></div><div><b>${done}/${top.length}</b><span>top picks done</span></div></div><div class="meter" role="img" aria-label="${done} of ${top.length} top picks claimed"><i style="width:${top.length?Math.max(2,Math.round(done/top.length*100)):0}%"></i></div><p>${achList().length?`<a href="#more" data-goto-ach>${plural(achList().length,'achievement')} ready for your CV</a>`:'Mark something Claimed and it gets its stamp.'}</p></section>`;
   h+=`<section class="tc"><h3>Keep going <a href="#freebies" data-goto-st="In progress">See all</a></h3>${doing.length?`<ul class="mini">${doing.slice(0,6).map(x=>miniItem(x)).join('')}</ul>`:'<p>Nothing in progress. Set one of the picks below to Doing.</p>'}</section>`;
   h+=`<section class="tc"><h3>Start next <a href="#freebies" data-goto-fit="T">Top picks</a></h3>${next.length?`<ul class="mini">${next.map(x=>miniItem(x,firstUrl(x.link)?` · <a href="${esc(firstUrl(x.link))}" target="_blank" rel="noopener">open ↗</a>`:'')).join('')}</ul>`:'<p>You\'ve started every top pick.</p>'}</section>`;

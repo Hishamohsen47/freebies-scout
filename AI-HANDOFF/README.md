@@ -29,3 +29,9 @@ Start here for app or automation changes. Use [SCOUT.md](../SCOUT.md) for resear
 5. Revert the offending change if a rollout fails. Keep the previous storage format readable so existing backups remain usable.
 
 See [the upgrade backlog](ROADMAP.md) for follow-up work. Update those notes when shipping a change.
+
+## Verified offers on Today
+
+For a currently available offer, add the optional fields `cost`, `eligibility` and `checkedOn` (YYYY-MM-DD) to the existing scout item. Use `closesOn` (YYYY-MM-DD) for a published deadline. Use the organizer's direct HTTPS page as `link`. Preserve the existing item name for corrections. The panel ignores past deadlines and items that were skipped, claimed or deleted on that device.
+
+Use the optional top-level `watchlist` array for future calls with no confirmed opening, with `name`, `link` and `note` per entry. Keep the watchlist small. When the organizer confirms a date, move the entry into the regular scout items and deadlines. Update the scout timestamp when publishing either kind of change.
