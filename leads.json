@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-03T05:32:14.694Z",
- "lastMessage": "2026-12-03",
+ "updated": "2026-12-04T04:33:24.636Z",
+ "lastMessage": "2026-12-04",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 0
+   "added": 7
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 1
+   "ok": false,
+   "error": "HTTP 500"
   },
   {
    "name": "Opportunities Circle",
@@ -60,7 +60,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -90,12 +90,12 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
@@ -105,7 +105,7 @@
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
@@ -115,12 +115,12 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0
+   "added": 5
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
@@ -185,7 +185,7 @@
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
@@ -210,6 +210,282 @@
  ],
  "leads": [
   {
+   "id": "a007fa81dc9e",
+   "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
+   "link": "https://opportunitydesk.org/2026/12/03/100-global-scholarships-grants-fellowships-travel-more-closing-soon-december-3-2026/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": "1. OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more)The OD Impact Challenge 2026 for Young Changemakers (Win cash prizes & more) recognises outstanding achievement, innovation or impact in its stated field and offers …"
+  },
+  {
+   "id": "8ae0555be66c",
+   "title": "Tebra: Associate Risk Operations Analyst",
+   "link": "https://weworkremotely.com/remote-jobs/tebra-associate-risk-operations-analyst",
+   "source": "We Work Remotely",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Job",
+   "score": 4,
+   "summary": "Headquarters: United States - Remote Tebra only initiates contact with candidates via email from an official Tebra email address (@ tebra.com , @ patientpop.com , or @ kareo.com ) or through our applicant tracking system, Greenhouse. We wil…"
+  },
+  {
+   "id": "1c87fab604c4",
+   "title": "AWS re/Start Cloud Programme 2027 (Fully-funded)",
+   "link": "https://opportunitydesk.org/2026/12/03/aws-re-start-cloud-programme-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Deadline: December 31, 2026 Applications are open for the AWS re/Start Cloud Programme 2027. The AWS re/Start is a free, 12-week, full time skills development program that prepares unemployed or underemployed individuals for entry-level car…"
+  },
+  {
+   "id": "d53191102364",
+   "title": "The American University of Beirut (AUB) Mastercard Foundation Scholars Program 2027/2028 for Master’s and PhD study (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/the-american-university-of-beirut-aub-mastercard-foundation-scholars-program-2027-2028/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "Application Deadline: Online Graduate Scholarship: May 17, 2027.On-Campus Graduate Scholarships: March 15, 2027. Applications are now open for the 2027/2028 American University of Beirut (AUB) Mastercard Foundation Scholars Program. The… Th…"
+  },
+  {
+   "id": "70faebab5d13",
+   "title": "Bayer Foundation Women Empowerment Award 2027 for Female Entrepreneurs (25,000 Euro Cash Prize and Sponsored Trip to Berlin, Germany)",
+   "link": "https://www.opportunitiesforafricans.com/bayer-foundation-women-empowerment-award-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": "Application Deadline: January 25th, 2027 Applications are now open for the 2027 Bayer Foundation Women Empowerment Award. The Bayer Foundation Women Entrepreneurs Award, powered by Impact Hub, is looking for… The post Bayer Foundation Women…"
+  },
+  {
+   "id": "08ad2f3e352b",
+   "title": "Netrix Global: Service Desk Analyst, I",
+   "link": "https://weworkremotely.com/remote-jobs/netrix-global-service-desk-analyst-i",
+   "source": "We Work Remotely",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Job",
+   "score": 3,
+   "summary": "Headquarters: Manila, PH About The Opportunity At Netrix Global, the Service Desk Analyst will provide timely and accurate tier one technical support to all clients generated from calls and emails, as well as ticket escalations and assignme…"
+  },
+  {
+   "id": "4608f419fe34",
+   "title": "6sense: Sr. Manager, Enterprise Analytics - G&A",
+   "link": "https://weworkremotely.com/remote-jobs/6sense-sr-manager-enterprise-analytics-g-a",
+   "source": "We Work Remotely",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Job",
+   "score": 3,
+   "summary": "Headquarters: India, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart an…"
+  },
+  {
+   "id": "d48b1082e2b5",
+   "title": "Google’s 1,000 Free Courses Just Landed in Australia. How Training Partners Turn Free Learners Into Certified Cohorts",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZjIyd09NQmZweFFQZnBKWG4wcVNlUWRGSmlmTE1DQzBCVjAzWHZ5cS15Q1BHRzdybVVocG1xT0lsMUQweGFkLVk0aWE5MXNTQS0yUWVLYkliTW5EVjUyclY1LWJpT1RxeDFGR2hPVDhiNzU2YUNUQ1FPc0pNcm1lWnZONnBDQUpSa1dyaHpPYUN5OC1TbUdyYnRhRVpyb1A2M1hkbmhQQWhKcTEyNHZmVXZwMHhQWFdDOU4wZ3h0ZnpVZ0lUay1saGMxc0N4Y1hwWkZTOEJhMnIzSkVQ?oc=5",
+   "source": "AICERTs",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "31e77019abe0",
+   "title": "تقديراً لجهوده في تعزيز العلاقات المصرية الروسية.. منح الشهادة الفخرية لمجلس الدوما الروسي \"وشارتها\" إلى وزير الكهرباء",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HYkI5UFNsdkFNakZSemVnQzJaUDFxU1JGRnFxdTF5VWE4OFViRi1jTVhza3J5WGZwOW1SMWtUQzEwRXBqaExPUkxpQzdRQW5IX21B?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "112dcd299f64",
+   "title": "منح تدريب مجانية لتعلم الذكاء الاصطناعي.. فرص جديدة للشباب بشهادات دولية معتمدة",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kWE5JUXkweFdnbjRmNjBIbU1XRGFzTElkYXREOXFJdld6QVBUSVljYUFUZnR3UHQ4U3RMcnNtX3lKc3NDY0lILW9GQ2JERGM5bHh5bmZyZHY2cko3?oc=5",
+   "source": "الوطن",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "fa04638c94b5",
+   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
+  },
+  {
+   "id": "1f78cc406701",
+   "title": "The Qualcomm® Make in Africa Startup Mentorship Program 2027 for early-stage startups (Equity-Free Support plus $5,000 Stipend)",
+   "link": "https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: January 24th 2027 Applications are now open for the 2027 Qualcomm® Make in Africa Startup Mentorship Program. Qualcomm Make in Africa Startup Mentorship Program is aimed for the… The post The Qualcomm® Make in Africa S…"
+  },
+  {
+   "id": "95a58fc3dcc3",
+   "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Application Deadline: January 11, 2027 at 11:59 PM EST Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department… The post U.S. Department of State Global Un…"
+  },
+  {
+   "id": "a15a26a25c59",
+   "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Application Deadline: December 18, 2026 Applications are now open for the 2027 Africa Finance Corporation (AFC) Summer Internship Programme. AFC is a Multilateral Financial Institution, created in 2007 by sovereign… The post The Africa Fina…"
+  },
+  {
+   "id": "b06712835531",
+   "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
+   "link": "https://www.opportunitiesforafricans.com/if-design-student-award-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 3 February 2027! Applications are now open for the 2027 iF Design Student Award. In 2027, one of the world’s leading design awards for students celebrates its 25th… The post iF Design Student Award 2027 for students wo…"
+  },
+  {
+   "id": "d4ba16d4850d",
+   "title": "2027 LVMH Prize for Young Fashion Designers and Graduates (300,000 Euro Prize)",
+   "link": "https://www.opportunitiesforafricans.com/2027-lvmh-prize-for-young-fashion-designers-and-graduates/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: April 4th, 2027 Applications are now open for the 2027 LVMH Prize. THE LVMH PRIZE WAS CREATED IN 2013 TO CELEBRATE AND SUPPORT CREATIVE TALENT FROM AROUND THE… The post 2027 LVMH Prize for Young Fashion Designers and G…"
+  },
+  {
+   "id": "1f8e7295cc6b",
+   "title": "Best photography competitions to enter in 2026",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGtxMmJ1YkFmVnN6TUVXOFBubVJyWmd2dXJ6RmNscy1tSTlNS3RQMEhST0lvTHJFMy0xNENzeXFzVGdSei1lcVFobXRTUVk4Yy1DMWEzSUF4RzhSQ0N2ZDJlczJXT0tMUDV6d012a0dyNHVrejdMR2h3TVc5blVyRVprWXE3anpBT1NKSFZVcXk?oc=5",
+   "source": "Amateur Photographer",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "726b5fa9fabb",
+   "title": "Seven of the 21 startups in Visa’s latest Africa fintech accelerator are Nigerian. Here’s what each one does",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE5ZamhkVEc2Vl9idW1Gb2FBaXktaFI1a0pMbXZIYVp0VTNrWWxIeHNrWk00eVdyTEc1RVdxMUhyZmhOZ01Ndk1qSjJyWkJxNUpmMC1Obl9fbW1UQlZscEJ2YlVUV2ZuUXZ4V0pER1BhV3BrenVDNnF4aHFSSXVMVEhGZw?oc=5",
+   "source": "TechCity",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "672364b50cf1",
+   "title": "بالصور: من مستشفى الشهيد عوض أحمد بمودية.. بدء التسجيل للمخيم الطبي المجاني للمياه البيضاء",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84eTBQblh3OU9jVjM3NEkwRmRCNkFpQUdYb1JKeUJaSkxyUHB6dEUtM3MzMHRVWnpaNTFQTzJqT1hOcWdWcEE?oc=5",
+   "source": "الخلاصة نت",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e14078cf5c8b",
+   "title": "صفقة حكومية غامضة في مصر: منح طلعت مصطفى أرض \"الحزب الوطني\"",
+   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNMjNkWEcwQWZTalBGRzFUdzFQbzVFUzNET3dEX3k0RmE5NTFNVENLVGZObm9WYmVldlI0TlFUZTBzSU9fUjk0OGNIMVJjM1hjbjZaVVFSZDhGVlVCTURKbVFWRkFaXzg2SGMzM1NrWjNlclh4UjBtWEhiSDZlcWFUbkhrdC10MUVHVDhRUEZsNWI1ekhMWnRNUTV5b1FQdGNWLU1FVmFzMmZNTkZMWGppeXM5NjNOMGo4alpPeU01aXFNVHNYLXI0azQyNGhvb0VaaW9iSnpZODlINFhMOUhGb3FDbnNub2FBcGNPZkdBSURhV3I3bVc3ZnY0UEw5dUtwak0wWXpTSE54WHF1MHdlRmY4UXVqOWM0X2R0VV93RnRBZEx2MElSbjk2djl5QktUYjN5cjhPUHh1Z1I4cHZqUzg5Q1pxSHM4LWJYakczLWJURHlHZnVrTHQ3eEMtZHM3ckdJWFdMcVlhLVNtcW5Db0Y3cTl3OGNBdjEzUjREZy1YODJOWXBvVWs3akxZLUNwNEs2NWU5VldOclJTcnF4T0YzQXUwZEI3MXN1empoUGN1VldmVzVuUWdXRF9tYXliTGc5OEtERQ?oc=5",
+   "source": "العربي الجديد",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "4c60ead65f08",
+   "title": "4 دول تفتح أبوابها للمصريين.. منح ومساعدات مالية وسكن للراغبين في الانتقال",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50T2NISnVHZFNCbWJkYkRCUjMwelY2MHRxeEdJbHp3b0xSZGlxT05fZENQN0ZVQnlPNWNWSU95NVJHWDdUa1FmYl80TVpIWWpaY3VxbnFmZ2VGb2dWdEZV?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3daa2ddac4c3",
+   "title": "ترامب يتهم النرويج بالتأثير على قرارات منح جائزة نوبل للسلام (تفاصيل)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WeDJqSWx4endVWUp4X2o3RHdBZVlpQWJzUG11Qzl3Tzctbk42eU9WSk5kejZfY2N4UXJtcnltemgyWVctdTYyN1hzbXQ3QlhWSzNNd3laWm1nOVN0d3Fv?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T04:33:24.636Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
+  {
    "id": "5b57ec06ecb7",
    "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
    "link": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
@@ -220,54 +496,6 @@
    "tag": "Contest",
    "score": 2,
    "summary": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internships The World Trade Organization (WTO) has announced exciting internship opportu…"
-  },
-  {
-   "id": "8b4c9375563d",
-   "title": "5 SQL Certifications for Your Data Career in 2027",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE02X0p2c3hCcTR0R0RPQWY0c0hMREZoQ3BMMktualZ1Q3M5UUUzSW5XbkJzakFZTHpEXzNndXhDcVM0M1pKVGhuLUYxX3hEemV0V2I5bjlWY2ZOTUw1RFFuWExQVnpOS3FTeXFwU2NGTWZIa1l2TWJ0ai1nMmw2Zw?oc=5",
-   "source": "Coursera",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T05:32:14.694Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "a3bf6e6c7b5f",
-   "title": "Why a Sales Analyst Certification Is the Key to Advancing Your Career in 2027",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE44T19iSTdYY1pFZk1DS0tOV0hUT2hYcjVSWEJOOVY5aVRFS2JrRS1KSjB1T3JZUFJreEhrR3lSb1Jxc1l1MzRTZDNiVVpETmRVOWZWSWxhWHN4XzJDN0wtUEdHTVdsWDlfOE5EZG5B?oc=5",
-   "source": "Coursera",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T05:32:14.694Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "84d95d690db1",
-   "title": "«أسرارنا» يحصد جائزة يوسف شاهين لأفضل فيلم قصير بحفل ختام مهرجان القاهرة السينمائي",
-   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNd2k0OWxHQVdabWE0VXdMMlBFVUt6NUFlckVxMkprS0dSUHZibHg0Y0QzQkh5Sl82ZmVrYlJfT24zSzBzZDdIT1l0SWJ4UG1WM3JLWmk3NnY1UDU2blc5Mmd1OVlZSjNoMGpzOFRLeGpCZG5CX3Z6NXVTZEw1a3lMN3dmUWFCZkhYYk9hTVFUdVdqU1hnQjZIQndTTVZBZFJQNjVDTDFVd2U3S2JFYlkzdVpaOGhaN0J4cENZNkpJY3lLWERSN2lEMExyVlM4enVjNzZoSnV1YnBmVzVqR05weC10ZUNfazZjWUxqZ2NyWFo4WnU0VjRFNXhPQU14ek1tTmxUbXBrYlNJY25nOWtDTGxJazdGQS1QVDczdFg3YkptTFVpRTl4M0tMZWQ2ZVJCbzlFRTFmM2NpRWNnRDlPT2dMcW5zZmN5d1lteTR4cVVlem1taUFWTDBLb08ySDVqUHhkeVRFM240U0N2dFhnVA?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "date": "2026-11-20",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T05:32:14.694Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T05:32:14.694Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "86b1935d6d62",
