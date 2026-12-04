@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T04:33:24.636Z",
+ "updated": "2026-12-04T06:18:10.384Z",
  "lastMessage": "2026-12-04",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 7
+   "added": 3
   },
   {
    "name": "Opportunities for Youth",
@@ -90,12 +90,12 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
@@ -105,7 +105,7 @@
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
@@ -120,12 +120,12 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 5
+   "added": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -205,10 +205,142 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 0
+   "added": 1
   }
  ],
  "leads": [
+  {
+   "id": "03872af6ba6b",
+   "title": "Rubrik Job Board: Senior Analyst, Sales Strategy & Operations - RubrikX",
+   "link": "https://weworkremotely.com/remote-jobs/rubrik-job-board-senior-analyst-sales-strategy-operations-rubrikx",
+   "source": "We Work Remotely",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Job",
+   "score": 5,
+   "summary": "Headquarters: Remote - United States We are looking for a strategic partner to support Rubrik's most exciting product launches. As a Sales Strategy & Operations Leader for our Product Incubation team (RubrikX), you'll be the catalyst that p…"
+  },
+  {
+   "id": "0a786114264e",
+   "title": "Airbnb: Manager, Data Science - Marketplace Intelligence & Forecasting (Inference)",
+   "link": "https://weworkremotely.com/remote-jobs/airbnb-manager-data-science-marketplace-intelligence-forecasting-inference",
+   "source": "We Work Remotely",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Job",
+   "score": 5,
+   "summary": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across …"
+  },
+  {
+   "id": "7267f7c3a54a",
+   "title": "كايي موتورز إيجيبت تطلق مبادرة تدريب مجاني لفنيي السيارات في مصر بداية 2027",
+   "link": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPSXN1cEtoOUZJbVpHVU1kYUFTMHF1YW1IU1BhRXNoTVg5R1lGa3p2bXhqeThHb016OUVJNzNaYkVWMWhOZklBOXYyVVM0YU9TV3c3anlFSno3cWJpWnFzUUd6UkU5Snl1V0VLZGU5V3Z6V3Q3ZWRJWmlFeVk1N1pWR2RyR2kxZmZrdUQwdXprZGE1S000RTVBMzN5bUctdzFtZ2w1MkVCMlZ5b0VoNmxPVl9CVml5SGg0c09seGRfMHdmcWhCQjVyeHhsT0x6akh2YkNjak5tZFp3QVZqRWVfY2NOaVh2RWg1aDJnRTc1NFE4cDU0OXhHbVJoSnY3ODNQVmxUbzRsN0ZOZWZYeFA3M2E5am94SVlUbWYxVE1HdG03bXAyN1VkZFFsZXl2SWt1UFZMbk5zdWwxTTRRT2JqV0VzcFhRTHc?oc=5",
+   "source": "بوابة الاقتصاد",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "911ae4cd92da",
+   "title": "Pinterest: Data Science Manager II, Search Quality & Intelligence",
+   "link": "https://weworkremotely.com/remote-jobs/pinterest-data-science-manager-ii-search-quality-intelligence",
+   "source": "We Work Remotely",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Job",
+   "score": 3,
+   "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, w…"
+  },
+  {
+   "id": "fa04638c94b5",
+   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
+  },
+  {
+   "id": "95a58fc3dcc3",
+   "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Application Deadline: January 11, 2027 at 11:59 PM EST Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department… The post U.S. Department of State Global Un…"
+  },
+  {
+   "id": "b06712835531",
+   "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
+   "link": "https://www.opportunitiesforafricans.com/if-design-student-award-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 3 February 2027! Applications are now open for the 2027 iF Design Student Award. In 2027, one of the world’s leading design awards for students celebrates its 25th… The post iF Design Student Award 2027 for students wo…"
+  },
+  {
+   "id": "d4ba16d4850d",
+   "title": "2027 LVMH Prize for Young Fashion Designers and Graduates (300,000 Euro Prize)",
+   "link": "https://www.opportunitiesforafricans.com/2027-lvmh-prize-for-young-fashion-designers-and-graduates/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: April 4th, 2027 Applications are now open for the 2027 LVMH Prize. THE LVMH PRIZE WAS CREATED IN 2013 TO CELEBRATE AND SUPPORT CREATIVE TALENT FROM AROUND THE… The post 2027 LVMH Prize for Young Fashion Designers and G…"
+  },
+  {
+   "id": "68cde60c84ac",
+   "title": "كيف تصبح من سفراء الذكاء الاصطناعي؟.. شروط التقديم والمزايا المجانية",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxNmg1cFpWMEpVa1JOcTlCal8zZU5IZWZlc3pTTzNvOU5lLTE0ekJ1a3kyZHpZcm9hTVdQY2F4WVdXQ0Ftb21NZg?oc=5",
+   "source": "صدى العرب",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2f1b0b06a790",
+   "title": "Apply for the Remote AIRA Coordinator Position with ARTICLE 19 Eastern Africa: Earn US$3,125 monthly",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UVkIwMGpNcjNuajFLVGp2b2F0Um1TTTdlOEE5cUVHRFlvZmMwOEs4ZWU0eTVsWDFNLVFLcWxSck90TFRhblNjWnBCZnA0UmkzNnZaOXVUdGtHN0g1RkhUYXg1REJaQnVT?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-24",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-04",
+   "foundAt": "2026-12-04T06:18:10.384Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "a007fa81dc9e",
    "title": "100 Global Scholarships, Grants, Fellowships, Travel & More Closing Soon – December 3, 2026",
@@ -241,7 +373,7 @@
    "date": "2026-12-03",
    "firstSeen": "2026-12-04",
    "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Course",
+   "tag": "Other",
    "score": 3,
    "summary": "Deadline: December 31, 2026 Applications are open for the AWS re/Start Cloud Programme 2027. The AWS re/Start is a free, 12-week, full time skills development program that prepares unemployed or underemployed individuals for entry-level car…"
   },
@@ -330,18 +462,6 @@
    "summary": ""
   },
   {
-   "id": "fa04638c94b5",
-   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
-   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
-  },
-  {
    "id": "1f78cc406701",
    "title": "The Qualcomm® Make in Africa Startup Mentorship Program 2027 for early-stage startups (Equity-Free Support plus $5,000 Stipend)",
    "link": "https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027/",
@@ -354,18 +474,6 @@
    "summary": "Application Deadline: January 24th 2027 Applications are now open for the 2027 Qualcomm® Make in Africa Startup Mentorship Program. Qualcomm Make in Africa Startup Mentorship Program is aimed for the… The post The Qualcomm® Make in Africa S…"
   },
   {
-   "id": "95a58fc3dcc3",
-   "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Application Deadline: January 11, 2027 at 11:59 PM EST Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department… The post U.S. Department of State Global Un…"
-  },
-  {
    "id": "a15a26a25c59",
    "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
    "link": "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/",
@@ -376,30 +484,6 @@
    "tag": "Job",
    "score": 2,
    "summary": "Application Deadline: December 18, 2026 Applications are now open for the 2027 Africa Finance Corporation (AFC) Summer Internship Programme. AFC is a Multilateral Financial Institution, created in 2007 by sovereign… The post The Africa Fina…"
-  },
-  {
-   "id": "b06712835531",
-   "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
-   "link": "https://www.opportunitiesforafricans.com/if-design-student-award-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 3 February 2027! Applications are now open for the 2027 iF Design Student Award. In 2027, one of the world’s leading design awards for students celebrates its 25th… The post iF Design Student Award 2027 for students wo…"
-  },
-  {
-   "id": "d4ba16d4850d",
-   "title": "2027 LVMH Prize for Young Fashion Designers and Graduates (300,000 Euro Prize)",
-   "link": "https://www.opportunitiesforafricans.com/2027-lvmh-prize-for-young-fashion-designers-and-graduates/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: April 4th, 2027 Applications are now open for the 2027 LVMH Prize. THE LVMH PRIZE WAS CREATED IN 2013 TO CELEBRATE AND SUPPORT CREATIVE TALENT FROM AROUND THE… The post 2027 LVMH Prize for Young Fashion Designers and G…"
   },
   {
    "id": "1f8e7295cc6b",
@@ -471,18 +555,6 @@
    "foundAt": "2026-12-04T04:33:24.636Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
