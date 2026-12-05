@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-04T06:18:10.384Z",
- "lastMessage": "2026-12-04",
+ "updated": "2026-12-05T12:14:58.507Z",
+ "lastMessage": "2026-12-05",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 3
+   "added": 5
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 500"
+   "ok": true,
+   "added": 1
   },
   {
    "name": "Opportunities Circle",
@@ -40,12 +40,12 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -60,7 +60,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 3
+   "added": 1
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -95,12 +95,12 @@
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
@@ -120,12 +120,12 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1
+   "added": 2
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -205,10 +205,298 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1
+   "added": 2
   }
  ],
  "leads": [
+  {
+   "id": "65896015a5e6",
+   "title": "Airbnb: Senior Staff Data Scientist - Community Engagement (Inference)",
+   "link": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-data-scientist-community-engagement-inference?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Job",
+   "score": 4,
+   "summary": "Headquarters: Remote - USA Airbnb was born in 2007 when two hosts welcomed three guests to their San Francisco home, and has since grown to over 5 million hosts who have welcomed over 2 billion guest arrivals in almost every country across …"
+  },
+  {
+   "id": "0ef89cd7c0ec",
+   "title": "The 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize for African scholars and practitioners (USD 5,000 research grant)",
+   "link": "https://www.opportunitiesforafricans.com/the-4th-rebecca-h-rhodes-african-inclusive-literacy-research-prize/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": "Application Deadline: February 14, 2027 (midnight Pacific Time) Applications are now open for the 4th Rebecca H. Rhodes African Inclusive Literacy Research Prize. ADEA and the Comparative and International Education… The post The 4th Rebecc…"
+  },
+  {
+   "id": "5e37b4bde377",
+   "title": "Call for applications (fully funded): African Migration & Health Policy Dialogue and Training Workshop, Addis Ababa, March 2027",
+   "link": "https://opportunitiesforyouth.org/2026/12/05/call-for-applications-fully-funded-african-migration-health-policy-dialogue-and-training-workshop-addis-ababa-march-2027/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Application deadline: 30 December 2026. Late applications will not be considered. Early career researchers working on migration and health in Africa are invited to apply for a five-day, in-person workshop at Addis Ababa University, Ethiopia…"
+  },
+  {
+   "id": "163a03f07e32",
+   "title": "DBKL Is Running A Photography Competition & It’s Free To Enter",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92TVk3NktXbGZGS2kyaG1FNTRHZ2gyQ3h2ckw4eUQ3azc1anFlRXBpUThXTkZUNnJDeUxsLXQ0cm02NXZObVhFTjBfbnN4WTB5V05wcERjckczeEV5TzRRQWFsbEN5M0dfNGtGUUt4LWNWdlZZYW5NUlloQQ?oc=5",
+   "source": "SAYS",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "4668dc65f9da",
+   "title": "Internet Society Fellowship Program 2027: Fully Funded Leadership Fellowship with US$5,000 Project Grant",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMXZrUGo3VU5lNFZBYWNRRWYtckZ5RGVzb0lJa1RGLXBTMk5OQXEzNklvMVhiaDlJLVJzanFKMmJtVTZCNXI5Vk96RmdJU3BnU1pxamdjaHNfbFkyVXd6dkdFUWtrZHhCeHBOUm1zcnY?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-22",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "34d40a993237",
+   "title": "Istanbul Photo Awards 2027 ($6,000 prize)",
+   "link": "https://opportunitydesk.org/2026/12/04/istanbul-photo-awards-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Deadline: January 28, 2027 Applications for the Istanbul Photo Awards 2027 are now open. The Istanbul Photo Awards is an international news photography contest organized by Anadolu Ajansı, global news agency for more than 100th years . The …"
+  },
+  {
+   "id": "fa04638c94b5",
+   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
+  },
+  {
+   "id": "e5705bf333a0",
+   "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
+   "link": "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Application Deadline: 13 December 2026. Applications are now open for the 2027 Google Play x Unity Game Developer Training Program. The Google Play x Unity Game Developer Training Program is… The post The Google Play x Unity Game Developer …"
+  },
+  {
+   "id": "8fd5ece090b2",
+   "title": "The EU-Funded SYNAPSE Youth Facilitators Programme 2027 for young Africans (Training and facilitation allowance available)",
+   "link": "https://www.opportunitiesforafricans.com/the-eu-funded-synapse-youth-facilitators-programme-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect… The post The EU-Funded SYNAPSE You…"
+  },
+  {
+   "id": "f645dfeceb3c",
+   "title": "The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese Entrepreneurs (Up to US$7,000 in Equity-Free Funding)",
+   "link": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: December 14, 2026 Applications are now open for the 2027 Sèmè City NEXT IMPACT Program. Do you have an innovative idea and want to turn it into a… The post The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese En…"
+  },
+  {
+   "id": "99d98a123ab6",
+   "title": "The Nordic Africa Institute Claude Ake Visiting Chair Scholarship 2027 for African Researchers.",
+   "link": "https://www.opportunitiesforafricans.com/the-nordic-africa-institute-claude-ake-visiting-chair-scholarship-2027-for-african-researchers/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: 1 February 2027 Applications are now open for the 2027 Nordic Africa Institute Claude Ake Visiting Chair Scholarship. The Claude Ake Visiting Chair is designed for social scientists… The post The Nordic Africa Institut…"
+  },
+  {
+   "id": "1743a205b80a",
+   "title": "African Startups Raise $183 Million in October as Funding Declines 58%",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHp5NkRRbldIcjA1dnNZdUtoRlA0c1dOWkF1S0Z2bXRMZGFaTDdFTVY1QkNWWmZsZEpDNXkyNjAwLW5SWWw1bmRTOV9OanN3bXpMRTdnQWpZU3NDVEtrQzZnNzNWcGlZd2R2bmI4OEROSjc5b2FLSVNYU0V1dzh0VV9mWkdjdllWaGYxaDAxSWZzUmtNM2loMi1LSE9zWFk?oc=5",
+   "source": "Tech In Africa",
+   "date": "2026-11-27",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "aa9352b0b4a9",
+   "title": "8 Small Business Grants Entrepreneurs Can Apply for in October",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSVV0N1NnbnlMNGphdnZ0T0hTZW9jR1Fqby1DcmJ1Q21sVVREd1VPNFEycXBmbk8xT0JwaFJEVTJGdGt0OFF0RDJGN0FDb3J2MjdzbnVoOC1OMDgzVDl2MHkzRzg1cVhMelNPNFVkcU13Rk9tS0xOYzhZRkhiaDFqZFdZUW5MQ2NxRjF6QWE3Y0JpTUR1UTgxVDVpR3hLRFdhVWc?oc=5",
+   "source": "GrantWatch",
+   "date": "2026-11-27",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "195b651f19c9",
+   "title": "Sharjah Entrepreneurship Festival opens applications for startup pitch competition",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZ0FDS1NFLVllcU1FUUZWRHhXcm92MlB0WTZ6cFpKLWxNZEdWVElldkhLRjJsdFhXOXh2QlpLVUYzTWtNOXVQQ2Q2MjhFNEdFNnJyRHBTeEExQWdLVGo5OXdMNTR2U0xyMGhMeVgyeTZNUjdfeVFLd2lLam0yakRTTFdURHZKNWtKb1gwclVHZEhGd1BndlZmMWdrQVFpT0hrU2l3RWpKZFQ1WS0tbmRWUHRhZmxBM21IaG9HRXJsUFVfS1gtQ3ZZ?oc=5",
+   "source": "Big News Network.com",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f175a9d7fa9d",
+   "title": "تدريب مجاني",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHg0b2pmSWkyV2NMaHVTOE41UWl5a3BtN0lRbUZpOHNhUE52VXYwN1pmSkNLQ0ZCTW1KUXgwSkNxdV95UzByTjNFVEQzNGF1d1ZXYU1YLS0wMFRPNlBEOUtfYXRnZU8yNWN0YndHbG1vVURCc2YzSGtmYk5HNW5mOWo0eENZSEV0d2FMMDJnUlZ6TkxFSVE?oc=5",
+   "source": "الأسبوع",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "33bfea28baed",
+   "title": "بنك أبوظبي التجاري – مصر يحتفل بتخرج طلاب منحة دعم التحول الرقمي لذوي الإعاقة",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwRHplUmROd2lEWl9yQXZrRkV4dmdXSUFHcHVxMXh5Nm9pN0JldVJab1ZyQ0ZFLWNBdXhqcGM2eWVDQjJSQ1V3?oc=5",
+   "source": "بنكي",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f4ce11ed60f4",
+   "title": "منحة روسية بـ650 ألف دولار لمصر.. تعاون جديد لمواجهة الأمراض المعدية والكشف عن الأوبئة",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5CWDFDc3ZSc0JSd0xuXzlzbV9YZm0zaVZLQzFWME9MdTJTcVhRcjVJMXRqRGdMc2ZuUk9hZEhHS1dyVldD?oc=5",
+   "source": "https://www.youlyou.com/",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "140c4a3aa04e",
+   "title": "مصر وروسيا تبحثان تعزيز التعاون الصحي ومكافحة الأمراض المعدية.. منحة بـ650 ألف دولار لدعم المعامل المركزية",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBNNXI2SDVkUGVRWkJjZmw3Q3RKUmgzai1MQnNCZWU5dW1vRVB5VktwUXZDbjA4WVlCb1oxUmNXcncyUzBUeHdTVw?oc=5",
+   "source": "https://www.elzmannews.com/",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "ff8c09b89bb2",
+   "title": "بيان صادر عن مركز المعلومات ودعم اتخاذ القرار: \"معلومات الوزراء\" يطلق مجلة \"صوت جيل Z\" كمساحة شبابية للحوار والتعبير عن الرأي ودعم صناعة القرار تحت شعار «صوتك مسموع.. ورأيك يصنع فرقًا».. مبادرة جديدة تفتح المجال أمام الشباب للتعبير عن آرائهم وطرح أفكارهم وتقديم رؤى تسهم في رسم ملامح المستقبل في إطار توجهه نحو تعزيز التواصل المجتمعي وتوسيع قنوات المشاركة في مناقشة القضايا التنموية، يعتزم مركز المعلومات ودعم اتخاذ القرار بمجلس الوزراء، إطلاق مجلة شبابية ربع سنوية تحت اسم \"صوت جيل Z\"، لتكون بمثابة مساحة مؤسسية للحوار والتعبير عن الرأي، تتيح للشباب المصري مساحة حقيقية لطرح أفكارهم ومناقشة القضايا التي تشغلهم، وتقديم رؤى ومقترحات يمكن الاستفادة منها في دعم متخذي القرار وتطوير السياسات والمبادرات. وتأتي المبادرة تحت شعار \"صوتك مسموع.. ورأيك يصنع فرقًا\"، انطلاقًا من رؤية تستهدف الانتقال من مجرد الاستماع إلى آراء الشباب إلى فهمها وتحليلها والاستفادة منها، بما يعزز دورهم كشركاء في مناقشة التحديات الاقتصادية والاجتماعية والتكنولوجية والتنموية، وليسوا مجرد متلقين للسياسات والقرارات. وأكد مر",
+   "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxPMU1FaVl3STMweHBJSEtuMHQxMmt1QVZaeExOOVB4RWhyWUxicWxCU05qUUdiRjlzQjFWeV9jdHFHeUY5QjdoS3FaVGZSM2trdTByelRTUkZfVXJYNldJLWt3ZXlUbjhFczdQV3lxR2pkTGJONXlfdWRXZWhvVmFuSEU4dVZmcVdMWlZKRS1WTWxTY2JaT3pkbGFRcG1OVlZIZ1pvNzF0SnFHVjNFdHUyV2I4aGdXRFJ1R1J0bWxJQkplSU9zelB1cGFmMmp4YmdvM3I3R3hOWU9weTJzSXZzazFrME5JWHhwLWp0NGk0c3pBQzVYRHVOLWNsNm81QzdwbXhWcnA3TzRtak1VNEI5a2V1STduNkpENmprUnNETEFSajVmRFZTcmI0anVDTHVLUjdmbWJ5cHBfV01rQkJCaWk3VDRscEFZOUEzM184bFRvRGt4Vk5adjJyOGd0UHVOdVg5NmxRYk1HRjA0TkxKX18ySzE0VTVlZmZCcGdtVjFhTDh5dlNWQ0Q3QXBCWFdOeVVPWHhlUUhYUHcyWEVtWEcyU1BwWTRaTjNfS080bEtQX0ZsMnNQUW4xNnVkRENSVFZPWXowTU5sbXRGbTE2VC1ZRUZVTnlpRUZmbUFxbFBWaDNUX21iMjAwRzVMS0tsQm1xd0VIRWxlX19TVWt2VFdRdHJqR1l3dDVZWXBPVVplSThJMTA3S056MkstY0tRLTJ1TGt0amNNd2tocEp6YWpILWJwd1cwSDdWY1N1X2w4c1JjSTFDQVU2TXA0UjBMaVlHTHFpMTg3WUJtMzJWM1NFQks1UFlKanIzTk81MkstblBJMkM0T0RpSWFtRUNtRDVhdVBRZTRzSzlQQ3lEdWxBTVg0Zw?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "855aa30b7bc2",
+   "title": "الاتصالات تختتم تدريب مبادرة «واكب» للمجتمع الرقمي",
+   "link": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxQM3NmaExISGw3bHNxQng3T2J4dW1mWTRnX05BZVpCRk9HMjc3cXJ0T19aSmtheHlsV1MxamtDQkN6QVU3VU93Z1pPOWEwUmJXY0RMZHNIZ2c4SFJMbzRNYzE2WUNkMUhyT0lwdjMtREtDLXFfeEp1UGM4TnJVV1VKaUxQZ1E0Yk1yRHNqTnBwYmU1WHhQZ29fSnN2M29oMU02YWRzWVNQRTN6SXY3eTliaEZndzF0ZjlfQXZNQTZWRGpPbVdUZTN0Z0tSbWhtbFRTQmZ4cGJmU0hNWTBOb2tVNkZjaDBRaUtRRTU3TTZyMURPQzl2Ml9tX0wwT25sazM2V0NDcVhha2RRTDQwZ3NNcjY2UWVndkF2U3E0YXdYSUlxaGZPYXF3UFh5MFYxcEZRcXZTQTc4dnFQV1dDdHNXWHpiVU9CR05zRDFnTzUtNFd5M0xMYnRGNmxIT2xOeG9XazQwUkxNUnU0WTk2d2E0Qk0zZ2JPQU9ZVzVlTTlCY25fMTBqdjE5UFBMazY4bC1nY0JET1llanJ5eGJVbUg2aWdlN2czdVBZalE?oc=5",
+   "source": "جريدة الشرق",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a0c19843b99b",
+   "title": "Bulletin: University of Sharjah to Host Arab Universities Association Conference; Egypt Opens Applications for Two Scholarship Programmes - Al-Fanar Media",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOa0Y5RGdRQXUyVXUtWEk1eVJGRG10MTh5eEhuWkU5ZUxBQWFmMjZ3R0IwYmRkZEcxdzkwLWlvd05sdURlNGVJbWZBTG9WSGZNNUdaMVM2blBNMFU0emdhcWdGQnF5MThzUmpxS3ZQdzl4b2w3QlZnN2pRS0tTU2ZzX05QbjMwMERzSXR3VFctVEVjc3pRSmpORktlMmNnakI0ZmM0Q2Q1MG1WNzJCSkNPdzBxNDRjU21zUnAyaC1EWTNTSUZJMXJVN1NZREdCckh3cFNYaTBJX3JxRW4xN1pUTjRwdE5VWWpTWEFiWE1YSzAyN1l1RVRKM3R0UWdCUGs?oc=5",
+   "source": "Al-Fanar Media",
+   "date": "2026-11-22",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3a4dc23d8742",
+   "title": "Retail Barcode (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-retail-barcode-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Retail Barcode is a lightweight cashier application that can help users keep track of products sales. If you are looking for a barcode software for your retail store, you can rely on this easy to use tool. The tool allows one to define cust…"
+  },
+  {
+   "id": "e947dd6770a9",
+   "title": "Voice Silence Remover 1.5",
+   "link": "https://www.giveawayoftheday.com/voice-silence-remover/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Voice Silence Remover automatically cuts dead air and long pauses out of audio and video recordings in batch. It uses voice activity detection instead of a simple volume threshold, so quiet speech is kept while background noise is trimmed. …"
+  },
+  {
+   "id": "e07fa7d910c0",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T12:14:58.507Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "03872af6ba6b",
    "title": "Rubrik Job Board: Senior Analyst, Sales Strategy & Operations - RubrikX",
@@ -258,54 +546,6 @@
    "summary": "Headquarters: San Francisco, CA, US; Remote, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, w…"
   },
   {
-   "id": "fa04638c94b5",
-   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
-   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T06:18:10.384Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
-  },
-  {
-   "id": "95a58fc3dcc3",
-   "title": "U.S. Department of State Global Undergraduate Exchange Program 2027/2028 (Global UGRAD) for Study in the United States (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/u-s-department-of-state-global-undergraduate-exchange-program-2027-2028-global-ugrad/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T06:18:10.384Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Application Deadline: January 11, 2027 at 11:59 PM EST Applications are now open for the 2027/2028 U.S. Department of State Global Undergraduate Exchange Program. A program of the U.S. Department… The post U.S. Department of State Global Un…"
-  },
-  {
-   "id": "b06712835531",
-   "title": "iF Design Student Award 2027 for students worldwide (EUR 50,000 in Prize Money)",
-   "link": "https://www.opportunitiesforafricans.com/if-design-student-award-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T06:18:10.384Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 3 February 2027! Applications are now open for the 2027 iF Design Student Award. In 2027, one of the world’s leading design awards for students celebrates its 25th… The post iF Design Student Award 2027 for students wo…"
-  },
-  {
-   "id": "d4ba16d4850d",
-   "title": "2027 LVMH Prize for Young Fashion Designers and Graduates (300,000 Euro Prize)",
-   "link": "https://www.opportunitiesforafricans.com/2027-lvmh-prize-for-young-fashion-designers-and-graduates/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T06:18:10.384Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: April 4th, 2027 Applications are now open for the 2027 LVMH Prize. THE LVMH PRIZE WAS CREATED IN 2013 TO CELEBRATE AND SUPPORT CREATIVE TALENT FROM AROUND THE… The post 2027 LVMH Prize for Young Fashion Designers and G…"
-  },
-  {
    "id": "68cde60c84ac",
    "title": "كيف تصبح من سفراء الذكاء الاصطناعي؟.. شروط التقديم والمزايا المجانية",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxNmg1cFpWMEpVa1JOcTlCal8zZU5IZWZlc3pTTzNvOU5lLTE0ekJ1a3kyZHpZcm9hTVdQY2F4WVdXQ0Ftb21NZg?oc=5",
@@ -327,18 +567,6 @@
    "foundAt": "2026-12-04T06:18:10.384Z",
    "tag": "Other",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T06:18:10.384Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
