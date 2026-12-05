@@ -1,21 +1,21 @@
 {
- "updated": "2026-12-05T12:14:58.507Z",
+ "updated": "2026-12-05T14:40:09.040Z",
  "lastMessage": "2026-12-05",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 2
+   "added": 1
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 5
+   "added": 1
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Opportunities Circle",
@@ -40,12 +40,12 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -95,12 +95,12 @@
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
@@ -115,17 +115,17 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 1
+   "added": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3
+   "added": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 2
+   "added": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -205,10 +205,58 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 2
+   "added": 0
   }
  ],
  "leads": [
+  {
+   "id": "76f8ee703e81",
+   "title": "Avery Dennison: Business Process Owner (BPO) - Inventory & Logistics ERP (1-Year Temporary Position)",
+   "link": "https://weworkremotely.com/remote-jobs/avery-dennison-business-process-owner-bpo-inventory-logistics-erp-1-year-temporary-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T14:40:09.040Z",
+   "tag": "Job",
+   "score": 6,
+   "summary": "Headquarters: Syracuse, NY, United States Job Description The Business Process Owner (BPO) is responsible for the overall management of the Inventory and Logistics workstream. This role includes collecting and mapping requirements from the …"
+  },
+  {
+   "id": "fa04638c94b5",
+   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
+   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T14:40:09.040Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
+  },
+  {
+   "id": "f645dfeceb3c",
+   "title": "The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese Entrepreneurs (Up to US$7,000 in Equity-Free Funding)",
+   "link": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-04",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T14:40:09.040Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: December 14, 2026 Applications are now open for the 2027 Sèmè City NEXT IMPACT Program. Do you have an innovative idea and want to turn it into a… The post The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese En…"
+  },
+  {
+   "id": "e07fa7d910c0",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T14:40:09.040Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "65896015a5e6",
    "title": "Airbnb: Senior Staff Data Scientist - Community Engagement (Inference)",
@@ -282,18 +330,6 @@
    "summary": "Deadline: January 28, 2027 Applications for the Istanbul Photo Awards 2027 are now open. The Istanbul Photo Awards is an international news photography contest organized by Anadolu Ajansı, global news agency for more than 100th years . The …"
   },
   {
-   "id": "fa04638c94b5",
-   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
-   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T12:14:58.507Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
-  },
-  {
    "id": "e5705bf333a0",
    "title": "The Google Play x Unity Game Developer Training Program 2027 for African game developers.",
    "link": "https://www.opportunitiesforafricans.com/the-google-play-x-unity-game-developer-training-program-2027-for-african-game-developers/",
@@ -316,18 +352,6 @@
    "tag": "Course",
    "score": 2,
    "summary": "Application Deadline: January 15, 2027 Applications are now open for the 2027 SYNAPSE Youth Facilitators Programme. Train as a Youth Facilitator in Systems Thinking and lead virtual exchanges that connect… The post The EU-Funded SYNAPSE You…"
-  },
-  {
-   "id": "f645dfeceb3c",
-   "title": "The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese Entrepreneurs (Up to US$7,000 in Equity-Free Funding)",
-   "link": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-04",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T12:14:58.507Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Application Deadline: December 14, 2026 Applications are now open for the 2027 Sèmè City NEXT IMPACT Program. Do you have an innovative idea and want to turn it into a… The post The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese En…"
   },
   {
    "id": "99d98a123ab6",
@@ -484,18 +508,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "Voice Silence Remover automatically cuts dead air and long pauses out of audio and video recordings in batch. It uses voice activity detection instead of a simple volume threshold, so quiet speech is kept while background noise is trimmed. …"
-  },
-  {
-   "id": "e07fa7d910c0",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T12:14:58.507Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "03872af6ba6b",
