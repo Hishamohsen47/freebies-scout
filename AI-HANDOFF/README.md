@@ -19,6 +19,8 @@ Start here for app or automation changes. Use [SCOUT.md](../SCOUT.md) for resear
 - Advance the seed version when publishing embedded catalog changes. Advance the scout timestamp whenever publishing checked changes. Keep the seed script tag compatible with the Node readers.
 - Treat leads.json as generated output. Keep its lead IDs and Telegram date marker compatible with previous runs. Verify eligibility, dates and cost with the organizer before adding a lead to scout.json.
 - GitHub Pages is public. Keep personal backups, credentials and private notes out of repository files and job logs.
+- New exports use a `Freebies Scout` backup envelope with `backupVersion: 1`, `exportedOn`, and a `state` payload. Imports still accept older raw state files. Upload exported JSON only to a private Drive folder, and keep dated copies so an older version can be restored.
+- The More screen labels sources as contributing, quiet, or failed. A contributing source added at least one lead in the latest run. A quiet source answered but added none. A failed source did not answer successfully.
 
 ## Verify and release
 

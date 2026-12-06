@@ -18,3 +18,11 @@ Keep each upgrade independently reviewable. Confirm that browser storage and off
 ## December 4 update
 
 Today shows verified offers and a watchlist from scout.json. Added official learning options and corrected the Sony and AFAC timing using organizer pages. The automated lead tests now cover three real headline false positives. Remaining priorities are a wider deadline audit, browser backup and offline tests, and multi-run source yield tracking.
+
+## December 6 update
+
+- Versioned backup exports now carry app metadata while imports remain compatible with legacy raw state files. The app explains how to keep dated copies in a private Drive folder.
+- More now distinguishes contributing, quiet, and failed lead sources, with kept-lead counts from the latest robot run.
+- Tests cover backup safety and source-health classification.
+
+Next: test the export/import flow in a real browser, then measure source yield across several daily runs before removing quiet feeds.

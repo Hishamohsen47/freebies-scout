@@ -349,7 +349,7 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
         </div>
         <div class="panel">
           <h3>Back up your progress</h3>
-          <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. The same file moves your progress between your phone and PC. <span id="lastbk"></span></p>
+          <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. Upload the downloaded file to a private Google Drive folder if you want an online copy. The same file moves your progress between your phone and PC. <span id="lastbk"></span></p>
           <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Import backup</button></div>
         </div>
         <div class="panel">
@@ -745,9 +745,9 @@ function renderMore(){
   $('#lastbk').textContent=S.lastBackup?`Last backup: ${fmtY(S.lastBackup)}.`:'You haven\'t exported a backup yet.';
   const rs=$('#robot-status'),ul=$('#robot-src');ul.innerHTML='';
   if(!ONLINE_APP){rs.textContent='Leads come from a free robot that runs every morning on GitHub. They only reach the hosted version of this app, not this offline file.'}
-  else if(leads.status==='ok'&&leads.data&&leads.data.updated){const src=Array.isArray(leads.data.sources)?leads.data.sources:[];const bad=src.filter(s=>!s.ok).length;
-    rs.textContent=`Last run ${ago(leads.data.updated)} (${fmtY(String(leads.data.updated).slice(0,10))}): ${(leads.data.leads||[]).length} leads on file, ${src.length-bad} of ${src.length} sources answered.`;
-    ul.innerHTML=src.map(s=>`<li><span>${esc(s.name)}</span>${s.ok?`<span class="ok">+${esc(s.added)}</span>`:`<span class="bad" title="${esc(s.error||'')}">failed</span>`}</li>`).join('')}
+  else if(leads.status==='ok'&&leads.data&&leads.data.updated){const src=Array.isArray(leads.data.sources)?leads.data.sources:[];const bad=src.filter(s=>!s.ok).length;const useful=src.filter(s=>s.added>0).length;const quiet=src.length-bad-useful;
+    rs.textContent=`Last run ${ago(leads.data.updated)} (${fmtY(String(leads.data.updated).slice(0,10))}): ${(leads.data.leads||[]).length} leads on file. ${useful} sources contributed, ${quiet} were quiet, ${bad} failed.`;
+    ul.innerHTML=src.map(s=>`<li><span>${esc(s.name)}</span>${s.ok?`<span class="ok">${s.added>0?`+${esc(s.added)} new${s.leads?`, ${esc(s.leads)} kept`:''}`:'quiet'}</span>`:`<span class="bad" title="${esc(s.error||'')}">failed</span>`}</li>`).join('')}
   else if(leads.status==='ok'){rs.textContent='The app is hosted, but the robot hasn\'t run yet. In GitHub, open Actions → Daily leads → Run workflow.'}
   else if(leads.status==='error'){rs.textContent='Couldn\'t load the robot\'s results. You may be offline.'}
   const sc=$('#scout-status');
@@ -831,9 +831,12 @@ function ics(list){const ev=list.flatMap(evsFor);if(!ev.length){toast('Nothing u
   return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Freebies Scout//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Freebies Scout',...ev.flat(),'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
 function icsAll(){const t=ics(dls.filter(x=>x.state!=='Passed'));if(t){download('freebies-scout-deadlines.ics',t,'text/calendar');toast('Calendar file downloaded. Open it to add the events.')}}
 function icsOne(id){const x=dls.find(d=>d.id===id);if(!x)return;const t=ics([x]);if(t){download(slug(x.what)+'.ics',t,'text/calendar');toast('Calendar file downloaded. Open it to add the event.')}}
-function exportBackup(){S.lastBackup=TODAY;save();download(`freebies-scout-backup-${TODAY}.json`,JSON.stringify(S,null,1),'application/json');renderMore();toast('Backup downloaded. Keep it somewhere safe, like Google Drive.')}
-function importBackup(file){file.text().then(t=>{let s;try{s=JSON.parse(t)}catch(e){toast('That file isn\'t a Freebies Scout backup.');return}
-  if(!valid(s)){toast('That file isn\'t a Freebies Scout backup.');return}
+function backupEnvelope(state,today){return{app:'Freebies Scout',backupVersion:1,exportedOn:today,state}}
+function readBackup(text){let parsed;try{parsed=JSON.parse(text)}catch(e){throw new Error('not a Freebies Scout backup')}
+  const state=parsed&&parsed.app==='Freebies Scout'&&parsed.backupVersion===1?parsed.state:parsed;
+  if(!valid(state))throw new Error('not a Freebies Scout backup');return state}
+function exportBackup(){S.lastBackup=TODAY;save();download(`freebies-scout-backup-${TODAY}.json`,JSON.stringify(backupEnvelope(S,TODAY),null,1),'application/json');renderMore();toast('Backup downloaded. Upload it to a private Google Drive folder.')}
+function importBackup(file){file.text().then(t=>{let s;try{s=readBackup(t)}catch(e){toast('That file isn\'t a Freebies Scout backup.');return}
   if(!confirm(`Replace everything in the app with this backup (${s.items.length} freebies, ${s.deadlines.length} deadlines)?`))return;
   adopt(s);if(str(S.seed)<DATA.version){mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}save();renderAll();toast('Backup restored.')})}
 const csvCell=v=>{const s=String(v??'');return/[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
