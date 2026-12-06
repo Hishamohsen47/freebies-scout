@@ -6,6 +6,7 @@
 // edit the WANT / SKIP lists below.
 import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
+import { summarizeSources } from './source-health.mjs';
 
 const OUT = new URL('../leads.json', import.meta.url);
 const CONFIG = new URL('./sources.json', import.meta.url);
@@ -196,7 +197,10 @@ const leads = [...byId.values()]
   .sort((a, b) => (b.foundAt || b.firstSeen || '').localeCompare(a.foundAt || a.firstSeen || '') || (b.score || 0) - (a.score || 0))
   .slice(0, MAX_LEADS);
 
-await writeFile(OUT, JSON.stringify({ updated: now, lastMessage: old.lastMessage || '', sources: report, leads }, null, 1) + '\n');
+const sourceLeadCounts = new Map(summarizeSources(report, leads).map(s => [s.name, s.leads]));
+const sources = report.map(source => ({ ...source, leads: sourceLeadCounts.get(source.name) || 0 }));
+
+await writeFile(OUT, JSON.stringify({ updated: now, lastMessage: old.lastMessage || '', sources, leads }, null, 1) + '\n');
 const added = report.reduce((a, r) => a + (r.added || 0), 0);
 console.log(`leads.json: ${leads.length} leads (${added} new today)`);
 for (const r of report) console.log(`${r.ok ? 'ok ' : 'ERR'} ${r.name}${r.ok ? ` +${r.added}` : ' ' + r.error}`);

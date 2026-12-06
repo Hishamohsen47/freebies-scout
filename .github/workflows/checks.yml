@@ -21,5 +21,6 @@ jobs:
       - run: |
           node --check sw.js
           node --check robot/fetch-leads.mjs
+          node --check robot/source-health.mjs
           node --check robot/list-names.mjs
           node --check robot/telegram.mjs

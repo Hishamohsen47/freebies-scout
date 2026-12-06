@@ -102,3 +102,48 @@ test('the news collector rejects roundups and awards already announced', () => {
   ]) assert.ok(rejects.test(title), title);
   assert.equal(rejects.test('Applications open for a free SQL certification exam voucher'), false);
 });
+
+test('new backups carry metadata and legacy backups remain readable', () => {
+  const app = read('index.html');
+  const start = app.indexOf('function backupEnvelope(');
+  const end = app.indexOf('function exportCSV(', start);
+  assert.ok(start >= 0 && end > start);
+  const code = app.slice(start, end);
+  const state = { v: 2, items: [{ name: 'SQL' }], deadlines: [] };
+  const result = vm.runInNewContext(`
+    const fresh = backupEnvelope(state, '2026-12-06');
+    JSON.stringify({ fresh, legacy: readBackup(JSON.stringify(state)) });
+  ` + code, { state, valid: value => value && typeof value === 'object' && Array.isArray(value.items) && Array.isArray(value.deadlines) });
+  const parsed = JSON.parse(result);
+  assert.equal(parsed.fresh.app, 'Freebies Scout');
+  assert.equal(parsed.fresh.backupVersion, 1);
+  assert.equal(parsed.fresh.exportedOn, '2026-12-06');
+  assert.deepEqual(parsed.fresh.state, state);
+  assert.deepEqual(parsed.legacy, state);
+});
+
+test('malformed backups are rejected before adoption', () => {
+  const app = read('index.html');
+  const start = app.indexOf('function backupEnvelope(');
+  const end = app.indexOf('function exportCSV(', start);
+  const code = app.slice(start, end);
+  const makeContext = () => ({ valid: value => value && typeof value === 'object' && Array.isArray(value.items) && Array.isArray(value.deadlines) });
+  assert.throws(() => vm.runInNewContext(code + `\nreadBackup('{"items":[]}')`, makeContext()), /not a Freebies Scout backup/);
+  assert.throws(() => vm.runInNewContext(code + `\nreadBackup('{"state":{"items":[]}}')`, makeContext()), /not a Freebies Scout backup/);
+});
+
+test('source health distinguishes failures, quiet sources, and contributors', async () => {
+  const { summarizeSources } = await import('../robot/source-health.mjs?test=' + Date.now());
+  const result = summarizeSources([
+    { name: 'Broken', ok: false, added: 0 },
+    { name: 'Quiet', ok: true, added: 0 },
+    { name: 'Useful', ok: true, added: 2 },
+  ], [
+    { source: 'Useful' }, { source: 'Useful' }, { source: 'Other' },
+  ]);
+  assert.deepEqual(result, [
+    { name: 'Broken', status: 'failed', added: 0, leads: 0 },
+    { name: 'Quiet', status: 'quiet', added: 0, leads: 0 },
+    { name: 'Useful', status: 'contributing', added: 2, leads: 2 },
+  ]);
+});
