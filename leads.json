@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T14:40:09.040Z",
- "lastMessage": "2026-12-05",
+ "updated": "2026-12-06T12:12:18.004Z",
+ "lastMessage": "2026-12-06",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -45,7 +45,7 @@
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -70,7 +70,7 @@
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
@@ -85,7 +85,7 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0
+   "added": 1
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
@@ -120,12 +120,12 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0
+   "added": 3
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
@@ -210,16 +210,16 @@
  ],
  "leads": [
   {
-   "id": "76f8ee703e81",
-   "title": "Avery Dennison: Business Process Owner (BPO) - Inventory & Logistics ERP (1-Year Temporary Position)",
-   "link": "https://weworkremotely.com/remote-jobs/avery-dennison-business-process-owner-bpo-inventory-logistics-erp-1-year-temporary-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-   "source": "We Work Remotely",
-   "date": "2026-12-05",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T14:40:09.040Z",
-   "tag": "Job",
-   "score": 6,
-   "summary": "Headquarters: Syracuse, NY, United States Job Description The Business Process Owner (BPO) is responsible for the overall management of the Inventory and Logistics workstream. This role includes collecting and mapping requirements from the …"
+   "id": "985911fd36e3",
+   "title": "SAP AI Engineering Lab Riyadh & Free Learning Hub for Saudi Universities - News and Statistics",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeFdXY1Vib1loQUkwaDJISkVzcXRaSFRrM3ljY09PX1dxeTdDNlhGa2gydHp6OWNkUUhKOENHaDZNYnBoZmFJTmNBX185RFFrNkp0cjRLaFV2azhrd050SWpBMGppakp0Z2xlYVN1b0FZS1ZjS0FvTU85d1hhanp4NDhLWU92Qm9LVEpsU2xCWHhoNkxLRzRJdmpRSUxwTVdzeWpPSDNTV0ZlMnJuWVRtb21yTFVmaXpzRHVNc0tIbkV6elJmM1gwWEUteldBdmN2Y2JDdg?oc=5",
+   "source": "IndexBox",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
   },
   {
    "id": "fa04638c94b5",
@@ -227,8 +227,8 @@
    "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
    "source": "Opportunity Desk",
    "date": "2026-12-03",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T14:40:09.040Z",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
    "tag": "Course",
    "score": 2,
    "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
@@ -239,11 +239,119 @@
    "link": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
    "source": "Opportunities for Africans",
    "date": "2026-12-04",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T14:40:09.040Z",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
    "tag": "Grant",
    "score": 2,
    "summary": "Application Deadline: December 14, 2026 Applications are now open for the 2027 Sèmè City NEXT IMPACT Program. Do you have an innovative idea and want to turn it into a… The post The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese En…"
+  },
+  {
+   "id": "1de1de32ef37",
+   "title": "ThunderSoft PC Optimizer 11.6.0",
+   "link": "https://www.giveawayoftheday.com/thundersoft-pc-optimizer-11-6-0/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "ThunderSoft PC Optimizer is a PC cleaner and system optimizer software, help you quickly clean up system junk, large files and duplicate files, optimize memory usage, repair missing DLL errors and other system issues, fix game startup and l…"
+  },
+  {
+   "id": "c942b28ad9b1",
+   "title": "Sibylline Ltd: Embedded Threat Intelligence Analyst",
+   "link": "https://weworkremotely.com/remote-jobs/sibylline-ltd-embedded-threat-intelligence-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Headquarters: London, England, United Kingdom Company Description About Sibylline Sibylline is the world's largest private intelligence firm, helping organisations manage risk, spot opportunity, and build resilience in an increasingly volat…"
+  },
+  {
+   "id": "53287b292f97",
+   "title": "Top Fully Funded Scholarships to Study Abroad in 2027",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDNaRUFucWpoQkp0MFM3SkRULTltRjRtTE9MUkxCTG1KVjVFQjBDLU1GMmpLVUdxWlk2YnBhdGthcHN5cUplajJmU1pqaFRjVHR3LXJvUFFsYllrbTBPZklKWkVwSVRQcDU3ZTl2ZEZLUGhvZjZaaUdjLXV3cXdBN3hmSjlBdElaR2ZjVzJOV2tRVzlPLUVfdVVJSm5UQTNmbmMwT19LUmdrd2RjOWllTXhLVEctM2NsUm5RZA?oc=5",
+   "source": "Shiksha.com",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "0c9fc9af61ae",
+   "title": "الزمالك يمنح لاعبيه راحة الأحد.. واستئناف التدريبات الإثنين استعدادا للمصرى",
+   "link": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxOSjZoZzk5X3l1cDVHNnUwYUVKQzhiQWZTQTJzejZncFpiQU4wNFZuWDMydi1ubkNXSVlQSW9MUHFvcGtRMG5jMjkwNFoxOF9VSHY3MUp4cElnSFRUYUV6dUhvME9Ba2kxNllCdnVycmRuWHhDRDVmTm56U0lwdlYyejlNQU1faGYzVnpMRmJaanZoSVNMaGdyNFR1QWVKRkhfYXkxM24yMDdGaUJGSS1tNnJ5ak8tSGdpb1ZUc0FqUk1KQXk5ZHdXdXkwdTN4YmdLckRweGM1R3FJWXVuN01WazN5bnRrVmZHWWhhcWVXbFJYOHN6Qkp4Qmt0aDJJbXJfaGxBRFdkdFJWYUhwUUl3TGc2Vkh3X2p2ZldWcXRBRWZ2cXBDWjdUNW5tMnFSeldLbC1Mel9DSmRYT0JjWENYTW1yNXdmNGlVUEtKb2k5Tmwxb3BfYlNqd2kteWZ2SVU4M1VmcHRWb2Fqa0l0V0V6WHlCVDk1dU01dTdmTExHUFBsc3dtMDRvNm9zTU5PUEhNNllrcGRBY3VKc0pkb3N5MVljeHVLV3I0VGlQR3IwLWx0akxXdzVMZndJQjd4ZHN5VWRuQ2FkMXdQR0dNREZHLVZSdUhOTnE0UW5nOWhydU9FZ1RZcnVnRWpZX0oyandYcFZVRzBVQWtOcHZUYWVNczF1WjNTemU4RmhRY183QkN4dU1XZ0hnWk16elh0VVFDeUcwdmU1X05oU0J0Wlh3QjBPeGNNaTVPTGp6d1VrUjR0ZXhpY21tZVQwVVlmREdOWGpFRXF1aWowaGNZazVNQldWeFNaQdIB4ARBVV95cUxPVTdFV3J6S2RCTnhYeW10R3psTkQ3NkpvRkhvaFZuZ2lBTzZrSHgtNzIzb0FuZ2NFektXOG9JeXZSN1AtLVQtMUtqS3FXbFdmZnUxeDcyeDRsTmFhMjBxSlJNaEtPN3plNlBwSHdsbzZNR3pmdXdfZkgzUk1XajR5Z2xHdmpPR1dCUXVnOXpJUGZXZ0llNUdPSld0SjNKNHlVSXJZRlNtRjJaTVk4aFNaWXFBOENRNkpFLXlVMUttVkxMZWU2cG9iQXYtN1ZDa0s2UU1selJUaEpDX1J3bS1KNWY0SEo0Nzl2ZVE0cXE1TnM1dTd2VU8zd1ctcE9EY1lnTzdxYldkV3NuSktoQ0p6ZzM5NGJoTHBlcHV4TWtPNVV5dF9pd0VMVWowV0Y0YmNMZ2pjbmRXdkVJVmdIWkhFSVAxQS1FTTNXNzdjSDk5Y2gtbEkyV19TTWRoU2lQaDJLYnMwNDQ5VDNGSVZQT0tGdldzNXlvWGRhWUU5b04tQXNYNkdPaTRPR0FleUM2bjBRekM2RzE4RXRBeVJIN2ZERUxtNUphZDFCR29BR3lvQldsRHBNY2ZQWmNpRGx2LXNXZFpkaVZvVHJDV2lMYjZNb1NscHdBQ3JGNHplUXVUT3lISVlqcXhkOE1wa2JidlZGb2M4aWJpWndYMlhVMk5iTWNFZmkxMkJsZVdZNFB3LUR5cXZfZjV3MUxfZG5QVEVacko2ZzF2cW1LQ3VVTjU0TXBfMEREZnFPMzhvRkFQS2hyemVPMHNEVnBaNE13Yi1CZDcxMWhPSTduYXFFM0haNg?oc=5",
+   "source": "اليوم السابع",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "530b8ed367bd",
+   "title": "الجامعة المصرية الصينية تدعم 100 مركز شباب بعيادات للعلاج الطبيعي وإصابات الملاعب وتشارك في تقديم منح دراسية للرياضيين المتميزين",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNNFluM1kxUHVZd1FDdWw4M0h6VzdVa1h2QTIwTmlfcXdZRV9uSlh4cmR0NU9uOXkzb294RHJrQWNJMHFjV3NKWEx3akZtOXR3YUhkV0ljMmhHYTNQNWwwSldFY2w0RW0xR1FFUk82Q0ZiaUVkejl2SFB1cDNqdXdnS01GbWlvN1l2Y3FPemRKZFpmVnZXYXBOVkdPYnFlWE4xbjVZQjFuXzBMaFpwdl9JcUk2Uk96cEJIZ2JmcGs0X2ZnMnRBWm5oMW9PUzJVZUdXak1Fd3JzQVBDaEsyYTNuaWczM2JhWmx4NHVkZTczVTEyX2prUm5XcDY4Tk5uUUM2amZ1d2UzWXBZU3RINkRVc0o2aUd2NkkxZTR6RHlLTEJSM2dnMm5fS01JUXRGc2MzampEUTZxN2djYzVtWGc?oc=5",
+   "source": "موقع في الجامعة",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2e8b584ee7a0",
+   "title": "الزمالك يمنح لاعبيه راحة من التدريبات غدًا.. وموعد استئناف التدريبات استعدادًا للمصري",
+   "link": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOb2RDU2lLOGl4cDFfTlc1RWVuWmlPcmtXYmRwQTVCNmU0VVRSX2x6R1VOVS1EN2FNVDJBYU82Wi1pbkZQVkFTT21hQ3F0cENQVUNkSi1XMXNKNUZ1Qnh6Y1V3SVBJSm9yZHEtY3RaVUtaNURicnA5UG5KcGZaUFoxRkVIRXNqeHRKeEhZWDFVSE54SG92ZktVSXlnV1V5NU9sdmliNDFQSFpqemowWHIwX1cwS01ibFJqTklaZUxiLXBNZ01HUGxjLW9PeTRHdHFqSFZBOVRGeFNseExsTzkxUXRwYWRmSVpxdzdBdDZ4U2p5ZVg5ODNWRWZWNS1rR2JWby1IWDJOTkZ1R2NmWUQ0bG1TQkhPU1ZhQkZhLUdPRnVjX0x0Sjk5anlJc01BX2s2VTJSbktIdTJ0NTloQlFUanFsLUJaTUl6MEw3ZHhEd2pKR3A4eGxnSngtLUlqLWctZXBTaVRxaWRSWWVEaEtpNlVkVGdQQXlYYU9mNE5NLWZFUWxvZTJ0X1NOUTY2T0JaRUVDWHdVYXFmaGZ5OGhEZHl3QncwaGFTWFNhOG1ZaTZzZ0Mwc0lWeEdDUm53RlRSVWZMMmFZLUVES0VZZ1dkc29BMTBlREN6b0xzYWRSMVFDNTF0RU9WMUlieXdXcDVtQ1BkQlVCWUszOUR1Yk9TMEpVN3lsWmY5eGZqbU05SnpXQnJ5VTFPZFBaMlJTRk5nVEpRTWhSTF9PNU4zU3ltYWxiRDk0NHZZV1lxTDRKa0FfTDJ4ZVVMZXJIMVBSbUpvR3JMXzllTjRHUlhUZzBnaF9XbG9wS2t6WXA0TVgxV2wtMkJlYzd6NDNXOVZ6eTJrenp6eElIblJKQzBsNzY4?oc=5",
+   "source": "مبتدا",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2f46d8114b19",
+   "title": "فتح التسجيل لتدريب القضاة والإعلاميين على استخدام الذكاء الاصطناعي",
+   "link": "https://news.google.com/rss/articles/CBMitARBVV95cUxQOV9rVWtBbE5QRWhMUlhZN2ltbFJkOThxQ1M3R1FLLWtTMFV5OUEzLV8zV3VTTkRDUUFVRXNVbHNCbVNyV2lpMTBfY2NmVks2V0ZhUkxvWVRud1FabnIwRUVrTlF2emU2VS0yYzJUbzY5NXRiejROXzB2eUhGZklfRUg4Z3JaYi01RGhGX3pHSkpma05ZNnctWHJ3T0tKMmRyUnRway11Rlk4a04yVWJQdXByUFc0QmtiVHpNc1BPcWRUZ3RpbEVTNmZJSGR6T3JLYnpKcXRyd1NWUUJjUTlDa1dJeTh2VVg0VFZqM0NMWGlBbXlCa250aXI1WkJlZ0stVkhDRm9keWR2TnFsTFJ4eV9oaWJDa29CdTNZTVZDQ3lSV19Ham53STVwaFVQSy1mQUpDeTBHWDBHNzRuTUdFUnRnMkVBT3NUTUEtNUJiVG5Rc0FwbXRfdzlLTFprcVNuckNGSk1ldld4Z1lKRnNGc2UyY3RQQ1o1aFZ5UGhwN0IzVmtCaFBqeWh3NEFfSllncEFGOGhtSF8wNHU1VUNieFVHZlR3cHJFbEhZWGRITUl1aTlocHJ1OWNtNW94UHhrRWJkZUQ3SlhsS1FXX1Q0UmZUUnBDYWhPbEpTY195d0M0NzhsU2hsNXBITXpHTHhMNVdWZnBHRXpSM1pWMi1PUG9leXVxVzB2cUs1ZGhTcHd1dmV4bjNQaFQxS2xUY2QtNVdZUlhkQW9mVFFQVkpjd2V5VVLSAa8EQVVfeXFMUEQ2ck8xZmdUeW1pUnkzMGZhc01ReVRYLVBCNExmRmhKSEhTck9SeEpFSXR6eXhmS3JrTmE2WVdLcURKTzRiSndJRVk1MW1pQllfcVhVbngzMmNINWRQa3AtV3ZmdTFiZUdzOV9vV0VmMDdjSUZfZ3ZkelV3a2JXd1NYV2hOWHJPeUtUZkRIZzM3S3BzeTE2V3hObTZVQjhLRWFrN2tKWFpGcmtZM3o3a1BtcTVQTlI0ODcxRFFJRmxWVFlZdUlUZ3JpTVctalZQRE05SFlVZkxEMDhvQ242d3E0amtzM3AxUS1tYlhSLWZJLVRhM0RHX1lCQWdvYU9PaDJDb3Q1bGJjRWpNUHRYWGdxeEpjLVI3MXFYYmdlZUJoRnoxLUcxZUtwcW1FeW9DV2c2VTg2U3hJTl8zNEtVVEhwN3ZtelR5R0NmR3Y2NTBCcDY4eW9PMTFST05pOUNtMTRDYmhyZ2VZdkh0UVMzRVlmZ0JuOW5HRzZESE8xOUYwaTZVNWxPSEllSEZqdU8zX0tVa2trSUdxdmNYbVpXVEpoenJvZXFLMkNKM3ZOeHFFbHgxanc0QmhnOG5BOU9CZHZub2ZtcjFMZHBpUUhYYjM0enFmQnk4VHBpQnE4YVhRaW93cTNsUC12MXBpd3lxaTlpUlFOVkZJVW9NbjJtbmZLTFlZcUtub0tNSHZxcWVnSjRqSU0xR0NSRkplNUY2dzNsNzJ2V05YTFZNY3ZOWQ?oc=5",
+   "source": "اليوم السابع",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "d8fa9c668635",
+   "title": "بيان صادر عن وزارة الأوقاف: برعاية الرئيس عبد الفتاح السيسي وبإنابة من رئيس مجلس الوزراء.. وزير الأوقاف يفتتح المسابقة العالمية الثالثة والثلاثين للقرآن الكريم بمسجد مصر الكبير بمشاركة 61 دولة وزير الأوقاف: المسابقة تجسد امتداد مسيرة مصر التاريخية في خدمة القرآن الكريم ورعاية علومه وأهله أمين عام مجمع البحوث الإسلامية نائبا عن شيخ الأزهر: المسابقة حصن علمي وتربوي لصيانة النص القرآني وتحصين الأجيال بالمعرفة الراسخة مفتي الجمهورية: هدايات القرآن تحرر العقل وتقيم العدل وتبني الأسرة والمجتمع افتتح الأستاذ الدكتور أسامة الأزهري - وزير الأوقاف، اليوم السبت 5 من ديسمبر 2026، فعاليات المسابقة العالمية الثالثة والثلاثين للقرآن الكريم، بمسجد مصر الكبير، برعاية كريمة من فخامة الرئيس عبد الفتاح السيسي - رئيس الجمهورية، وبإنابة كريمة عن دولة المهندس الدكتور مصطفى مدبولي - رئيس مجلس الوزراء، وبمشاركة متسابقين يمثلون 61 دولة، في إطار الدور الريادي لمصر في خدمة القرآن الكريم ورعاية حفظته وأهله. وشهد الافتتاح حضور المستشار محمود الشريف - وزير العدل، واللواء الدكتور المهندس صلاح سليمان - وزير الدو",
+   "link": "https://news.google.com/rss/articles/CBMilAVBVV95cUxPUjROc3JKcnRFZ21RZ3NPWWdmSmVuU2JYa3djQi10ZzViUHJic3RXZUxBZ2F2Q0YyTkkyOWFOTkVfLWJOQ29TOWlzMjQzRWFkLVk5a2VEXzRDOEQwMFZZSUVWMlVOWWZpcGI4Z0xpOHJXdWtiOWhob2tnQ3NtZ2VacEczaUplemRfT1cxT2RjNzl4Q2d0RDI1dEVEVmpxMjVUSldhYjB5dFhoeGtpYzVFTmM0TDNFdG9uLWM4T3BjNGttWWZpNjd5LVJtOGxkNFBBRkgtSHJSWmVwd1B2YTB3ZEFGVmFpdmlqYWVkZDRhRnNtM3FROEpsT21lX2ZqRE13X1k0UzFMQnBtbWR3YzU0NXB4VnRkTkYzX0t0Ym12Y3BpRVpDLU1wd3FYR19QZzFNb3dLMHhoWngtWlBhNmZpdHVRN21jbEw4dzNDeHVEZmw0aVJVUVpGVURGdnYxci1oUmdmZ3NCclRSMDlscHl1Wi1rM255UkxMNFcxalpHSVNoc1ctbWZqalV6dW9JQjY4NllhWS15akxFWU9lV3dhYnZKQjJGYVhZVzZUc3FMaDRFZVQtOW9nWTFIeGJ0X1ppb3JQOWx1ejdGODZXb0lJT0c1YnpaLXdOYWpranFJaTFtTXVjQVY4bzNpYU5BQUpXVEZfWWk0S3JJUUFORWdTOGFUR0FtN1VtYl9KdkJDNEtvX2lBUEZvTGQ2Y2ZONlJxcGVucXIxM2hBbU9xd0Y5U2JQZW9RUFgyeDFwWHBwUDBCU3NfN0xDWEEyODJaTWpKcjB4LUxjNE52RkRvRXB2djllQURoNWE0SWZ3blYyUk95LVUzU1dmbGZjaHhtUENBR1AwMGZzeF9kS1NMNDBaNFlOcXk?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "217ffaa52f91",
+   "title": "تدريب جديد للقضاة والصحفيين.. «القومي للاتصالات» يفتح التسجيل في «سفراء الذكاء الاصطناعي»",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE15LTRaZXVtLWxuYXBBTDllSGM3ZW5oOVd5YlB6cGZwWE9VTTRnVlBRMmllQjRobzB5aXVJZzdMdjBCX1VzSEd1MlJ0WXRxZDAyaTdTQWNoWFEwVksw?oc=5",
+   "source": "الوطن",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
   },
   {
    "id": "e07fa7d910c0",
@@ -251,11 +359,23 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
    "source": "ANSA",
    "date": "2026-11-30",
-   "firstSeen": "2026-12-05",
-   "foundAt": "2026-12-05T14:40:09.040Z",
+   "firstSeen": "2026-12-06",
+   "foundAt": "2026-12-06T12:12:18.004Z",
    "tag": "Language",
    "score": 1,
    "summary": ""
+  },
+  {
+   "id": "76f8ee703e81",
+   "title": "Avery Dennison: Business Process Owner (BPO) - Inventory & Logistics ERP (1-Year Temporary Position)",
+   "link": "https://weworkremotely.com/remote-jobs/avery-dennison-business-process-owner-bpo-inventory-logistics-erp-1-year-temporary-position?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-05",
+   "foundAt": "2026-12-05T14:40:09.040Z",
+   "tag": "Job",
+   "score": 6,
+   "summary": "Headquarters: Syracuse, NY, United States Job Description The Business Process Owner (BPO) is responsible for the overall management of the Inventory and Logistics workstream. This role includes collecting and mapping requirements from the …"
   },
   {
    "id": "65896015a5e6",
