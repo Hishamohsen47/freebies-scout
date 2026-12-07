@@ -1,237 +1,422 @@
 {
- "updated": "2026-12-06T14:39:48.282Z",
- "lastMessage": "2026-12-06",
+ "updated": "2026-12-07T13:49:50.645Z",
+ "lastMessage": "2026-12-07",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1
+   "added": 1,
+   "leads": 12
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 1
+   "added": 0,
+   "leads": 16
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 8
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 2
   },
   {
    "name": "After School Africa",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Scholars4Dev",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 4
   },
   {
    "name": "Class Central",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 1
   },
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0
+   "added": 1,
+   "leads": 5
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 0
+   "added": 2,
+   "leads": 10
   },
   {
    "name": "Remotive (remote data jobs)",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Remotive (remote supply chain jobs)",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 12
   },
   {
    "name": "Google News: Egypt free training registration",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0
+   "added": 1,
+   "leads": 0
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0
+   "added": 2,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0
+   "added": 3,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0
+   "added": 2,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 0
+   "added": 1,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
    "ok": true,
-   "added": 1
+   "added": 1,
+   "leads": 0
   },
   {
    "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
    "ok": true,
-   "added": 0
+   "added": 0,
+   "leads": 0
   },
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 0
+   "added": 1,
+   "leads": 0
   }
  ],
  "leads": [
   {
-   "id": "fa04638c94b5",
-   "title": "23 Job Opportunities Across Various Sectors Currently Open – December 3, 2026",
-   "link": "https://opportunitydesk.org/2026/12/03/23-job-opportunities-across-various-sectors/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-06",
-   "foundAt": "2026-12-06T14:39:48.282Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "1. EBRD – Associate, Gender and Economic Inclusion (United Kingdom)The European Bank for Reconstruction and Development seeks a professional to advance financial inclusion and entrepreneurship through investment projects, policy engagement …"
+   "id": "12071b01bf84",
+   "title": "Sharjah Pitch Competition Offers UAE Startups AED 200,000 in Equity-Free Grants: How to Apply",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjUzdFlBRTVjX04zU1lMY3UtVGxaN2VENUROSjdhbUNRaHViNEQ5Mm1kaTJKRzhJYkNkY1QyR3c5c0doYWVzZUFlVXlLbWtxSTViZExKME9ub1NhVFhYM2ZFZGE0QWZnQl9WbkZjZTZ6Z0Q5dG5WZkFPR2MxWF9Wb195bEo?oc=5",
+   "source": "Digital Boom",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": ""
   },
   {
-   "id": "f645dfeceb3c",
-   "title": "The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese Entrepreneurs (Up to US$7,000 in Equity-Free Funding)",
-   "link": "https://www.opportunitiesforafricans.com/the-seme-city-next-impact-programme-2026/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-04",
-   "firstSeen": "2026-12-06",
-   "foundAt": "2026-12-06T14:39:48.282Z",
-   "tag": "Grant",
+   "id": "aaf3b58f6743",
+   "title": "بدء التسجيل لتدريب 500 شاب بالغربية مجانًا على مهنة التفصيل والخياطة",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1POXFSNWRzX2dVSzFNR3ZOaFRwdThjQzBRNUdJYnB6S3dnZlN6YThOaGktRnlHd2RGRUhsOWRIYkhKd3VtcWl3?oc=5",
+   "source": "صدى البلد",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "8daddfb261fc",
+   "title": "انطلاق فعاليات اليوم الأول من المنحة التدريبية المجانية «قائد واعٍ ومجتمع آمن» بجامعة قناة السويس",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE41OXV3elFiZ3dua2tEMGx5ajhoWFBZUDRHRHVFNVpSTURjNDNuSW1SSi1SVWV2bzhfaHFSOGZVWk9Fa3hNYjA4WnB1VkU1bEd2NFE?oc=5",
+   "source": "دار المعارف",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "558a23d24cf1",
+   "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
+   "link": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Course",
    "score": 2,
-   "summary": "Application Deadline: December 14, 2026 Applications are now open for the 2027 Sèmè City NEXT IMPACT Program. Do you have an innovative idea and want to turn it into a… The post The Sèmè City NEXT IMPACT Programme 2026 for Young Beninese En…"
+   "summary": "Deadline: December 15, 2026 Do you have an innovative idea and want to turn it into a viable entrepreneurial project? Apply now for the Sèmè City NEXT IMPACT Program 2027. NEXT IMPACT is an initiative of the Government of Benin, implemented…"
+  },
+  {
+   "id": "7ec28bf36906",
+   "title": "Ashampoo Snap 17 (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-ashampoo-snap-17-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Ashampoo Snap 17 captures screenshots and videos of your desktop. Images and videos can be edited, annotated, and shared effortlessly—no extra software needed. Highlights: – New Quick Access bar for all essential functions – Video editor wi…"
+  },
+  {
+   "id": "951fd663a909",
+   "title": "تدريب وزارة العمل 2026.. 500 فرصة مجانية لتعلم التفصيل والخياطة بالمحلة الكبرى",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBuYW01czA1ejJ0dHpqTkhqeG9xMnJrLWNjOVR4UjhET2hCeEkxU3Jyal9TY1Iwa2tVTGxMbWhJZG5INFJB?oc=5",
+   "source": "www.youlyou.com",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3320a3294ea8",
+   "title": "انتقادات مصرية لبريطانيا بعد منح اللجوء لـ8 مصريين مرتبطين بجماعة الاخوان",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwTTh5QVZJTmNDTGwyYTJMaFlYaGtnX0QtY2Y1TTZONkY3S2ZJWWk1LVgtQmJwdEVybDZlZ1ZDVDNDdzIxaWUw?oc=5",
+   "source": "صدى البلد",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "770b6850dc5e",
+   "title": "«قائد واعٍ ومجتمع آمن».. جامعة قناة السويس تطلق منحة مجانية لتأهيل الشباب وصناعة قادة المستقبل",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91NERFRDBadzJ2LXVja3lvTmx6UE42LVl1WEpMT2QzZ3JWQ2ZnZnh0Z1AzUHM3NWJDSUcyLXBXM21uRDhrTzNsWk5nRTNpZV9iWXFtejVtQ21hM0g2MTFF?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "528eb855c2cb",
+   "title": "التضامن الاجتماعي تفتح باب التقديم لمبادرة الأم المثالية لعام 2027",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45TkNEX0R1S1J6c3QyTWtxamFSVnBUTzZrMVNqcC10UlRDVE5VbnNZaWZDZjVoSlREeHBQTVFST0U1aTM0RDRjWEhqVHJTV2haVWc4cXlB?oc=5",
+   "source": "بوابة الأهرام",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "95f89ef55789",
+   "title": "غدًا فتح باب التقديم لمسابقة الأم المثالية 2027.. تعرف على الشروط والفئات المكرمة",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12ZUhzckdKb1lfMlNWQ3lxN1JDVVdsakNnQjdPQUVFZWtjdnhvLUQ0MndrUDg4MUtoVDZDVEN5ZFQ2M2JMT0tRQ0RxRy15dTJVbDFZ?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "d84c62338b35",
+   "title": "مهرجان القاهرة الدولي للمسرح التجريبي يفتح باب التقديم للمشاركة في دورته الـ34",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NU0JaOGx0cllxOXJ2c0hweGJNRlFlR3FIZWdtQmZUVHdKSnFrUm5OVkdVRE82aExFaUsyUEZfOUF3RGdhTVE?oc=5",
+   "source": "مستقبل وطن نيوز",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Event",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "684feafa784a",
+   "title": "Call for Applications: SHEA Spring 2027 Scholarships - Fully Funded Conference Registration for Healthcare Professionals",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE81aEVlNXYxcVRlSk9VS3FPVy10eTdQY18wUTJTYnNUWDdVbUctZkhMSUFJdjBySGktaW13bEhpbVROWGJUNG9Mc1JqZE9NdFBra1cyWUh0SnY5dFJVVzlPeUxNU09PUEhPU1VqSVR3?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1ff2117ad314",
+   "title": "MiniTool Video Converter 6.1",
+   "link": "https://www.giveawayoftheday.com/minitool-video-converter-6-1/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "1. Video/Audio Conversion: Convert between 1,000+ video and audio formats, including video-to-video, audio-to-audio, and video-to-audio conversion. It also supports formats compatible with popular social media platforms and mobile devices. …"
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
   },
   {
    "id": "e07fa7d910c0",
@@ -239,8 +424,8 @@
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
    "source": "ANSA",
    "date": "2026-11-30",
-   "firstSeen": "2026-12-06",
-   "foundAt": "2026-12-06T14:39:48.282Z",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T13:49:50.645Z",
    "tag": "Language",
    "score": 1,
    "summary": ""
