@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-07T13:49:50.645Z",
+ "updated": "2026-12-07T17:29:04.387Z",
  "lastMessage": "2026-12-07",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1,
-   "leads": 12
+   "added": 2,
+   "leads": 13
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 0,
-   "leads": 16
+   "added": 1,
+   "leads": 17
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 403",
    "leads": 8
   },
   {
@@ -48,12 +48,12 @@
    "name": "SharewareOnSale (free software)",
    "ok": true,
    "added": 1,
-   "leads": 5
+   "leads": 6
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 10
   },
   {
@@ -71,8 +71,8 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 0,
-   "leads": 12
+   "added": 1,
+   "leads": 13
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -137,7 +137,7 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
@@ -149,7 +149,7 @@
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -251,6 +251,138 @@
  ],
  "leads": [
   {
+   "id": "52c29d4f3f90",
+   "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/islamic-development-bank-isdb-undergraduate-masters-phd-scholarship-programme-2027-2028/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "Application Deadline: January 8, 2027 Applications are now open for the 2027/2028 Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme. The Islamic Development Bank (IsDB) Scholarship Programs support… The post…"
+  },
+  {
+   "id": "56f62d1af809",
+   "title": "Clipboard: Senior Finance BI Analyst",
+   "link": "https://weworkremotely.com/remote-jobs/clipboard-senior-finance-bi-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Job",
+   "score": 3,
+   "summary": "Headquarters: Remote (Canada) About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This …"
+  },
+  {
+   "id": "558a23d24cf1",
+   "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
+   "link": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Deadline: December 15, 2026 Do you have an innovative idea and want to turn it into a viable entrepreneurial project? Apply now for the Sèmè City NEXT IMPACT Program 2027. NEXT IMPACT is an initiative of the Government of Benin, implemented…"
+  },
+  {
+   "id": "e7ce27b22796",
+   "title": "OpenAI Foundation Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: January 6, 2027 Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits using AI to serve communit…"
+  },
+  {
+   "id": "35f4102a739e",
+   "title": "50 Film Tone LUTs (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-50-film-tone-luts-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Quickly create an amazing Cinematic film grade using these LUTs with only a few clicks Are you tired of adding the same effects to your photos over and over? It would be nice if you could add unique effects to your photos and make everyone …"
+  },
+  {
+   "id": "bb48a023fc0a",
+   "title": "وزارة السياحة تقدم 150 منحة دراسية مجانية ومخفضة بمناسبة عيد التحرير",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9jQ3dZNmFCb0liMWJvNG8wWUJQLU40THJqRldGX0dnSXlMSTJpaVJ1T2R3LXRoVmN2d0V2bHVzem9WZ3hvTUh6S3BKN0djUXQzb1dR?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "636952a0a6f7",
+   "title": "لجنة الحكام تكشف معسكر تدريبي لمنح رخص تقنية الفيديو لـ 25 حكماً مصرياً وعربياً",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQODk4aU40TXFOd0xYNmJxNjlqMEE1eld5LWptdG82Mm5PYnNrc1FKbGtPMG92SzNleDV3Yl9XU25zaTZBd1lVT3pLS2tTRGF5TFBudmRsVTdCUnFDTWFMbDFkR3BsTUF1VFpkbVRTaFRfN2tZSGJIQ2RXSUoyYTNXXzRmWTZLOURCc0xuLUxyUFEyWkZTUDJ1NC1iMGxObnltbmtiMndfWnFqV0gyY3NVYnB2NFBVVl9qdDhZcnlXUGNHTm9GMmhyS0o5b0JGVk1Tdm5jUWNXQTRDR0FCY3k4cW9obkJnWmNOVEZpYzMzS05tcHViUV9NdkZhd2NDUkNNcEp2WEgzRDV3R1hpTU80UW8xWUs5UURCS3RTdGg3bERCLUpCSkl2NmdsWnlrb2lxTnBuY2dGb1FyVXk3c3RwaTZreVA3VjhIVlkwZDFudlRjbUdCamNNV2pPdGJsa1V0dGljVUV6MmNpbmtXZzU2dw?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "051258b14ec5",
+   "title": "غضب شعبى بريطانى بسبب منح اللجوء لـ8 مصريين",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQMTRDQ29hRGZuVEc0aEhnNElGTm5tUWJ3enJ5cmlzanZWTHpia3VYZGJWWDhndHRTdzk4LW9MYmdPWFZPZThNNm45dngySnpDMXZr?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1bd26e473ecf",
+   "title": "ANSO-CAS-TWAS/UNESCO PhD Scholarship 2027 in China | Fully Funded Doctoral Scholarship for Developing Countries",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HQlc0am1SN3JVcmJvLWpzWGo0WmluSVlTS1JlcEdyWF9SMTR3bmhrQWNaSDQtNHNBcjMwUXlES3FRemR1OFVieFpNZ2MzdEl5NW53RlBRS1FxVUZWd05TQ2hQZW5LZ1Rs?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-11-25",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "e07fa7d910c0",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-07",
+   "foundAt": "2026-12-07T17:29:04.387Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
+  {
    "id": "12071b01bf84",
    "title": "Sharjah Pitch Competition Offers UAE Startups AED 200,000 in Equity-Free Grants: How to Apply",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcjUzdFlBRTVjX04zU1lMY3UtVGxaN2VENUROSjdhbUNRaHViNEQ5Mm1kaTJKRzhJYkNkY1QyR3c5c0doYWVzZUFlVXlLbWtxSTViZExKME9ub1NhVFhYM2ZFZGE0QWZnQl9WbkZjZTZ6Z0Q5dG5WZkFPR2MxWF9Wb195bEo?oc=5",
@@ -285,18 +417,6 @@
    "tag": "Scholarship",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "558a23d24cf1",
-   "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
-   "link": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T13:49:50.645Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "Deadline: December 15, 2026 Do you have an innovative idea and want to turn it into a viable entrepreneurial project? Apply now for the Sèmè City NEXT IMPACT Program 2027. NEXT IMPACT is an initiative of the Government of Benin, implemented…"
   },
   {
    "id": "7ec28bf36906",
@@ -405,30 +525,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "1. Video/Audio Conversion: Convert between 1,000+ video and audio formats, including video-to-video, audio-to-audio, and video-to-audio conversion. It also supports formats compatible with popular social media platforms and mobile devices. …"
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T13:49:50.645Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "e07fa7d910c0",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T13:49:50.645Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "985911fd36e3",
