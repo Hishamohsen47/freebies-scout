@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-07T17:29:04.387Z",
- "lastMessage": "2026-12-07",
+ "updated": "2026-12-08T14:39:56.662Z",
+ "lastMessage": "2026-12-08",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 2,
-   "leads": 13
+   "added": 3,
+   "leads": 14
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
    "added": 1,
-   "leads": 17
+   "leads": 18
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 403",
-   "leads": 8
+   "ok": true,
+   "added": 5,
+   "leads": 13
   },
   {
    "name": "Opportunities Circle",
@@ -35,8 +35,8 @@
   {
    "name": "Scholars4Dev",
    "ok": true,
-   "added": 0,
-   "leads": 4
+   "added": 2,
+   "leads": 6
   },
   {
    "name": "Class Central",
@@ -47,7 +47,7 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 6
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 13
   },
   {
@@ -83,7 +83,7 @@
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -143,13 +143,13 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -161,13 +161,13 @@
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -245,11 +245,263 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1,
+   "added": 3,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "db330b9de3d3",
+   "title": "Africa Scholarship Programme at Wageningen University",
+   "link": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university/",
+   "source": "Scholars4Dev",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": "2027-28 Africa Scholarship Programme awards are open to African students with a first-class Bachelor's degree. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherlands. Complete Master's app…"
+  },
+  {
+   "id": "185640e9bb50",
+   "title": "«معهد تكنولوجيا المعلومات» يجدد شراكته مع «DataCamp» لتقديم منح تدريبية مجانية في مصر",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1oeHpmU3RYYlh5alpkUFJRSnp4SXRZcVFQQmZpZXRqR04tU2tyLWpqUW1ZOHk2cDdDNVVxUUpKdldKa0RN?oc=5",
+   "source": "بوابة التكنولوجيا المالية",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "d1a8b680bad8",
+   "title": "AfriTech Fellowship Application Cohort 4: Apply to Join an Empowering STEAM Leadership and Technology Development Programme for Women Across Africa",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/afritech-fellowship-application-cohort-4-apply-to-join-an-empowering-steam-leadership-and-technology-development-programme-for-women-across-africa/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "Are you a woman working or studying in Science, Technology, Engineering, Arts and Mathematics (STEAM)? Are you passionate about emerging technologies, inclusive leadership, environmental sustainability, social justice and climate action? Wo…"
+  },
+  {
+   "id": "29c3c29cb0fe",
+   "title": "Anne van den Ban Fund Scholarships at Wageningen University",
+   "link": "https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university/",
+   "source": "Scholars4Dev",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "2027-28 Anne van den Ban Fund scholarships are open to students from low- and lower-middle-income countries, mostly in Africa and Asia. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherlan…"
+  },
+  {
+   "id": "0fea596ef1ea",
+   "title": "IWMF Alicia C. Shepard Legacy Fellowship 2027 (up to $3,500)",
+   "link": "https://opportunitydesk.org/2026/12/08/iwmf-alicia-c-shepard-legacy-fellowship-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winning…"
+  },
+  {
+   "id": "4a0997db3d18",
+   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+   "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for stude…"
+  },
+  {
+   "id": "4ef205412bff",
+   "title": "Wisden Cricket Photograph of the Year Competition 2026 (£1,000 prize)",
+   "link": "https://opportunitydesk.org/2026/12/08/wisden-cricket-photograph-of-the-year-competition-2026/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Deadline: January 10, 2027 Applications are open for the Wisden Cricket Photograph of the Year Competition 2026. Launched in 2010, the Wisden Cricket Photograph of the Year Competition invites both amateur and professional photographers fro…"
+  },
+  {
+   "id": "3d461c2cb9e8",
+   "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+   "link": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits… The post The …"
+  },
+  {
+   "id": "8e72d8da1fed",
+   "title": "Harvard Berkman Klein Center Fellowship 2027–2028 | Fully Funded Fellowship Offering Up to $75,000 Stipend",
+   "link": "https://opportunitiesforyouth.org/2026/12/08/harvard-berkman-klein-center-fellowship-2027-2028-fully-funded-fellowship-offering-up-to-75000-stipend/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The Berkman Klein Center for Internet & Society at Harvard University is inviting applications for its 2027–2028 Fellowship Program, offering an exciting opportunity for established and emerging academics, researchers, technology profession…"
+  },
+  {
+   "id": "c1cd57b2870c",
+   "title": "UN Economic Commission for Africa (ECA) Senior Fellowship Programme 2026: Prestigious 6–9 Month Fellowship for Experienced African Professionals in Addis Ababa",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/un-economic-commission-for-africa-eca-senior-fellowship-programme-2026-prestigious-6-9-month-fellowship-for-experienced-african-professionals-in-addis-ababa/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The United Nations Economic Commission for Africa (ECA) has announced the Senior Fellowship Programme 2026, an exciting opportunity for distinguished African scholars, academics, researchers, and experienced policy practitioners to contribu…"
+  },
+  {
+   "id": "e75678f2af3c",
+   "title": "Girls Who Code Pathways Spring 2027: Apply for a FREE 7-Week Online Coding Programme in Data Science, Artificial Intelligence, Web Development, Cybersecurity and Game Design",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/girls-who-code-pathways-spring-2027-apply-for-a-free-7-week-online-coding-programme-in-data-science-artificial-intelligence-web-development-cybersecurity-and-game-design/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Are you a high school girl or non-binary student interested in technology, computer programming, artificial intelligence, or digital innovation? Would you like to develop valuable computer science skills, explore different areas of technolo…"
+  },
+  {
+   "id": "4c8b4527a833",
+   "title": "Stanford King Center Predoctoral Research Fellowship 2027–2029: Fully Funded Two-Year Research Opportunity in Global Development, USA",
+   "link": "https://opportunitiesforyouth.org/2026/12/07/stanford-king-center-predoctoral-research-fellowship-2027-2029-fully-funded-two-year-research-opportunity-in-global-development-usa/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The Stanford King Center on Global Development Predoctoral Research Fellows Program is accepting applications for its 2027–2029 fellowship cycle. Recent graduates interested in academic research, international development, poverty alleviati…"
+  },
+  {
+   "id": "243b48906258",
+   "title": "Benin: Applications for cotton training in Egypt close this Tuesday",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaF91T01hdEE4OGFSOHhyU2JKMlhDNjVKNkd6a2VHUUF1Q0h3ZmxGbmNVZW9VVzFwNjRacjMyV0dtLWNtVEZXal9XeWpNQXRpNXNfeUZocUFYT0dKMVl2STJjVlBLMTU2ZVVnakZuRUY4M0tSVzR1dlVZQmdaRHhkZFhsdTlyTFNLcFdBaW0zQWtXa3piaEZz?oc=5",
+   "source": "Bénin Web TV",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b89fd6545ad8",
+   "title": "منح تصل لـ 60 ألف يورو وفرص عمل.. 4 دول أوروبية تفتح أبوابها أمام المصريين",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12R3VuUzY0dEF2S28xNGhtOC1RQVJjb3ZiMjJSemZhV2V0cEF4bUFLZFRQZkVWaEdPOHM2eXBsZkxVQmVXMnY5RFdhSkNQa1NYMGNJUmsxQVFtQTM3S2p3?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "7249e1a12277",
+   "title": "“الإعمار” تكشف آلية التقديم لمبادرة “وطن” وتحدد المحافظات الخمس المشمولة أولاً#",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxNUmV3aXh3a3RVN054QS1yZ0Z0VEJJdnd6TmkxeGs4NGxZczNPb2FMMHlsMUtaaGtqc0x1WXpwMzh5cmdoZ1NDV2ZZLThfazlIVTBnbDJzakl1bTB0aGliOHdWWjlTR2RmdlctRFVlc0JCYWNKQjBUTmIyQjR6TXJtaTkyT2ZuOWtvLXdYMmpHQ0NINnU0dktnMXhmT1hFRGxBd3R4TFVJOHRYRksxd0hZaFR6VGxuVDRwSi1sVVRCM0NvNEhlY0lsUlB3UEx5WVpMa0hCYjhNSlFVRmc2WE9INHdNOUVaNHBnMVU5eS1UTFI0dGpJYnlQRElWc1hxWl9DRnVkQlcxdUVRU0h5aV9Cb2VQcHg2OHM2cl9MYjhKRUcyV25BZmlqR0syd3JzWXNjY1dhOHFmOV9nRFNlV0E?oc=5",
+   "source": "عراق اوبزيرفر",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3c19e1b4993a",
+   "title": "افتتاح الدورة الثانية من مهرجان مصر الدولي لمسرح الطفل والعرائس بمكتبة الإسكندرية السبت المقبل",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HTl9NeTVWa0N6NE00emUwXzRYd1FyYWFxZTJTY0YwVk1ISE9ORmUxT3VtNFZsSDNrMl94M2UxVFZzOXpZaWhkTzdlQ0dYVzZjal9z?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "d7650720616b",
+   "title": "University of Rochester iScholar Summer Research Fellowship 2027 for Chemistry Students Worldwide: Receive a Stipend, Accommodation, Insurance & up to $1,250 Travel Support (fully funded)",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCd1NWdkxBYTNDTHU3eGNrVnUtc3ZQUV9Od1J4WDFESUJPU1RNbFk3Z3Q5TWJGcGhieGl5VjltMndhbktXaEU5alRSakRNc1NNajNtOEJHaFJoVy1xaDlHMElPWF9SWXV5V2o3RXotdw?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2c72200fcb02",
+   "title": "Vanderbilt University Fully Funded PhD Position in Vegetation Remote Sensing and Urban Ecology – Fall 2027",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kUUtlUmtPZEhkT1NENm1Mc1N2di1tSFpFY1pZZXBNN3p5eEIySndZX181Y0x5TzZDRWQ4SXNjSFZoLS1Sbmo5YzZqS1VFX1hmTU9TTjJxRjMxMEpFMURrWEtJWW8zT3V3YUp4X0J4ZGg?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1e2296a9891d",
+   "title": "Fully Funded PhD Scholarships in New Zealand 2027: 10 Food Systems Research Opportunities with a NZD $33,303 Annual Stipend",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zUVU1RVBfSkozR09KUjFTRTZkdzF1VThjaGpkX3UxVWIyUE14YnBtTl9PWmcwYVV4N09nbDVpeVNvcE9kRWRqVjJxTlEwQlpCOXBfTnotMnc5TWNrVmt6VHh4czdfV3dDU2tz?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T14:39:56.662Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "52c29d4f3f90",
    "title": "Islamic Development Bank (IsDB) Undergraduate, Masters & PhD Scholarship Programme 2027/2028 (Fully Funded)",
@@ -273,30 +525,6 @@
    "tag": "Job",
    "score": 3,
    "summary": "Headquarters: Remote (Canada) About Clipboard Our mission is to uplift as many communities as possible. We do this through our app-based marketplace that connects healthcare professionals with the workplaces that need amazing workers. This …"
-  },
-  {
-   "id": "558a23d24cf1",
-   "title": "Sèmè City NEXT IMPACT Program 2027 (up to $7,000)",
-   "link": "https://opportunitydesk.org/2026/12/07/seme-city-next-impact-program-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T17:29:04.387Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "Deadline: December 15, 2026 Do you have an innovative idea and want to turn it into a viable entrepreneurial project? Apply now for the Sèmè City NEXT IMPACT Program 2027. NEXT IMPACT is an initiative of the Government of Benin, implemented…"
-  },
-  {
-   "id": "e7ce27b22796",
-   "title": "OpenAI Foundation Fellowship 2027",
-   "link": "https://opportunitydesk.org/2026/12/07/openai-foundation-fellowship-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T17:29:04.387Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: January 6, 2027 Applications for the OpenAI Foundation Fellowship 2027 are now open. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits using AI to serve communit…"
   },
   {
    "id": "35f4102a739e",
@@ -356,30 +584,6 @@
    "foundAt": "2026-12-07T17:29:04.387Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T17:29:04.387Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "e07fa7d910c0",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYXNYdW1lV09tR1oxekpzTC1jY1JyWGFwYm5qbVMtRmpOMU43VUFDQU9ZTGdjVGExZjJaMzVDRTVRS2dXYmJqcEdncjlPZUgyWHJ3bEc1MmlLMldGcWNwNDVuZUhkZUotdWdJYmZiX2puTXdOVHpmOGxnMHo5RTJ3TnVTckN3bXU4dzlPcFNJX1NJTGJETVpPZzM4MXdOcnJwaS1JYTFmSHRoU2JoMFp1ZlVjZ2lYSDVfbXFBWG1rQzUzOXZPVzhfbHJjZnhqcTNNWDJHU212U1duQnNhQk9BVlFQSWhsUVZ0ZVk3OV9hR2NQRHRfTHVtcThHTXlld9IBgwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-07",
-   "foundAt": "2026-12-07T17:29:04.387Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
