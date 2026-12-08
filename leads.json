@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-08T14:39:56.662Z",
+ "updated": "2026-12-08T17:07:06.352Z",
  "lastMessage": "2026-12-08",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 3,
+   "added": 1,
    "leads": 14
   },
   {
@@ -16,15 +16,15 @@
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 5,
+   "ok": false,
+   "error": "HTTP 403",
    "leads": 13
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 0,
-   "leads": 2
+   "added": 1,
+   "leads": 3
   },
   {
    "name": "After School Africa",
@@ -35,7 +35,7 @@
   {
    "name": "Scholars4Dev",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 6
   },
   {
@@ -77,13 +77,13 @@
   {
    "name": "Google News: Egypt free training registration",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -143,13 +143,13 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 2,
    "leads": 0
   },
   {
@@ -161,13 +161,13 @@
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -245,11 +245,107 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "4a0997db3d18",
+   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
+   "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for stude…"
+  },
+  {
+   "id": "3d461c2cb9e8",
+   "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+   "link": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits… The post The …"
+  },
+  {
+   "id": "1b74076cb9ad",
+   "title": "Woods Hole Summer Student Fellowship 2027 in the USA | Fully Funded",
+   "link": "https://www.opportunitiescircle.com/woods-hole-summer-student-fellowship-in-the-usa/",
+   "source": "Opportunities Circle",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Are you looking for a fellowship in the USA? Applications for the Woods Hole Summer Student Fellowship 2027 in the USA are now open. These international fellowships are a great way to make the most out of your summer in USA. The main aim of…"
+  },
+  {
+   "id": "1216f8096b68",
+   "title": "Egypt to launch national vocational training strategy in May 2027 - Society - Egypt",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSEhwRTAyMVdxWF95aTlaTXdJUXJ3QWRnQ0QxamQ4Y0tqay1PZG5BcXg1a2loNDhiOVo2Smc0V05vMnh1WFdYUHZYdUF1MWprbG5vdlg0OFJZSVE1Z0x1SWNMcUtnMVY4ODJ3Um4walVUX0dGQzllS3dlZHlFVFJzYk1iXzc1XzR4UnlpZF9JRkFaZWVvdlRpRmYyYVRkNE9wNWNpUXFsSG5WdkRjUjVRb3hmNDN5bmtCb2pqb0RR?oc=5",
+   "source": "Ahram Online",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a26d3c0c2aa7",
+   "title": "613 مشاركا في المرحلتين الأولى والثانية من مبادرة «أثر» للتدريب على الأمن السيبراني",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XUVRRQzZsNklxelF0UEJWRVlybmJPNlBmMTFVUkxyT3RtTjdoX1dWc1RtNDNfTHhpX2VqaDVRNkRYVm0zb1RhQ0R0eHF5SjVzay1TTG5mMU1ETDRk?oc=5",
+   "source": "الوطن",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "ff95578c9793",
+   "title": "رابط التقديم في مبادرة «كن رائد أعمال» لدعم مشروعات الشباب",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiLVFCX2lFSjlzQWhEYW5MeGFNT0hTQjZCRmdpd1pTRG56TzM3cDNra3Jqc3hqYVFxc1c5MTBFcU5iaUM0bVJnc1ZwMFhHeVJIT3N3WVRnMWJsXy1Z?oc=5",
+   "source": "الوطن",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-08",
+   "foundAt": "2026-12-08T17:07:06.352Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "db330b9de3d3",
    "title": "Africa Scholarship Programme at Wageningen University",
@@ -311,18 +407,6 @@
    "summary": "Deadline: January 11, 2027 Applications are open for the IWMF Alicia C. Shepard Legacy Fellowship 2027. Alicia “Lisa” Cobb Shepard believed in asking difficult questions, taking chances, and helping others find their voice. An award-winning…"
   },
   {
-   "id": "4a0997db3d18",
-   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
-   "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-08",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T14:39:56.662Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for stude…"
-  },
-  {
    "id": "4ef205412bff",
    "title": "Wisden Cricket Photograph of the Year Competition 2026 (£1,000 prize)",
    "link": "https://opportunitydesk.org/2026/12/08/wisden-cricket-photograph-of-the-year-competition-2026/",
@@ -333,18 +417,6 @@
    "tag": "Contest",
    "score": 2,
    "summary": "Deadline: January 10, 2027 Applications are open for the Wisden Cricket Photograph of the Year Competition 2026. Launched in 2010, the Wisden Cricket Photograph of the Year Competition invites both amateur and professional photographers fro…"
-  },
-  {
-   "id": "3d461c2cb9e8",
-   "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
-   "link": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T14:39:56.662Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits… The post The …"
   },
   {
    "id": "8e72d8da1fed",
@@ -476,30 +548,6 @@
    "foundAt": "2026-12-08T14:39:56.662Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T14:39:56.662Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T14:39:56.662Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
