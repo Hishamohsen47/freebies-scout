@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:59:48.795Z",
+ "updated": "2026-12-09T19:22:14.652Z",
  "lastMessage": "2026-12-09",
  "sources": [
   {
@@ -11,14 +11,14 @@
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 2,
-   "leads": 19
+   "added": 3,
+   "leads": 20
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 403",
-   "leads": 13
+   "ok": true,
+   "added": 6,
+   "leads": 19
   },
   {
    "name": "Opportunities Circle",
@@ -71,8 +71,8 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 3,
-   "leads": 16
+   "added": 2,
+   "leads": 18
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -101,13 +101,13 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -137,31 +137,31 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -245,11 +245,191 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "455521c72455",
+   "title": "Hertie School Data for Good Scholarship 2026: 5 Fully Funded Master’s Scholarships Worth €39,500 Each in Germany",
+   "link": "https://opportunitiesforyouth.org/2026/12/09/hertie-school-data-for-good-scholarship-2026-5-fully-funded-masters-scholarships-worth-e39500-each-in-germany/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "Are you passionate about using data science and artificial intelligence to solve real-world problems and create positive social change? The Hertie School Data for Good Scholarship, funded by the Dieter Schwarz Foundation, offers an exciting…"
+  },
+  {
+   "id": "4376b751bfdf",
+   "title": "ITU, UNDP and UNESCO Free Online Training 2027: Data Governance for Inclusive Digital and AI Futures – Fully Funded Opportunity for Government Officials and Policymakers",
+   "link": "https://opportunitiesforyouth.org/2026/12/09/itu-undp-and-unesco-free-online-training-2027-data-governance-for-inclusive-digital-and-ai-futures-fully-funded-opportunity-for-government-officials-and-policymakers/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Are you a government official, policymaker, ICT specialist, digital transformation professional, or technical expert interested in strengthening data governance and promoting responsible artificial intelligence across your country? The Inte…"
+  },
+  {
+   "id": "ac02f25d2b5f",
+   "title": "Google 5-Day AI Evaluation Intensive Course 2027: Free Online Training for Developers and AI Engineers on Building and Evaluating AI Agents",
+   "link": "https://opportunitiesforyouth.org/2026/12/09/google-5-day-ai-evaluation-intensive-course-2027-free-online-training-for-developers-and-ai-engineers-on-building-and-evaluating-ai-agents/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Google is introducing the 5-Day AI Evaluation Intensive Course, a free online learning programme designed for developers and AI engineers who have already built and deployed AI agents and want to establish whether those agents perform relia…"
+  },
+  {
+   "id": "25aac8a01e23",
+   "title": "ExplorerFocus 2.2.9",
+   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "bafa630d3938",
+   "title": "Docker: Payroll Analyst",
+   "link": "https://weworkremotely.com/remote-jobs/docker-payroll-analyst?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Job",
+   "score": 3,
+   "summary": "Headquarters: United States About Docker Docker is the platform at the center of how intelligent software gets built. For more than a decade, Docker has helped millions of developers and thousands of organizations build, ship, and run softw…"
+  },
+  {
+   "id": "f43e90d3ee61",
+   "title": "The University of Pretoria Postdoctoral Research Fellowship 2027 (R360,000 annually)",
+   "link": "https://www.opportunitiesforafricans.com/the-university-of-pretoria-postdoctoral-research-fellowship-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: 31 December 2026. Applications are now open for the 2027 University of Pretoria Postdoctoral Research Fellowship. The Institute for International and Comparative Law in Africa (ICLA) in the… The post The University of …"
+  },
+  {
+   "id": "1a3fb752475c",
+   "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+   "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master’s Scholarships. Developing Solutions is our flagship master’s scholarship, founded in 2001, for… The post T…"
+  },
+  {
+   "id": "3d461c2cb9e8",
+   "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
+   "link": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits… The post The …"
+  },
+  {
+   "id": "3eaba6979bf1",
+   "title": "MIT Climate & Energy Prize 2026–2027: Apply for a Global Climate Technology and Energy Innovation Competition",
+   "link": "https://opportunitiesforyouth.org/2026/12/09/mit-climate-energy-prize-2026-2027-apply-for-a-global-climate-technology-and-energy-innovation-competition/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "The MIT Climate & Energy Prize (MIT CEP) 2026–2027 is now accepting applications from innovative student-led teams developing startup ideas and business solutions to address some of the world’s most pressing climate and energy challenges. O…"
+  },
+  {
+   "id": "e226f1cf37c5",
+   "title": "AMEA Lead Consultant Opportunity 2027: Apply to Lead Research on Best Practices for Women- and Youth-Led Agribusinesses in Africa",
+   "link": "https://opportunitiesforyouth.org/2026/12/09/amea-lead-consultant-opportunity-2027-apply-to-lead-research-on-best-practices-for-women-and-youth-led-agribusinesses-in-africa/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "The Agribusiness Market Ecosystem Alliance (AMEA), with support from the Alliance for a Green Revolution in Africa (AGRA), is seeking an experienced lead consultant or consultancy firm to oversee an important research and knowledge-developm…"
+  },
+  {
+   "id": "5ef46045a81d",
+   "title": "Joint Innovation Facility (JIF) Circularity Call 2027: €100,000–€200,000 in Grant Funding for Africa–Europe Circular Economy Partnerships",
+   "link": "https://opportunitiesforyouth.org/2026/12/09/joint-innovation-facility-jif-circularity-call-2027-e100000-e200000-in-grant-funding-for-africa-europe-circular-economy-partnerships/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Overview: Supporting Circular Economy Innovation Through Africa–Europe Business Partnerships The Joint Innovation Facility (JIF) Circularity Call is a funding and business development opportunity designed to connect innovative circular econ…"
+  },
+  {
+   "id": "4b7534db3faa",
+   "title": "Twilio: Deal Desk Analyst 2",
+   "link": "https://weworkremotely.com/remote-jobs/twilio-deal-desk-analyst-2?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": "Headquarters: Remote - Colombia Who we are At Twilio, we’re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers w…"
+  },
+  {
+   "id": "26eaca5b398c",
+   "title": "Nvidia Picked Six Colleges to Pilot Its AI Credentials. Should Your University Partner for Certification or License a MOOC Catalog? - AICERTs - Empower with AI Certifications",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWFpsZ1U5Z092MXAzZ19XQlNJaXI1RHRCVnFnT0tqZkUyS1QxQlcwRkhTRWNoRlJ5dExWdUFXWjFDeXlhNmJjTDZEMFVQSUsxT3JQUjlLNGoxeHNneHhBNExIR3F0a3hOU21kelBVYkZCTmJEY2c4dWFXWWhLV19acW1UZHVYQWdFUmlWTVZsMHQzUXlzLUl1S0FBdk9tNFRrZF96ZzR5UFB2N2dNQUozUlo1anhTVVczeDNqMnJLTnlkb25vVThLbW9oZW5Da2tBcmE5N2duejdLUDNfdFBIMUhMVXJuOUdzR3FrM2tYMG0?oc=5",
+   "source": "AICERTs",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T19:22:14.652Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "d916b8c4f4f9",
    "title": "Trupanion: Senior PMO Portfolio Analyst",
@@ -299,18 +479,6 @@
    "summary": ""
   },
   {
-   "id": "25aac8a01e23",
-   "title": "ExplorerFocus 2.2.9",
-   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-09",
-   "firstSeen": "2026-12-09",
-   "foundAt": "2026-12-09T16:59:48.795Z",
-   "tag": "Software",
-   "score": 3,
-   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
-  },
-  {
    "id": "6e10cf541a5f",
    "title": "SAP Offers Free Trials of AI, ERP, Analytics and Developer Tools",
    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnVvNkVQZzRiSC1tVDYxVFdFdEFIeU9hT3FHREpqeE1JTFAxQjFvaXIyRV94eHdNRF9WTHBEcHRLZVM4ZjRqWVpJMnBHZ2tUdVhhbWl1U1AzOTRrOVlZQzhNeWdESXFMSzVwc3NXZUN3OGdENTRfczJESHdTYzJVT2NIS1dOX25mUHhrcU1XZFNlNjVIdUE?oc=5",
@@ -345,30 +513,6 @@
    "tag": "Course",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "1a3fb752475c",
-   "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
-   "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-09",
-   "foundAt": "2026-12-09T16:59:48.795Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master’s Scholarships. Developing Solutions is our flagship master’s scholarship, founded in 2001, for… The post T…"
-  },
-  {
-   "id": "3d461c2cb9e8",
-   "title": "The OpenAI Foundation Fellowship 2027 for Artificial Intelligence (AI) Engineers (Two-year paid Fellowship )",
-   "link": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-09",
-   "foundAt": "2026-12-09T16:59:48.795Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits… The post The …"
   },
   {
    "id": "0506c788b5b5",
@@ -452,30 +596,6 @@
    "foundAt": "2026-12-09T16:59:48.795Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-09",
-   "foundAt": "2026-12-09T16:59:48.795Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-09",
-   "foundAt": "2026-12-09T16:59:48.795Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
