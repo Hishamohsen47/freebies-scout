@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-08T17:07:06.352Z",
- "lastMessage": "2026-12-08",
+ "updated": "2026-12-09T16:59:48.795Z",
+ "lastMessage": "2026-12-09",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1,
-   "leads": 14
+   "added": 0,
+   "leads": 13
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 1,
-   "leads": 18
+   "added": 2,
+   "leads": 19
   },
   {
    "name": "Opportunities for Youth",
@@ -23,7 +23,7 @@
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 3
   },
   {
@@ -53,8 +53,8 @@
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 1,
-   "leads": 10
+   "added": 2,
+   "leads": 11
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -71,13 +71,13 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 0,
-   "leads": 13
+   "added": 3,
+   "leads": 16
   },
   {
    "name": "Google News: Egypt free training registration",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -101,7 +101,7 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -137,31 +137,31 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0,
+   "added": 3,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -245,22 +245,118 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   }
  ],
  "leads": [
   {
-   "id": "4a0997db3d18",
-   "title": "University of Nottingham Developing Solutions Masters Scholarship 2027-2028",
-   "link": "https://opportunitydesk.org/2026/12/08/university-of-nottingham-developing-solutions-masters-scholarship-2027-2028/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-08",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T17:07:06.352Z",
+   "id": "d916b8c4f4f9",
+   "title": "Trupanion: Senior PMO Portfolio Analyst",
+   "link": "https://weworkremotely.com/remote-jobs/trupanion-senior-pmo-portfolio-analyst?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Job",
+   "score": 6,
+   "summary": "Headquarters: Seattle, , United States Company Description Trupanion is a leading provider of medical insurance for cats and dogs in North America. Our mission is to help loving, responsible pet owners budget and care for their pets. At Tru…"
+  },
+  {
+   "id": "aba1c30544f4",
+   "title": "agiloft: Product Manager, Procurement Integrations",
+   "link": "https://weworkremotely.com/remote-jobs/agiloft-product-manager-procurement-integrations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Job",
+   "score": 5,
+   "summary": "Headquarters: Canada As the most trusted global leader in data-first contract lifecycle management (CLM) software, Agiloft helps organizations manage the end-to-end process of proposing, negotiating, signing, and leveraging contracts using …"
+  },
+  {
+   "id": "93894922894c",
+   "title": "Grafana Labs: Senior Backend Engineer - Databases - Analytics | US | Remote",
+   "link": "https://weworkremotely.com/remote-jobs/grafana-labs-senior-backend-engineer-databases-analytics-us-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+   "source": "We Work Remotely",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Job",
+   "score": 4,
+   "summary": "Headquarters: United States (Remote) Grafana Labs is the company behind Grafana Cloud, the fully managed observability platform trusted by more than 10,000 organizations to ensure reliability, resolve incidents faster, and optimize telemetr…"
+  },
+  {
+   "id": "634a41bbbc77",
+   "title": "تدريب مجاني.. وزارة الشباب تفتح باب التقديم لمبادرة «كن رائد أعمال مبدع»",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83bGhxa2FoS2xyWHBYQUxGM1hrWWRZVzBiYWI4eFJ3Xy1VWUJyaG0zdnZHVDU1alFUUkVEU2FhRDZJdUptRDlHTHJvTGNNUmNld2Vv?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "25aac8a01e23",
+   "title": "ExplorerFocus 2.2.9",
+   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "6e10cf541a5f",
+   "title": "SAP Offers Free Trials of AI, ERP, Analytics and Developer Tools",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOQnVvNkVQZzRiSC1tVDYxVFdFdEFIeU9hT3FHREpqeE1JTFAxQjFvaXIyRV94eHdNRF9WTHBEcHRLZVM4ZjRqWVpJMnBHZ2tUdVhhbWl1U1AzOTRrOVlZQzhNeWdESXFMSzVwc3NXZUN3OGdENTRfczJESHdTYzJVT2NIS1dOX25mUHhrcU1XZFNlNjVIdUE?oc=5",
+   "source": "Асоціація IT Ukraine",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Other",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "49fab3913724",
+   "title": "فرص تدريب مجانية للشباب المصري في أحدث مجالات التكنولوجيا والذكاء الاصطناعي",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qQW85NDNQYlJpNlFSN0VIRkpWZ1c4VjVBeTZURXFyTElLV2NieENYWUdGSVo2THVsOFRpbnhfY3A5R0dmWWV0bERuQVhBcUtlSWFN?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "c56bd1356d8a",
+   "title": "Google backs African game developers with free certification",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMUY5TUpUSnd2Y05QQkkzcEllVnJXbmhMT3BsYVpVRHZqby1pbFF5aDk0YURGWXEzTXF3djdrUDlIeGNzbzJUWHV0X2gyVmxYb2VNUC1Fb2QwbXBib2wzdktMRkhsSFdMRVRDeWFROENTWFBFWElYbTA5Qy10Ymk5X1hubmFPVDVx?oc=5",
+   "source": "Punch Newspapers",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "1a3fb752475c",
+   "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
+   "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": "Deadline: April 14, 2027 Applications are open for the University of Nottingham Developing Solutions Masters Scholarship 2027-2028. Developing Solutions is University of Nottingham’s flagship master’s scholarship, founded in 2001, for stude…"
+   "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master’s Scholarships. Developing Solutions is our flagship master’s scholarship, founded in 2001, for… The post T…"
   },
   {
    "id": "3d461c2cb9e8",
@@ -268,11 +364,119 @@
    "link": "https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/",
    "source": "Opportunities for Africans",
    "date": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T17:07:06.352Z",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
    "tag": "Scholarship",
    "score": 2,
    "summary": "Application Deadline: January 6, 2027 Applications are now open for the 2027 OpenAI Foundation Fellowship. The OpenAI Foundation Fellowship is a selective, two-year paid Fellowship connecting engineers with leading nonprofits… The post The …"
+  },
+  {
+   "id": "0506c788b5b5",
+   "title": "الدورات التدريبية في بريطانيا.. أبرز البرامج المجانية والممولة",
+   "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQRnRaNlRDeHRZTk5sQ091S0ZweUc0Yk5VN3lDVC1fR2hSamx5amg5NVVBZFhTdFA1cDdfQ2lUN3JfWEdCNjMxa2I1MGNHSDFBbENxT3IzcGpab2tXaTlEYkgxd25ZXzI1OFpKTWhvMEV2RGo1U1B3Y0l1c1JUTFI2NUVQdDVjSElFWjZjckpjZ0dKSE1WQnFPT3N6M0NmMWhqb19iMUkyTDFVZmo2UXlVd2ZpN0s0WHdfbkcxN3M4RXl0V2JQLUllZHhpU2dWVDNEbWlVdVNuYmZZSmRvNE81REl6b1lJWG55aEdOQ2xpVWlsakR3Q3pXVVRSTnpsNnNTbXk2WmNFY3VEdjFKQS1KNEZKellseTlhQVJHakNHcUlHUGNyYXhPMkFRSEt5Zkp0cU9OVFFqN2FEeno3M3NwY0VWN3Zxb29xekZQVnk0ZW0?oc=5",
+   "source": "Arabisk London",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "007fa257d9ab",
+   "title": "خبر مهم جداا ✋️بتنتهي رسميا أولى صفقات مصر وقطر👌 الحكومة المصرية توافق على منح «الديار» القطرية الرخصة الذهبية عن مشروع علم الروم باستثمارات 29.7 مليار دولار #خمسينة_اقتصاد #مصر #السيسي #قطر",
+   "link": "https://news.google.com/rss/articles/CBMilwVBVV95cUxOOGlOdUJKV3BnQ2xMZk5GaFB6TldodTRMSksyWTBCWXk5MG1teHEyQV9rdFJpWkxEcDJQZFJiWVV2XzU1Y3BienhfdkNHRFRxR29saXI5bF9HMUN0bTFpYUViSGVVYVVFQVBWQnRpVTFsdUhGVzQyd05aaTlsZmRuNlRtYzlLMjM0eUJMSU1lTmRyZnd0dUFtR1ppdVZuc3diNjBoel9KVElCckxEMldqbnE0TXFPNWlUNnhTb1BFaEdUODQ4S00zbDRqS0R5QkllOUZjZHIycjg0TTZSM29LVk5aZFNtTXRReHZ5S1Nac3ZENldDZUUzOGd5aDhGbU94MFQ2bjk5bWNKdVA4OTNKQ0xSY18yZ29CSWg4SVA4N2dlZUhzV3locmNiWS1kLUxIVHJXWEtYclZ0MHlUdTRkenhNMlB1N0Q3Y1p6WEJqZ0FUdVVabTNiUGpmSW1HOFlPRl9nMmF2a3pBeDQwTzJ5a0JhbkVTMTJiOUJucVRTQkVveEs5TmdyYWsyblRRamxoNUxZa2pPUTdGWGY5SU5meGEzclNFa1dEck1ualV6cUx6emVyaURpcUlwaG13VXBLcllERDYyajFTTW9SMlViTjRieFMzUVE2eXYybF91Z1hVVFJpSFBCeGdPaGVPeXBGcWtyZTB4eUVTdFBXQ0dXQ09oNFhTX1k0M0dzOTM4MjhNVDZ5aDJtUGVHZkp6cFl1d1QzbndqWlRwYzloc1lnV0JCQ0ZEZkswbXBHN3l4MmRMUl9sbmQ0Z3lOR0tfdHV4dmRjeXZwaWkwWDZBSmFYdzdnU2pDQmk4azNOV3JVZ1IyWTk5U1lqM3RUUk9JcFFWRnB2dDV4bnpCVFJkd3ByOGRfendXeWM?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "bf4dac503dc8",
+   "title": "جامعة الريادة تؤهل قيادات المنوفية للحوكمة والتحول الرقمي.. 20 منحة دراسية مجانية لأبناء المحافظة",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KNkpid2dNMGFsdi1MYi1WZ0ZKSlJtSDU4ZnZDOTZ0ZXNOeU9PSDVpUmFlcno1dWEtZXJrZDV4a1JYRGxoWk1MV0NEMURFTmdrQ1NZ?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b519584e8ca8",
+   "title": "معهد تكنولوجيا المعلومات يقدم منح مجانية في الذكاء الاصطناعي وعلوم البيانات ( تفاصيل )",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1mMF9OVUlSSDBqbDM1WTZmR2JuNkVLR1B3cE5uNUE1NGdDUTY0VHc3eGVMRWl6RkRMNTBKaEo4Zk5Bbzd2M29oTUtYWUl5OWplV2RMa1VwNjNNbEE4empZ?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e1886f5fc7f9",
+   "title": "بيان صادر عن وزارة العدل: وزير العدل ورئيس هيئة القضاء العسكري يكرمان ٣١ عضواً بالقضاء العسكري من مصر ومملكة البحرين بالمركز القومي للدراسات القضائية •وزير العدل يتفقد الدورات التأسيسية لـ ١٦٠ قاضياً من القضاة الجدد ويشيد بالتكامل القضائي العربي وتطوير منظومة التأهيل • وزير العدل: «المركز القومي للدراسات القضائية يمثل منارةً للتأهيل العلمي والعملي وصقل خبرات القضاة وفق أرفع التقاليد والأصول القضائية.. ونعتز بالتعاون المثمر مع هيئة القضاء العسكري والأشقاء في مملكة البحرين» • رئيس هيئة القضاء العسكري: «البرنامج التدريبي يُجسِّد التكامل المؤسسي في إعداد كوادر قضائية تجمع بين الانضباط العسكري ورصانة الميزان القضائي» تنفيذاً لتوجيهات فخامة السيد الرئيس/ عبد الفتاح السيسي، رئيس الجمهورية، رئيس المجلس الأعلى للجهات والهيئات القضائية، بالاهتمام ببناء الإنسان وتطوير منظومة التدريب والتأهيل القضائي ورفع كفاءة الكوادر القضائية؛ شهد السيد المستشار/ محمود حلمي الشريف، وزير العدل، والسيد اللواء/ سيد قناوي، رئيس هيئة القضاء العسكري، اليوم الثلاثاء الموافق ٨ ديسمبر ٢٠٢٦، بمقر المركز القومي للدرا",
+   "link": "https://news.google.com/rss/articles/CBMilgVBVV95cUxNb0FhNi1LR1ZDWHdIRFM0ZlZXdjBwcDhrRnRVTkJxdWM3NVpZaUFfUjdkN3JKbnROV01VZHRGbW5SVFhIRUpONmZVOWkzNlhsRWNkR3hiM0lBWDJvS244RTJUWXNydHVWWlh4aVVIc1lZRnlSdVNYV3pCaFNnUU1XS2ZXaTdXaVUtV29Pc2NSVWRQSFV4N2NQV2RnOFBrVnE0eGR2YzR1d00za2oyc2VRWlIxbk5hWFlSSWppYW9pU0dGRUFQYnZ4bVNabUNxNWZ0NW1fcnFBNmR0T3dVaHViQzFTNHBlQ3V0OTdqMGl4WGlxM0RUTEduLUJlNVFvWnZDRVpuMGpXWk5Odjh6RzF5VTZxSXlQelNLeWV0QWJlakJSYXB2cEpSMXdiREtIcms5RlBaSWlLb3F1RzdsWC1WMFJTZXE4S3pJYkNrXzVXZ2dyTTYzRS1kV3kxQlJRNFd5bjByN3JUSG9sNXRoVEVvdEtIMGFhT3kwSFlhNWxwV2V0Q21oZGpoY2dOT2ZZUEctX0pneFQxa2FrSUlQS2tBb2ZGS0liZ0NMVGpDeWNiYWNsRDdzeHVmUWxnNHd3YUgxdDU4ZW5nSjViTmgzSDNKNUpGZG9paV9aMTBMaWlFdUxjUFNvSXVFbUExNHVET0FCbWRncnI1S1gxeWRVMmQ2STBmM3lTck5IMWJPSGpNYTZNRXp5WG80M1RCSWVWXzJIN29HU0ltRVpaYXI1a2JuQ1VSdnlaZWFMdmNIcERiVGJEcHFNNkY5cC05VkhwaHU1VkdpNlRia2h5d1h3bWhZREZ1THpzbGdERm1TWWNvNFhwZWc3bG5hb3B0Yk52ZjJSQXRfZFRZVk9PZEx2SlRUOUg0Q0Y0dw?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-08",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "af0e18999b52",
+   "title": "«حنة مريم».. مشروع مصري يوثق أغاني ليلة الحنة بأصوات النساء ويحصد منحة «آفاق»",
+   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9jYU9pc19oU3JUUGs5Y3hsalVuRFZuUENnNFhiUEZVQ2VWLTBxaGNsQzFveUVHRkFkbDJLSjNHTVJvV1Rp?oc=5",
+   "source": "جريدة الدستور",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "175395d1c8d2",
+   "title": "AHAIC 2027 Media Scholarship in Rwanda: Opportunity for African Health Journalists to Cover Africa's Leading Health Conference",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBudjR3MTNERFBrTmt0eTNBMUZqVVNqSGhVWEFRdUpqRU80Ukh6Sjl3ZFloN0J6Yk9rV250NjdBWlJtUnZPUEF0bUxRMVplaXRka2EycGxUVHhHMC1UYkRWSlUyUGdMeEMyZGc?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-09",
+   "foundAt": "2026-12-09T16:59:48.795Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
   },
   {
    "id": "1b74076cb9ad",
@@ -320,30 +524,6 @@
    "foundAt": "2026-12-08T17:07:06.352Z",
    "tag": "Other",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T17:07:06.352Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-08",
-   "foundAt": "2026-12-08T17:07:06.352Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
