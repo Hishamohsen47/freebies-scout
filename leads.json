@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-10T21:17:38.292Z",
- "lastMessage": "2026-12-10",
+ "updated": "2026-12-11T19:50:42.307Z",
+ "lastMessage": "2026-12-11",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 3,
+   "added": 2,
    "leads": 17
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 4,
-   "leads": 22
+   "added": 3,
+   "leads": 21
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 2,
-   "leads": 24
+   "ok": false,
+   "error": "HTTP 403",
+   "leads": 22
   },
   {
    "name": "Opportunities Circle",
@@ -47,14 +47,14 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0,
-   "leads": 7
+   "added": 1,
+   "leads": 8
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 2,
-   "leads": 12
+   "added": 3,
+   "leads": 13
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -113,13 +113,13 @@
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -137,19 +137,19 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0,
+   "added": 3,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -251,16 +251,208 @@
  ],
  "leads": [
   {
+   "id": "765155d71680",
+   "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/the-acumen-green-rise-africa-resilient-impact-through-sustainable-entrepreneurship-fellowship-west-africa-fellowship-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": "Application Deadline: December 22nd, 2026 Applications are now open for the 2027 Acumen Green RISE West Africa Fellowship. The Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship delivered by… The post The A…"
+  },
+  {
+   "id": "7a6f626ea477",
+   "title": "Christmas Mega Giveaway 2026",
+   "link": "https://www.giveawayoftheday.com/videoproc-christmas-advent-calendar/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "This Christmas, Digiarty Software has teamed up with its software partners to offer more than 26 free gifts. Whether you want to enhance old videos, make a slideshow from your holiday photos, back up your iPhone, or give your PC a clean-up …"
+  },
+  {
    "id": "25aac8a01e23",
    "title": "ExplorerFocus 2.2.9",
    "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-09",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
    "tag": "Software",
    "score": 3,
    "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "c4a49db0e3fe",
+   "title": "\"العمل\" المصرية تحذر: التسجيل في منح العمالة غير المنتظمة لا يتم إلكترونياً",
+   "link": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOZ2p6NTdXQlFyQ0w3ZmhLbVAzR0pOQXF4dTN2a2d5eUlzanpQWEk5T281bkk0blVBVENRTmRPdlItV29tck0zMm5QZEZvckctd3ZxQnNtaHYxOU8xTGRreTNMVXE5cjloWk9Ud21HZkZvNlE3NkNCTHlna1k4MGlxdjN6QTAxTThJWDZNMGlsQzhqSjVPdnpsSFlLZUxPZmhhZkxoazdoM1FtS1ZaMUlicnlTNG5vMU9EX3FGS0lyNDNZaG85eE9ZNFNDS0ZoeHJtdHZyOHZVckRQdUpnTXRoaHVXNGJDekxrN0luYXd6eVFENWhTUVFwN0ZEcmZVZkJHRXp2c1A1SE5SbHJfU0g2WnRTVUFsamZPZF9uNjhocW4xcTgzOVVMR2IzNUlIRHNsdU9PR3ZYSmVxY2x3Q3N3Skp4MG41WDlXV1ZMa1dxOEl0dEJLaE8wWUxYQWY3MWlCb0kxUVREaEEtYk5zS1ZYYjhBRTJYcy1fTE9rT29JaUNHalhmUGwzX3V2dG9zeUIxcWk5VzJhRkd4QTc5RFptdlRpVFpaaW1vUlRXMl9QZUMtODAwMWZaamdPcU5YYXJ6Z1kzUjB1QmpXeUx5X3ZkaVNuaENKc0dYVUVNWEhzalZCOG1GTmlwc2l0VngweHF6WXIzRkJTTDVhZ01XazhBYWEzd0dnVGVQRzdZZFdoVjlmR0xQTTJPT3cwSml5LXZzRFlRbFowU2VEUzFacmxCX1BFb21zU3FDcEU5U3EwY00?oc=5",
+   "source": "مباشر",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "55e1a6a88a42",
+   "title": "Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027",
+   "link": "https://opportunitydesk.org/2026/12/11/icla-postdoctoral-research-fellowship-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the Fa…"
+  },
+  {
+   "id": "1ea747148277",
+   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
+  },
+  {
+   "id": "6607eeab002c",
+   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
+   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
+  },
+  {
+   "id": "3fe8011b3629",
+   "title": "The Elevate Africa Fellowship 2027 (Cohort III) for mid-career professionals.",
+   "link": "https://www.opportunitiesforafricans.com/the-elevate-africa-fellowship-2027-cohort-iii-for-mid-career-professionals/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Application Deadline: 3 January 2027 Applications are now open for the 2027 Elevate Africa Fellowship. The Elevate Africa Fellowship is a 9-month pan-African leadership development programme designed for experienced professionals… The post …"
+  },
+  {
+   "id": "9d59871ee54d",
+   "title": "iFinD Data Recovery (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-ifind-data-recovery-100-discount-2",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "iFinD Data Recovery is a fast, reliable Windows data recovery utility designed to restore deleted, formatted, corrupted, or lost files from hard drives, SSDs, USB flash drives, and SD cards. Featuring deep sector-level scanning, partition r…"
+  },
+  {
+   "id": "bf533d532b62",
+   "title": "10 Standout Photos Highlighted as Sony World Photography Awards Deadlines Near",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONEUzSjczUkNGQnhpc3NuekVzM1VKN25SZ2xhNFlGc3N3QkFia3NCM1lEckhpX3k1b1pqeGc0TWlTRGc4QWlUXzNDQjZDVEd3WVdBekpsTk1ST0F0SllfVVlHVG1MUU9RNW55VldaU2JQREx4dFYyMVIzYnFrUFE4azRiOEZEQ0FaQWFxbjYtQ2FPbFNkMHZrWWRSaGNLbjBybndSeVh0aDRYLXBYWXRNUUx3?oc=5",
+   "source": "PetaPixel",
+   "date": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1b911c1e2f13",
+   "title": "Call for Applications: develoPPP Ventures Opens €100,000 Funding for Nigerian Startups and Other African Businesses",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOcklDT0dpNUF4MURrMFBfcnlsR3JlSUNVQm1veUlVNFUtM0NXNEUxX2pESVUxZXJtRW9yWV9zQW9FU1E2Z2VaYVFxOU85MDFMVk9DaGU3TDVZcXVVbVZueHoxS0JkS2ZnVExqd01OY21RRS16TTVaOGxjWnZZck1SZ2R4WVkwODIzY3F5dlVUdmx2d25Tb25xSk55b1VrR2p2WnJZRlRhM0o0aWd5LXJMd3djX2VrdlN6Vk9ERXFBTGJqRHZ5c0VjT0lCSzhPakpsclJicUtUM2hqNm8?oc=5",
+   "source": "MSME Africa",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "93d5746c0178",
+   "title": "Inkling 2 Small: شرح التدريب المجاني حتى 7 يناير",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSOV9DRnJLNnJRbVVwVWpPVGVmX3l4UUJyUmZCRmtacGgtTUN4ZF9JRDNSUjVUVVJqeDV1cXJtYldIdGVzUzV2c19qRnY5bWYxX28ySVp2NlRWNkNzX19kazR4dEFsalBPNGprQnNtTU1DUUI5VGJYRjZ3?oc=5",
+   "source": "OrcaRouter",
+   "date": "2026-12-10",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "8464dae110ee",
+   "title": "قنصوة: توسيع منح فولبرايت والبرامج الأكاديمية للطلاب والباحثين المصريين",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9uNDhkaFZRV2MzazhBcTEwYzczUTdtSFdZbGZiSXRoX0FSMU9kcUtSc2F2Nk1yRTVleUh4MDhsdXhHaUZwNWJZ?oc=5",
+   "source": "صدى البلد",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "74aace9e7b91",
+   "title": "وزير التعليم العالي يترأس اجتماع مجلس إدارة فولبرايت ويؤكد أهمية التوسع في المنح الدراسية للمصريين",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GQzJiMGNNQWJaOFE3Uk9tYzNuYmp2cS1fMTA3R2NWUm5mZGEtQ0R1aUpVUm5PTE9vNklkMkZQd3B1ZkxjaXNuSjRHbkFJaWwxbDhV?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b82cd7d4d64a",
+   "title": "ASEAN Future Catalyst Fellowship 2027: Fully Funded-Style Online International Fellowship for Young People Aged 16–35",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zR2lYRGNNQkc4Mm1pX3VsYzNGYmI2ZVRsZ19iTlRLQjByc0hjVmhPWkNUOFFNN1NVOXNxZTE1NjVFbHhXOEZzRE9Pc0k0VnhxMDZvaVY3dHlmWi1uRHBCNlJaUThVWVRIdWMtVXRrWGFyQQ?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T19:50:42.307Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
   },
   {
    "id": "8866187f780f",
@@ -273,102 +465,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": "1. University of Nottingham Developing Solutions Masters Scholarship 2027-2028The University of Nottingham Developing Solutions Masters Scholarship supports international students from Africa, India and selected Commonwealth countries who w…"
-  },
-  {
-   "id": "a2fbcd9295fe",
-   "title": "Allbritton Journalism Institute (AJI) Fellowship 2027-2029 (up to $60,000)",
-   "link": "https://opportunitydesk.org/2026/12/10/aji-fellowship-2027-2029/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: January 31, 2027 Applications are open for the Allbritton Journalism Institute (AJI) Fellowship 2027-2029. Every September, AJI welcomes a cohort of early-career reporters to D.C. for a two-year fellowship. The program begins with…"
-  },
-  {
-   "id": "8e870b39adb9",
-   "title": "Data & Society New Futures Fellowship 2027 ($10,000 stipend)",
-   "link": "https://opportunitydesk.org/2026/12/10/data-society-new-futures-fellowship-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: January 15, 2027 Applications are open for the Data & Society New Futures Fellowship 2027. Data & Society is seeking up to six (6) part-time Fellows who will advance bold policy ideas through the New Futures Fellowship. During the…"
-  },
-  {
-   "id": "4dd9ca93cc17",
-   "title": "The TechLeaders: Critical Emerging Technologies Exchange Programme 2027 for Emerging Technology Professionals (Fully Funded to the United States)",
-   "link": "https://www.opportunitiesforafricans.com/the-techleaders-critical-emerging-technologies-exchange-programme-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Application Deadline: February 2, 2027. Applications are now open for the 2027 TechLeaders Professional Exchange Programme. TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a U.S. Department of State exchange program… T…"
-  },
-  {
-   "id": "69f8db806ab7",
-   "title": "The Baker Hughes LEAD (Learn, Excel, Achieve, Develop) Field Engineer Development Program 2027 for recent engineering graduates",
-   "link": "https://www.opportunitiesforafricans.com/the-baker-hughes-lead-learn-excel-achieve-develop-field-engineer-development-program-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "Application Deadline: Unspecified Applications are now open for the 2027 Baker Hughes LEAD (Learn, Excel, Achieve, Develop) Field Engineer Development Program. The LEAD (Learn, Excel, Achieve, Develop) Field Engineer Development… The post T…"
-  },
-  {
-   "id": "9a15eb54b6f5",
-   "title": "The TWAS-FAPESP Postdoctoral Fellowship Programme 2027 for Developing Countries",
-   "link": "https://www.opportunitiesforafricans.com/the-twas-fapesp-postdoctoral-fellowship-programme-2027-for-developing-countries/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: 01 April 2027 Applications are now open for the 2027 TWAS-FAPESP Postdoctoral Fellowship Programme. The Research Support Foundation of the State of São Paulo (FAPESP) in Brazil and… The post The TWAS-FAPESP Postdoctora…"
-  },
-  {
-   "id": "1a3fb752475c",
-   "title": "The University of Nottingham Developing Solutions Master’s Scholarships 2027/2028 for Study in the United Kingdom. (50% or 100% Tuition fee scholarships).",
-   "link": "https://www.opportunitiesforafricans.com/the-university-of-nottingham-developing-solutions-masters-scholarships-2027-2028/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Application Deadline: 14 April 2027 Applications are now open for the 2027/2028 University of Nottingham Developing Solutions Master’s Scholarships. Developing Solutions is our flagship master’s scholarship, founded in 2001, for… The post T…"
-  },
-  {
-   "id": "a8a7a67caf83",
-   "title": "NSF AccelPhD Funding Opportunity 2027: Up to $6 Million in Grants to Transform STEM Education Through Accelerated Bachelor’s-to-PhD Programmes",
-   "link": "https://opportunitiesforyouth.org/2026/12/10/nsf-accelphd-funding-opportunity-2027-up-to-6-million-in-grants-to-transform-stem-education-through-accelerated-bachelors-to-phd-programmes/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "The United States National Science Foundation (NSF) has announced a new funding opportunity under its Accelerated Bachelor’s to PhD (AccelPhD) programme, designed to transform how students are prepared for advanced scientific research and c…"
-  },
-  {
-   "id": "0162cb96c65c",
-   "title": "AstraZeneca Graduate Programmes 2027: 15+ Graduate Job Opportunities in the UK, Sweden and USA",
-   "link": "https://opportunitiesforyouth.org/2026/12/10/astrazeneca-graduate-programmes-2027-15-graduate-job-opportunities-in-the-uk-sweden-and-usa/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "AstraZeneca is offering multiple graduate programme opportunities across its global operations, providing graduates with the chance to begin their professional careers in the pharmaceutical, biotechnology, engineering, research, chemistry, …"
   },
   {
    "id": "493586949b17",
@@ -392,30 +488,6 @@
    "foundAt": "2026-12-10T21:17:38.292Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-10",
-   "foundAt": "2026-12-10T21:17:38.292Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
