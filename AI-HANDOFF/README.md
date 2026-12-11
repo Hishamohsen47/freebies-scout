@@ -20,14 +20,17 @@ Start here for app or automation changes. Use [SCOUT.md](../SCOUT.md) for resear
 - Treat leads.json as generated output. Keep its lead IDs and Telegram date marker compatible with previous runs. Verify eligibility, dates and cost with the organizer before adding a lead to scout.json.
 - GitHub Pages is public. Keep personal backups, credentials and private notes out of repository files and job logs.
 - New exports use a `Freebies Scout` backup envelope with `backupVersion: 1`, `exportedOn`, and a `state` payload. Imports still accept older raw state files. Upload exported JSON only to a private Drive folder, and keep dated copies so an older version can be restored.
+- Before restoring, the app previews the backup's date and counts. It asks whether to download the current state first. Preserve this safeguard when changing the backup UI or format.
+- `leads.json` stores the last 14 `sourceHistory` runs. Each newly collected lead has a stable `sourceId`; for Google News this identifies the query, while `source` remains the publisher shown to the user. Older leads without `sourceId` remain readable.
+- Canonical's Greenhouse Job Board API is read-only and public. Its parser only keeps locations that explicitly say Egypt, Cairo, Alexandria, or worldwide. EMEA alone is intentionally ambiguous and excluded. Remotive uses the same narrow location list.
 - The More screen labels sources as contributing, quiet, or failed. A contributing source added at least one lead in the latest run. A quiet source answered but added none. A failed source did not answer successfully.
 
 ## Verify and release
 
 1. Use Node.js 24. Run `node --test` and `node robot/list-names.mjs`. Run `node --check` on edited scripts.
-2. Serve the checkout over HTTP on localhost. Open Today, Leads, Games and Deadlines. For a storage change, import a fixture backup, reload and confirm notes and status persist. For a cache change, wait for service worker control, switch offline, and reload the app.
+2. Serve the checkout over HTTP on localhost. Open Today, Leads, Games and Deadlines. For a storage change, import a fixture backup, verify its date/count preview, accept the pre-restore download, reload, and confirm notes and status persist. For a cache change, wait for service worker control, switch offline, and reload the app.
 3. Merge through a pull request after Checks passes. A push to main republishes Pages. Confirm the deploy job and open the live app.
-4. When changing the collector, inspect the next scheduled run and the source report under More. Manual Daily leads runs may send a Telegram digest, so use fixtures for routine tests.
+4. When changing the collector, inspect the next scheduled run and the source report under More. Check contribution/failure trends over multiple runs before removing sources. Manual Daily leads runs may send a Telegram digest, so use fixtures for routine tests.
 5. Revert the offending change if a rollout fails. Keep the previous storage format readable so existing backups remain usable.
 
 See [the upgrade backlog](ROADMAP.md) for follow-up work. Update those notes when shipping a change.
@@ -37,3 +40,4 @@ See [the upgrade backlog](ROADMAP.md) for follow-up work. Update those notes whe
 For a currently available offer, add the optional fields `cost`, `eligibility` and `checkedOn` (YYYY-MM-DD) to the existing scout item. Use `closesOn` (YYYY-MM-DD) for a published deadline. Use the organizer's direct HTTPS page as `link`. Preserve the existing item name for corrections. The panel ignores past deadlines and items that were skipped, claimed or deleted on that device.
 
 Use the optional top-level `watchlist` array for future calls with no confirmed opening, with `name`, `link` and `note` per entry. Keep the watchlist small. When the organizer confirms a date, move the entry into the regular scout items and deadlines. Update the scout timestamp when publishing either kind of change.
+
