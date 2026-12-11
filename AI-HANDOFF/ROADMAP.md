@@ -5,13 +5,18 @@
 - Today starts a games refresh when the cache is stale. Provider failures retain the last successful list. GamerPower's empty-result status is handled separately.
 - Queued collectors read current main before reading the Telegram send marker. Expired or rejected headlines no longer suppress fresh matches during deduplication.
 - Added automated checks and the first checked scout item.
+- Backup restore now previews the saved date and counts and offers a current-progress download before replacing local state.
+- News leads retain an internal search-source key while keeping the publisher name visible. Source results keep a 14-run history, and the More panel shows contribution and failure rates.
+- Added strict Egypt/worldwide eligibility for Canonical's public Greenhouse feed. EMEA-only roles are excluded. Remotive locations now use the same explicit-location rule, including Arabic Egypt locations.
+- Added Arabic MSMEDA opportunity search and a British Council Egypt arts-call search. These are leads to review; the latter may have partner/eligibility restrictions.
+- Added three verified freebies: Microsoft's Power BI Supplier Quality sample, Google's Analytics demo account, and Poly Haven's CC0 assets for photography composites.
 
 ## Next upgrades
 
-1. **Backup and offline browser tests.** Automate an older backup import, a reload, an upgrade, and an offline launch. Check that statuses, local edits, notes and deletion markers persist. The current Node checks cover merge behavior with fixtures.
-2. **Lead relevance fixtures.** Save representative Arabic and English examples of region eligibility, similar headlines for different employers, and true duplicates. Measure false positives before tuning keyword rules or the similarity threshold.
-3. **Games feed resilience.** Measure provider failures from Pages. If browser access is unreliable, publish a last-successful games snapshot through the scheduled workflow while keeping the live refresh.
-4. **Source health history.** Track consecutive source failures and surface the last successful collection time. Keep useful older leads available during an upstream outage.
+1. **Real-browser restore/offline check.** Node reliability tests pass, but this workspace's browser could not reach its localhost server. Verify older-backup restore, current-state download, reload, app upgrade, and offline reopen in a browser that can access the local app. Confirm statuses, edits, notes, and deletion markers survive.
+2. **Measure source performance.** The 14-run history starts with the first collector run after this change; it does not invent or backfill history. Review several real runs before removing or tuning feeds.
+3. **Improve lead relevance from examples.** Add representative Arabic and English examples for explicit location, ambiguous regions, similar headlines from different employers, and true duplicates. Track false positives before changing thresholds.
+4. **Games feed resilience.** Measure provider failures from Pages. If browser access is unreliable, publish a last-successful games snapshot through the scheduled workflow while keeping the live refresh.
 
 Keep each upgrade independently reviewable. Confirm that browser storage and offline access still work before broad UI or data changes.
 
@@ -26,3 +31,11 @@ Today shows verified offers and a watchlist from scout.json. Added official lear
 - Tests cover backup safety and source-health classification.
 
 Next: test the export/import flow in a real browser, then measure source yield across several daily runs before removing quiet feeds.
+
+## December 8 update
+
+- Shipped safer restore messaging and a pre-restore current-state download option.
+- Added a 14-run source history and fixed search attribution for Google News while preserving publisher labels.
+- Added strict Egypt-eligible Canonical roles, MSMEDA and British Council Egypt watch searches, and three official free resources.
+- Added English/Arabic eligibility and duplicate fixtures. Automated checks pass; real-browser testing is still pending because the local app could not be reached from the available browser surfaces.
+
