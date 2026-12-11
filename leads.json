@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-11T19:50:42.307Z",
- "lastMessage": "2026-12-11",
+ "updated": "2026-12-11T22:20:40.423Z",
+ "lastMessage": "2026-12-12",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 17
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 3,
+   "added": 1,
    "leads": 21
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 403",
-   "leads": 22
+   "ok": true,
+   "added": 3,
+   "leads": 25
   },
   {
    "name": "Opportunities Circle",
@@ -47,13 +47,13 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 8
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 3,
+   "added": 2,
    "leads": 13
   },
   {
@@ -113,13 +113,13 @@
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -137,13 +137,13 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 0
   },
   {
@@ -245,11 +245,131 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1,
+   "added": 2,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "b69958a9b8af",
+   "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "The World Health Organization (WHO), through its WHO Academy, is offering an online learning opportunity titled The Primary Health Care Approach: A Short Course. This course is designed to equip health professionals, health system leaders, …"
+  },
+  {
+   "id": "46d408666413",
+   "title": "UNAOC Generation Dialogue 2027: Apply for Peacebuilding Training, Regional Networking and Grants of Up to US$7,000 for African Youth and Youth-Led Organisations",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/unaoc-generation-dialogue-2027-apply-for-peacebuilding-training-regional-networking-and-grants-of-up-to-us7000-for-african-youth-and-youth-led-organisations/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Are you a young African working to promote peace, prevent conflicts, encourage intercultural understanding or strengthen relationships between different religious and cultural communities? Do you lead or belong to a youth-led organisation i…"
+  },
+  {
+   "id": "25aac8a01e23",
+   "title": "ExplorerFocus 2.2.9",
+   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "1ea747148277",
+   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
+  },
+  {
+   "id": "6607eeab002c",
+   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
+   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
+  },
+  {
+   "id": "9e595c85dd55",
+   "title": "L’Oréal Paris Women for Worth Award 2027: Win an AU$32,000 Grant, 12-Month Mentorship and Global Recognition for Advancing Women’s Empowermen",
+   "link": "https://opportunitiesforyouth.org/2026/12/11/loreal-paris-women-for-worth-award-2027-win-an-au32000-grant-12-month-mentorship-and-global-recognition-for-advancing-womens-empowermen/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "L’Oréal Paris has launched the Women for Worth Award 2027, an initiative designed to recognise and support individuals who are making meaningful contributions to women’s empowerment, gender equality and social progress. Through this award, …"
+  },
+  {
+   "id": "87dda051b714",
+   "title": "Africa Wiki Women Project Manager Job 2027: Remote Opportunity to Lead the African Gender Knowledge Initiative",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UeGQ4OXdfSmNDbm9iMkNlNEpaT202REZMT0NCbUNDOXVaNlI2Q3dCbUtjdnZ5QWh0RGVNYkxWSlhxWGRHbUVmb2xicXJCeVljNDVELWg2OUUyMXNTMWRDb1lfT3BTbWN3SHdtZS1ZQXg?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "cc748661acfa",
+   "title": "LEEP is Hiring Two Senior Career Opportunities in Anglophone Africa, Regional Head and Senior Program Manager",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkYW5lQ054T1dOOU9ESURPWENDeEdHYzV6MmVJX3Nzb0p5SUhjMUN4Wnp5NWdnRDJUU3JUTkF0SGYxQXR2ek9tVkNxMTliY3VOMGI3WEVXZFRnVEFMam5nR2pzUU92S0xucE5mbA?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-11",
+   "foundAt": "2026-12-11T22:20:40.423Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "765155d71680",
    "title": "The Acumen Green RISE Africa (Resilient Impact through Sustainable Entrepreneurship) Fellowship West Africa Fellowship 2027 for green Entrepreneurs (Fully Funded)",
@@ -275,18 +395,6 @@
    "summary": "This Christmas, Digiarty Software has teamed up with its software partners to offer more than 26 free gifts. Whether you want to enhance old videos, make a slideshow from your holiday photos, back up your iPhone, or give your PC a clean-up …"
   },
   {
-   "id": "25aac8a01e23",
-   "title": "ExplorerFocus 2.2.9",
-   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-09",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T19:50:42.307Z",
-   "tag": "Software",
-   "score": 3,
-   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
-  },
-  {
    "id": "c4a49db0e3fe",
    "title": "\"العمل\" المصرية تحذر: التسجيل في منح العمالة غير المنتظمة لا يتم إلكترونياً",
    "link": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOZ2p6NTdXQlFyQ0w3ZmhLbVAzR0pOQXF4dTN2a2d5eUlzanpQWEk5T281bkk0blVBVENRTmRPdlItV29tck0zMm5QZEZvckctd3ZxQnNtaHYxOU8xTGRreTNMVXE5cjloWk9Ud21HZkZvNlE3NkNCTHlna1k4MGlxdjN6QTAxTThJWDZNMGlsQzhqSjVPdnpsSFlLZUxPZmhhZkxoazdoM1FtS1ZaMUlicnlTNG5vMU9EX3FGS0lyNDNZaG85eE9ZNFNDS0ZoeHJtdHZyOHZVckRQdUpnTXRoaHVXNGJDekxrN0luYXd6eVFENWhTUVFwN0ZEcmZVZkJHRXp2c1A1SE5SbHJfU0g2WnRTVUFsamZPZF9uNjhocW4xcTgzOVVMR2IzNUlIRHNsdU9PR3ZYSmVxY2x3Q3N3Skp4MG41WDlXV1ZMa1dxOEl0dEJLaE8wWUxYQWY3MWlCb0kxUVREaEEtYk5zS1ZYYjhBRTJYcy1fTE9rT29JaUNHalhmUGwzX3V2dG9zeUIxcWk5VzJhRkd4QTc5RFptdlRpVFpaaW1vUlRXMl9QZUMtODAwMWZaamdPcU5YYXJ6Z1kzUjB1QmpXeUx5X3ZkaVNuaENKc0dYVUVNWEhzalZCOG1GTmlwc2l0VngweHF6WXIzRkJTTDVhZ01XazhBYWEzd0dnVGVQRzdZZFdoVjlmR0xQTTJPT3cwSml5LXZzRFlRbFowU2VEUzFacmxCX1BFb21zU3FDcEU5U3EwY00?oc=5",
@@ -309,30 +417,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": "Deadline: December 31, 2026 Applications are open for the Institute for International and Comparative Law in Africa (ICLA) Postdoctoral Research Fellowship 2027. The Institute for International and Comparative Law in Africa (ICLA) in the Fa…"
-  },
-  {
-   "id": "1ea747148277",
-   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
-   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T19:50:42.307Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
-  },
-  {
-   "id": "6607eeab002c",
-   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
-   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T19:50:42.307Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
   },
   {
    "id": "3fe8011b3629",
@@ -428,30 +512,6 @@
    "foundAt": "2026-12-11T19:50:42.307Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T19:50:42.307Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T19:50:42.307Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
