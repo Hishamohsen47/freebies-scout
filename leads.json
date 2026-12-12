@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T22:20:40.423Z",
+ "updated": "2026-12-12T18:33:02.418Z",
  "lastMessage": "2026-12-12",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1,
-   "leads": 17
+   "added": 2,
+   "leads": 18
   },
   {
    "name": "Opportunities for Africans",
@@ -17,14 +17,14 @@
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 25
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 0,
-   "leads": 3
+   "added": 1,
+   "leads": 4
   },
   {
    "name": "After School Africa",
@@ -40,8 +40,8 @@
   },
   {
    "name": "Class Central",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 403",
    "leads": 1
   },
   {
@@ -53,8 +53,8 @@
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 2,
-   "leads": 13
+   "added": 3,
+   "leads": 14
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -107,7 +107,7 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -143,13 +143,13 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -251,6 +251,186 @@
  ],
  "leads": [
   {
+   "id": "15830f621dd0",
+   "title": "AVORA Africa Fellowship 2027: Fully Online & Free Entrepreneurship Programme for Young Africans Aged 18–35",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VTlhwVi1RWm5OWXQ2dTMydkJfN2d2S2F4UldMUEcycHJkWVFCaTl5T3IxZG5PdHV6VGJFTVlYdlB6UG5aVXF3OHdvaHhkU2NxS2lGNkh5Rm5TOXByWVJlam03cU81dVJGenc?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "25aac8a01e23",
+   "title": "ExplorerFocus 2.2.9",
+   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "5e32c42ac0ae",
+   "title": "Cayuga County Offers Free Lead-Safe Renovation Certification Course",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRlhNNmxRbFdOeGxXbGJqNW16NGhrRHhUd1ZjbmVJUUtOYnQyUVFvRTdNMFl4MWlERk9uSkh2azVGaVU1VE4yU1RLekdtdzJvSllPRUhOUnJwSGNwaElWUWZ5ZnNZY3VnY1d6cnBHOEZNb3cwZWFBX2hRNGxhVjlIZ2xuSkNTRlV2Rmh3SHljRTAxOFp4SGtrN3B2VmpHNUppb3U3b3BhVlBMb0VwdUdDcA?oc=5",
+   "source": "Finger Lakes Daily News",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "a2d60bb0ca33",
+   "title": "CREATE Regional Journalist Resilience Training 2027",
+   "link": "https://opportunitydesk.org/2026/12/12/create-regional-journalist-resilience-training-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Deadline: January 31, 2027 Are you a journalist committed to public interest reporting, human rights, accountability and democracy in Southern Africa? Applications are open for the CREATE Regional Journalist Resilience Training 2027. The CR…"
+  },
+  {
+   "id": "1ea747148277",
+   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
+   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
+  },
+  {
+   "id": "6607eeab002c",
+   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
+   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
+  },
+  {
+   "id": "b3464bb5b2ea",
+   "title": "World Press Photo Contest 2027 | Win Up to €11,000",
+   "link": "https://www.opportunitiescircle.com/world-press-photo-contest/",
+   "source": "Opportunities Circle",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Are you looking to participate in international photography competitions? The World Press Photo Contest 2027 is now accepting entries from professional photographers around the world. This annual international photography competition recogn…"
+  },
+  {
+   "id": "b7758766fa6a",
+   "title": "Ecommerce Courses: 7 Best Options in 2027",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11cXM1YXNsSVAtOURhZFRnMkRxUC04UkVwWlpHd3p3Z0l6OWVacUFjSTFNMWZxR2RMQmtZek1ocmtxbTlkX0h2OGlISkZ1cXhHU1NuaF9DbTVtTlZ6MEE?oc=5",
+   "source": "Shopify",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "02e4634abfe4",
+   "title": "10 Small Business Grants Every Entrepreneur Should Know in 2026",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONktBNGZRNDNLeDhPZDBheG1DNmNwTjhxcXhTTkdaRTEwblg4NjF6ZXY4bkJfbEhFZ1hYVFJQT2FVVkN6Q3RQR2RaeTVJV3NOVW83M1B3aXp0OEMzeXZLTGE5XzdNMGRtdUthOHBKRV9OTy1EbDYxV0tJRE1BN1NJa25fWkdORUZOTWNjZVpoREtheldiaU81eGNwdnJLTVNHdnFZ?oc=5",
+   "source": "GrantWatch",
+   "date": "2026-12-10",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "43c67a48cd4a",
+   "title": "السيسي: زيادة استفادة الكوادر الموزمبيقية من المنح الدراسية بالجامعات المصرية",
+   "link": "https://news.google.com/rss/articles/CBMimgVBVV95cUxPcFNZakFvWmVXOVB6YTVaZGVTM2JGWGh3ME5CUFoxTjdlUFhRb2dmeVh3cENKdkJaWHNneGJ1MXNLeVRYZXhsZG56OEFxWVp4RWtjb1U1NmFqV3VtckFhUGJ2RDZQRHY0ZFRfdkhLVlBRTUJRWV85MTRKSHJ0UmlqR0hVcHR4ZFgyUjRPYU5mcEhaaHlVT1RRMlFwRHNJUmVhR0FpRTdZNnZOWnhOdDBaUGpoSVBZWlY2cXR6WTd4N2xyeEsxWk9BOHNKZUlwaU83Qlh2LXp4OHNkV3FSMkhiRVpkanptZk53V2pWaHZkRXo0dmN5ZW5uTHB4UDJyS0pxTEZMbzlQUlZVOERYTFJOdVViRXVfYXl3NWhhZDZQYktaWk9TbHZXa1FTck11aUd1dHB1ZG40Q0xEeWFDV3B4cmktOVBMU3o3YVctZG1teDk1ZTh4N29KQ01reTJyMWsyTGlwWFRsWWJ5b3otT2tJSVFaTVFrN2RBSnlubkFaQktoTExJemo1VjVlcUEyX25SSU5QRXFqQzl0MXE3ekREQlI5X0J6NGI1azAyTUE4NU1UeXdKVlNvQ3ExbmtaOUF3amxYYnRGZDI4ZHlSLXNWUTJMdzdmQW1TNmVmNlF2aWV6cVcxcVFLMGRRQXFpVUEtM1NHZzFtdzRlOEtIWFdLblZSblJsSFdEYjNWUVhfeGJNY3NKQjVSelBLNWNkQjFYTFE5cFFReldQLXNoUlR3U1kwbFJZdUZ1Y0l5N25PUEN2VXNROGJTVWZTcjI4UkRHNGYtc1VaYlRIdHNOYUpHaG9DOUFzU1gtZ1FyNGJZLXN6T04tWTBoOFc4MFlRcnd0R1IzTHBiMGE0bFM3ZWFRbFhwa056WENzQVHSAZ8FQVVfeXFMTWlKaE4yME11cXNuRzZ1UEVuYkZuQ2stYk5WcE1EZm9zRHdrNGhfRF9OeFBCdUdjSk5hbks1YnB6aEFqblYzeDNkNmtpUWd3T3BIWkE0NDJqZkhtaXdjOHZkMjlrV2E1ZU0yVTVhRGxkd1AtQk9DNkpWRzcwcU9YUVdPRV9iYTFfZWprS1NERTkwSWtKQ1k1Y24zLTJ3NXMtdXJXdGRseFhQQ0Q1eHJ5T3huejcwNHNUUjVWbnUxT0RxNXFqWURmdFZENVd0QTR2YWc5MC1sM2dyd0NQd1dsUUlLSDI1WmhtSGxRZ3pqb0tYckk0ZmtlUEVLeHBtLUFNcW5YbkFTSG1KcDVyVFVQcFZxVmtlWGVBUXlTQ1BWb3RuZHVqQkZIWHZLLUlVa0EtV2Rsa1ZaT25IQVNkeEVVV19NSGR1bm4tc2hud2NCVHlneDdQU1ljTVBqZlNPZGhtdmxKQl9NQ2ltV0dDYUh2NWZMT0Y2bG9CZVVoNlhhc3lENGszTnhBT0dTN1p5LVk1c2dfRmtKbXozUGVEdGh6dXhiQnBHd2JCUVgwR3JlU2hpcC1sT1c2ZzBnR1IybFBuRG5WSHlnV2xFYTB2bzQ2VlNkLVFXcVVqWlEyWGZjNE5NaFpCRU1PemZickd6a2NWRGRZaERiQ2k4STB5R1UyTXRsdWE1elNDc1B6QWtreG9PZkVOQjg4alRTcTFkQUJOZERSOHVzbkN6UThJRXhjejVrTHdkbHl0bUphekcyME5vQm04OXJhSUM0SmJZVm4zS2FNeE96MVdzTVJIaHBSTXd5ZTM1WDZDaXRLRF9KWHFsSElIRnp2WnVtTjF4Mnl4TUx3RzZ0b3ZaREhfZlpIUG5iMEpkM05GSjZtdEl2Vmc?oc=5",
+   "source": "Masrawy",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b552fcefe1a1",
+   "title": "مصر تدخل سباق تكنولوجيا الكم.. 13 مبادرة لبناء قدرات الحوسبة والاتصالات والتشفير حتى 2030",
+   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNWnlkWXlsYk82cjBtUjRnUE9tMXJkQnpBd3JLeGpGaVNGd2lucUp2RzJ3WVRUdlJjcDN1b3dkRkFGR2ZYb1p2N3hfUVhSdzM0MTNtdk5VMEtqanR4RW1QYnE2LTVGMVpKWVdnVTFNUmZvWXZMYndPWW5mT1lqbngxNmRMU1JMNnB1b0ZLNE8zVnpGMVQyWmoyRmt0ZjZuSFdqanhZcl80T0RwSGtlVU1LOXJucDd1bGdJdTVUSThpRm96X0F2YUtxb1dSSWZFTjZlajZ2YzVyUUxidzQwMEpBOFZyZllFOU5CcklVUVZ6QUtYVnBRc3FJaGJCUXVGdFpsWXhyam52aXVtcDhLS1FRM1Q0QnFwR3BwYXdiNDNDS1ViZHRjM1Q1Y0g3Z3dnMzRmQnZZMXQ4TnRVYy1Wb3JTaA?oc=5",
+   "source": "جريدة المال",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "72c2bc5f6475",
+   "title": "Chatham House is Hiring a Project Manager: £40,000 Annual Salary for Middle East and North Africa Programme in London",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jVU9sNFNBMWY2bEdMU1Mta0xqd0Z3eTlsMVY1MFd4X281TUZseUlHMWJrUTBGUHBycTRyUVdPZzJwQnVlbHVHalo3ei04OUtuYk0tMG5wNnZkdUZ2TklJOGVVbnZTOUt6Nm1jSjhPVHQ?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Job",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-12",
+   "foundAt": "2026-12-12T18:33:02.418Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
+  {
    "id": "b69958a9b8af",
    "title": "Free WHO Academy Online Course on Primary Health Care 2029: Enrol in the Short Course and Earn a WHO Award of Completion",
    "link": "https://opportunitiesforyouth.org/2026/12/11/free-who-academy-online-course-on-primary-health-care-2029-enrol-in-the-short-course-and-earn-a-who-award-of-completion/",
@@ -273,42 +453,6 @@
    "tag": "Course",
    "score": 3,
    "summary": "Are you a young African working to promote peace, prevent conflicts, encourage intercultural understanding or strengthen relationships between different religious and cultural communities? Do you lead or belong to a youth-led organisation i…"
-  },
-  {
-   "id": "25aac8a01e23",
-   "title": "ExplorerFocus 2.2.9",
-   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-09",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T22:20:40.423Z",
-   "tag": "Software",
-   "score": 3,
-   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
-  },
-  {
-   "id": "1ea747148277",
-   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
-   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T22:20:40.423Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
-  },
-  {
-   "id": "6607eeab002c",
-   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
-   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T22:20:40.423Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
   },
   {
    "id": "9e595c85dd55",
@@ -344,30 +488,6 @@
    "foundAt": "2026-12-11T22:20:40.423Z",
    "tag": "Job",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T22:20:40.423Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-11",
-   "foundAt": "2026-12-11T22:20:40.423Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
@@ -3711,61 +3831,6 @@
    "date": "2026-11-25",
    "firstSeen": "2026-11-30",
    "tag": "Contest",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "3eba20c9be8a",
-   "title": "تدريب مجاني للتحول الرقمي لـ 25 مليون عامل",
-   "link": "https://news.google.com/rss/articles/CBMilARBVV95cUxPVC10R1ZIMkRWOFkyNTZFMk42TEtVb2dWZGVZU1M5VV9ETFlUeDRacXp3MkZjRGNSb3dlY1pMV2Z0TTRDUHNKZGNJY0JKd3ZqSXpwZGNhTGdrOXJSci1FMUNzZ0RyZ0ZqeDU0Zm1PUFpscE1VenE4bGdPMnd2Z2hPM3pVQkZQcHdCOTg0djQ4S0M4eWlaTHNodndVSnZHV3NieGF5WUxvWkgzcklHakVCX0JEdHhJeHB6d051dDhURERsTDNwblhTZVlOS3pJYnBkMkpuUGViM1FaQ3RlRVczZFV4NjZiNW11cWFoV0tZY184R2lLUnYwaU5lRkpaSWlfMlVaQ1pUMUpua04tWEEtMVRMUVRxRWUzYTYyY0JDZXFMYTIwTjljQ1RzRm1uMFQtbWE1M29IYjdPbldKMlk2TXI4cnpiNGEyT3d2SWpibXo4RzVFSUdQdGh1Z2FueGM1bHVvMEpQc1IzZVVYZW1MZjdvNXZZbEthU2ZrdFNmU0xvUVdOQnJKMjBad2RiYVpGT0lsbzdsRENaMWNkRE9iSEZFV1BlN25mY29OUGJNWjJhLW9RUXg2WldOS2w4X29FQlNwYnp0RlNLVzFFdmlObmc3VXZXdmNNX0tXMGU0aVBsOUxjWG9Ldk15WklBTFV6YlhTS0VHSFo2WnRWTGd4VUFuM1gzVFpzZXlQR0ZyRzB3N0RS?oc=5",
-   "source": "صحيفة الخليج",
-   "date": "2026-11-25",
-   "firstSeen": "2026-11-30",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "e53fba16fa6a",
-   "title": "‏وزارة السياحة تحدد موعد مفاضلة المنح المجانية والمخفضة للدبلوم ‏التخصصي",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91bFl2Q0ZFZGN3UkdORVFBMnFsTE0zcHMySVVreC1lR1RGYm5raDRnTTdfaVVQYXlEWGVaUC1qdDZ5WkltZmFtSFVqT1hpOUtnTGVj?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "d88786c48623",
-   "title": "الشركة المصرية للتكرير تحتفل بالعام الحادي عشر على التوالي من إطلاق برنامج \"مستقبلي\" وتقدم 171 منحة دراسية جديدة لأبناء المجتمعات المحيطة",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5PQ1hKbXBUdEVQU0g3dWdBZ3d3Y3lTNGRuQ2dYLUMxRmlkUi1YWDFjMjNja2N3a0VWN2JRcEo0bU1halhhdTYwa3dTUldES2hrUU11X1pXOG5TTWRZQWRXTmYxbFRRck0?oc=5",
-   "source": "almotawwer.com",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "be50bbad1410",
-   "title": "مكتبة القاهرة الكبرى: فعاليات ديسمبر 2026 بالزمالك والدخول مجاني",
-   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNM19kT0RwZW9LYVE2OC1PdF9WX1hvV2QwUjZkUUliNWdoZ2NtbWFqRjNsbmZjdHdVZUxvTjNYa0tBNXg5U3NvQnBXaGd5bHktaFZqS1NuaG1oSWFIVWRmUGJNa3lIWU9IOTcteWNJbmF4SVBmejJ5Zm82dGFlT3NkMTlDdFgyOEl4eElfWXMwQ0VuSGlZdnYwemZDb3hLYTM3NF9WM1pPSjFzREtlVGY1TEtpLTR1djFNYkFxbDRPWGtibjN3UkExaWNqNXJXLUZiQkt6R3BHemVSbGR5dG5FUlNUX0VaWnphX1ZuMzNzWF8tdU1PTnFIWGVJSnhQdmNaNWlEdVFTbWdPVElYWTEzc1NvRDBObmZlVjMwNGZhSXhxUGdYQjJpUU81cUlWdTNNTTg4WjdPTWtnSlZtWVktV29CYnJvdw?oc=5",
-   "source": "أقرأ 24",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "tag": "Other",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "de645af139bc",
-   "title": "ضمن مبادرة \"أطفال أصحاء\".. توقيع الكشف الطبي على 948 طفلًا خلال قافلة طبية مجانية بكفر الدوار",
-   "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5JMWNEZ05hY0pRLXgyOWxSd1YxMmRNcnpKUWhUa05ZUjFSOTRRZXNhNlNpenVmNnZzVWNUNHFQenR4ZHBZ?oc=5",
-   "source": "جريدة الدستور",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "tag": "Other",
    "score": 2,
    "summary": ""
   }
