@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T20:59:44.816Z",
- "lastMessage": "2026-12-12",
+ "updated": "2026-12-13T18:00:21.300Z",
+ "lastMessage": "2026-12-13",
  "sources": [
   {
    "name": "Opportunity Desk",
@@ -53,8 +53,8 @@
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 3,
-   "leads": 14
+   "added": 4,
+   "leads": 15
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -76,176 +76,176 @@
   },
   {
    "name": "Google News: Egypt free training registration",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: scholarship Egyptians fully funded",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 429",
    "leads": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
-   "ok": true,
-   "added": 1,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   },
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 503",
    "leads": 0
   }
  ],
@@ -256,8 +256,8 @@
    "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-09",
-   "firstSeen": "2026-12-12",
-   "foundAt": "2026-12-12T20:59:44.816Z",
+   "firstSeen": "2026-12-13",
+   "foundAt": "2026-12-13T18:00:21.300Z",
    "tag": "Software",
    "score": 3,
    "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
@@ -268,8 +268,8 @@
    "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
    "source": "Opportunity Desk",
    "date": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "foundAt": "2026-12-12T20:59:44.816Z",
+   "firstSeen": "2026-12-13",
+   "foundAt": "2026-12-13T18:00:21.300Z",
    "tag": "Other",
    "score": 2,
    "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
@@ -280,11 +280,23 @@
    "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
    "source": "Opportunities for Africans",
    "date": "2026-12-11",
-   "firstSeen": "2026-12-12",
-   "foundAt": "2026-12-12T20:59:44.816Z",
+   "firstSeen": "2026-12-13",
+   "foundAt": "2026-12-13T18:00:21.300Z",
    "tag": "Grant",
    "score": 2,
    "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
+  },
+  {
+   "id": "e055a222b387",
+   "title": "Phototheca 2026",
+   "link": "https://www.giveawayoftheday.com/phototheca-2026/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-13",
+   "firstSeen": "2026-12-13",
+   "foundAt": "2026-12-13T18:00:21.300Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Photo and Video Library Organise tens of thousands of photos and videos in one place. Phototheca sorts them into Events by date automatically, and you can group them into Albums, rate them with stars and tag them with keywords. Face Recogni…"
   },
   {
    "id": "716de742136f",
@@ -292,8 +304,8 @@
    "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-12",
-   "firstSeen": "2026-12-12",
-   "foundAt": "2026-12-12T20:59:44.816Z",
+   "firstSeen": "2026-12-13",
+   "foundAt": "2026-12-13T18:00:21.300Z",
    "tag": "Software",
    "score": 1,
    "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
@@ -304,23 +316,11 @@
    "link": "https://www.giveawayoftheday.com/pidock/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-07",
-   "firstSeen": "2026-12-12",
-   "foundAt": "2026-12-12T20:59:44.816Z",
+   "firstSeen": "2026-12-13",
+   "foundAt": "2026-12-13T18:00:21.300Z",
    "tag": "Software",
    "score": 1,
    "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-12",
-   "foundAt": "2026-12-12T20:59:44.816Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "15830f621dd0",
