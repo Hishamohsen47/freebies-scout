@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-14T19:39:27.827Z",
- "lastMessage": "2026-12-14",
+ "updated": "2026-12-14T23:17:52.648Z",
+ "lastMessage": "2026-12-15",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 0,
-   "leads": 14
+   "added": 1,
+   "leads": 15
   },
   {
    "name": "Opportunities for Africans",
@@ -16,15 +16,15 @@
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 403",
+   "ok": true,
+   "added": 0,
    "leads": 24
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 0,
-   "leads": 4
+   "added": 1,
+   "leads": 5
   },
   {
    "name": "After School Africa",
@@ -47,7 +47,7 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 9
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
@@ -137,19 +137,19 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 4,
+   "added": 2,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -161,13 +161,13 @@
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -245,11 +245,23 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "8b890ab28ff5",
+   "title": "Class Central Online Courses with Free Certificates 2027",
+   "link": "https://www.opportunitiescircle.com/class-central-online-courses-with-free-certificates/",
+   "source": "Opportunities Circle",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": "Are you looking for free online courses with certificates from top universities and global platforms? Class Central Online Courses with Free Certificates 2026 offer one of the largest collections of free learning opportunities available onl…"
+  },
   {
    "id": "25aac8a01e23",
    "title": "ExplorerFocus 2.2.9",
@@ -257,10 +269,106 @@
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-09",
    "firstSeen": "2026-12-14",
-   "foundAt": "2026-12-14T19:39:27.827Z",
+   "foundAt": "2026-12-14T23:17:52.648Z",
    "tag": "Software",
    "score": 3,
    "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "36e27b3e8131",
+   "title": "700 فرصة عمل و 2500 منحة مجانية.. مهندسين الإسكندرية تفتح أبواب سوق العمل للشباب بحضور المحافظ",
+   "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBMMTBBVFRzMlVPYjM3QV8yQjlpMWc5WjhDa1pNcWtBcVJvVnJOM3kxTkxtMC12dmktSHh2Q3gwZDUyTm1hQTkwSHYyU1k?oc=5",
+   "source": "جريدة النهار المصرية",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "7e371eaa597d",
+   "title": "ETH4D Faculty Exchange Teaching Stay Grants 2027 (up to 5,000 CHF)",
+   "link": "https://opportunitydesk.org/2026/12/14/eth4d-faculty-exchange-teaching-stay-grants-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Faculty Exchange Teaching Stay Grants 2027. The ETH4D supports teaching activities of ETH scientists or ETH emeriti at partner institutions in low and lower-middle income countr…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "6607eeab002c",
+   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
+   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
+  },
+  {
+   "id": "76aa737c5f8f",
+   "title": "زيادة أعداد الطلاب والباحثين المصريين الحاصلين على منح «فولبرايت»",
+   "link": "https://news.google.com/rss/articles/CBMikgRBVV95cUxPOXZzXzdpYWE4QUdWem5uZmpUUWFScG9LMVg3Umxpb19HSy1nU1YxR19HcXFha1h0WGNmVHE2M3BRTld5aENfa2JYemlmZWlWLWNQZFJsRlczblNDVnl1OEJhNjBWZldlQUxmcWtZdno0NVlFNFhWSkc4TmRBbVVnNVJMMy0yaGs1U3hQa2tzX0hGR3NkV3lJblRkMC1jZFIydERzSEV2YlA4NzBOa2JMNTM0aTlkTmJiUUtmNzc0d2ctel9xZGVOMXNHdWc3R200UkRXUTU0ZEh6dFZwLUphMHRJUlVkQWxrc252Y2Q4Tk9WNmJLb0V3bmQxd1BodEZPUzRiLWxaNTN4U24xRTQ1QUVRQWk5cGhZVGYtQmx1dmNJeFJOMnBvbkhJb0htSU5lVU52R0drSGNFeTlNVFBkeGVzMnFuVWtGSE1WdWZ5ZzZaTzVMdktKYTVxLVBVWFUwMXlFUDJPWjluaTZwR1Q5a1A2NG1BZ0pZWk9acFpZQjV6ZUF2ZVFCMEZvTnhranZoNnp3OXRHWlRFNlpwcGZwa2FaZHVhUERGOXNHeVdoclRSMlNlRkRmSWRlVnJPQnlsd0hFLVhPZlozR3NlUUppUU1TS0Z4UXgtazhFdXhxYW5oUTU0MFFMVGpOelhjRl9wdWJ1STlpRXlfSzNaVWY3TnUzUkVPQnBfbnkxNWpEdENRZw?oc=5",
+   "source": "مبتدا",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T23:17:52.648Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
   },
   {
    "id": "e6aa17614113",
@@ -297,30 +405,6 @@
    "tag": "Course",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-14",
-   "foundAt": "2026-12-14T19:39:27.827Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
-  },
-  {
-   "id": "6607eeab002c",
-   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
-   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-14",
-   "foundAt": "2026-12-14T19:39:27.827Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
   },
   {
    "id": "87399d369e4c",
@@ -477,42 +561,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "Coinetic AI Security turns the built-in Windows Firewall into protection you can see. It shows every program that goes online, asks before a new one connects, and automatically bans attackers who guess passwords or scan your PC. It also sto…"
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-14",
-   "foundAt": "2026-12-14T19:39:27.827Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-14",
-   "foundAt": "2026-12-14T19:39:27.827Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-14",
-   "foundAt": "2026-12-14T19:39:27.827Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "69c207287748",
@@ -3801,54 +3849,6 @@
    "tag": "Software",
    "score": 2,
    "summary": "TranscribeIt turns your audio and video recordings into accurate, editable text right on your own PC - no uploads, no cloud, no monthly subscription. Just drop in meetings, interviews, lectures, webinars, podcasts, voice notes or any MP3, W…"
-  },
-  {
-   "id": "1a866081038c",
-   "title": "EU4Green Recovery East: free online course on circular economy for Ukrainian businesses now available",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxObnIzUUk4dl9BOEJsaUxMY0lfU2FiUUctcVZPcktDeXp3SjFsaGVBdU5sdTNGQjlBUWVsMTBhd21zeEVYa1RaU2tDOW5iNmRmVkc5b2VoQUNKaTNkRkJyaWI3YVlKWm11aFQtMWdiVkJUR3RVNjlXYmQxb1RJLXZORW04MnBhdVhoYlNnVG53OXBhNEhzak5ibmpxSlMxeHpONjNFVEFmVTZiTzdMVW5Zc1k0RGcwbGNwcXdyaFdRT095eEhtRURHNXkxSFNMb1c2dkIzMWR3UWtKRE0?oc=5",
-   "source": "EU NEIGHBOURS east",
-   "date": "2026-11-25",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "0c5245ca7bb6",
-   "title": "Protein Diversification Academy opens free course in four languages",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSnZERnViYTAycm01RGxuaE5jTFJuX1IwUGdWWElCRi1qbzRMSnI5RUdvTFBFbUoyWVlxVmVKbElibDhVbk1TTEVyLVZnYTZZYjVRRy1FTzZxM0pLTUlHeXlzYW9QclNiaE9qZUtCMkFySGVHcmwxaC0xNWEyWTJXMEYwTjNaZ2FrTHI0TjVIUjQ2UjRBLUxxNUhYQktkSUFa?oc=5",
-   "source": "Protein Production Technology International",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "2407c702799e",
-   "title": "University of Glasgow Launches Free Online Course For Crime Fiction Enthusiasts",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXprN3VqR3hBUlJ6bXp4clBZcF8ydFhLajJJS0NhUHlxY0NLS1otZWlYdzFWMXpFTjZSSFNNUWxoaF8tOHoxWExwNnpwVWVyaWoxMFhKb2ltbGxJRXJoMURxUTN3VjNkLVdwVkR3LUZLNGpId3ZLRFpjQ0VhSlBXc0VDZXpPaDVtTmRSUzZ5YXpFMEZjVHhUUFl5MFU0YWVmaTFqVjN6Y2FEeVpZYlA4UVdHQkFmV1VTc1hj0gHDAUFVX3lxTE1oa3Ata3hFV1lHeEpjb3JpWi1HcFdkTVZxdWlZX2hJb1dlNTN4QkNUN01zTTRwTjk0cnFMdERGUTVWaDM3c1YzRTlydFNEOFIybUhYTnNzcmJldmhLaVFVdFhGVWp5aXliSXNqc0xxNzdjTUFqQklqX0pCTnE4RVg2bU5IcUg4UkN4ZjRjVTAtX3FqR2xEMnlkYWk1UC1GdVVodVJ1MlAxN1REbmpYQWtLSEhzUHYxQkM5OVVTUW5faGRJUQ?oc=5",
-   "source": "NDTV",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "b2b1230cfe8c",
-   "title": "SAP Joule Certification in 2026: Where the New C_JSD Exam Fits Halaman all",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX3B3OTZDSG1aRVg0bi1kcnJRYTFNUlBYQW90VzNBNlVYNEhDWWp0eE90c0xOS0J6U21oXzRLWUthNENCVkR6RUYwQzdEeHN5aEczV2sybmVfR0tpZURhdWdVOE5td0dDR3lvaHJ6SlF3c3ZXSG9KczJ3VUNtOUllZ2Y5TktkUUZvVUlBQjBUM3BCcXhpR0F1VWtJdjFRYzZzTEFLS01wYm9zbmVyWkZKcjZmNTlVRVFQenp5SnppaE5aY0JhUEFOME4yaUd6WXRsZmZrRQ?oc=5",
-   "source": "Kompasiana.com",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
   }
  ]
 }
