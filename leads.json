@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-13T20:17:17.230Z",
- "lastMessage": "2026-12-13",
+ "updated": "2026-12-14T19:39:27.827Z",
+ "lastMessage": "2026-12-14",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1,
-   "leads": 16
+   "added": 0,
+   "leads": 14
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 1,
-   "leads": 21
+   "added": 2,
+   "leads": 22
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 403",
    "leads": 24
   },
   {
@@ -36,25 +36,25 @@
    "name": "Scholars4Dev",
    "ok": true,
    "added": 0,
-   "leads": 6
+   "leads": 4
   },
   {
    "name": "Class Central",
-   "ok": true,
-   "added": 0,
-   "leads": 1
+   "ok": false,
+   "error": "HTTP 403",
+   "leads": 0
   },
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0,
-   "leads": 8
+   "added": 1,
+   "leads": 9
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
    "added": 3,
-   "leads": 15
+   "leads": 13
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -77,19 +77,19 @@
   {
    "name": "Google News: Egypt free training registration",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -107,7 +107,7 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 1,
+   "added": 2,
    "leads": 0
   },
   {
@@ -137,19 +137,19 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 2,
+   "added": 4,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -161,7 +161,7 @@
   {
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -185,7 +185,7 @@
   {
    "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -209,7 +209,7 @@
   {
    "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -256,11 +256,263 @@
    "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-09",
-   "firstSeen": "2026-12-13",
-   "foundAt": "2026-12-13T20:17:17.230Z",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
    "tag": "Software",
    "score": 3,
    "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "e6aa17614113",
+   "title": "develoPPP Ventures Lands in Egypt With Flat6Labs, Offering Startups €100,000 Grants - أراجيك",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNktlaHVjeHFVdkJYRjAzRkluRE5rT2ZMaVFhZ05pV29yUTJweklPMHEyNUt0Y1NMZE10cUM3ZVBjelphM3BHRno5cjFlMGxLc2taZG5TZG5jU2tITS10YzdFRzFTdjdOVHdZaDVGc1d4cGItbkZEdVIyY0xISmVUeUlieHdkYjh4dWROVzBkOFNuV0xONGg5ZjRKNTFpaVZnbVk5XzcyblY3QXEw?oc=5",
+   "source": "Arageek",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Grant",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "1332a8c4ef31",
+   "title": "«المعهد القومي للاتصالات» يفتح باب التقديم لدفعة جديدة من مبادرة «شباب مصر الرقمية»",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1aVNmMFFxanRLYUd3cTczcXJSZnpBb1hNc25rcF8wUVFxaVpTYWRpVzRfdHZ4REdRdWtMSW5Mai02SkVhV1YwbzJ3?oc=5",
+   "source": "بوابة التكنولوجيا المالية",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Other",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "264c2d6b639d",
+   "title": "«تعليم القاهرة» تتيح نماذج استرشادية مجانية في اللغة الإنجليزية لطلاب الشهادة الإعدادية 2027",
+   "link": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPamNXSW9FVmFWS01GS01GbGhNdVV2N2xnRkhyQnI3YzlLUWlQVUlBUm8wakEwYS05Ry1qZUJ5VFBHODZlN3B1OTVMeUszYlBGN0JUTnI1a056SGJkd0VYYmp6dTF1dldfaXhmclRTdjRYYjFQUEc3OVdFYUhYcXNaOTdCSW1KNTNsU2tGWTFwQ3lma1FqOGxFUFhRX05nYXA3ZE55YVRQLTFuSEtQd19mZGN2YkNja0JPRlJpS0h6Ykx2eDVaZW1oalNVUmVPdVQzMHZEamJYeGNybFVHSzZOMENyclcwd045U1JJS2VsdWdfTG41MjFSR3h6dm9fVHVlaFdWNnlYY3A3MEloUlY4dHdjUFR1dURXSEZWYWpRMkdseXZHWFhCeXR5OEFlSVJET1A0Tnpmb19ldGpDbmc?oc=5",
+   "source": "الدليل المصري",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "6607eeab002c",
+   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
+   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
+  },
+  {
+   "id": "87399d369e4c",
+   "title": "develoPPP Ventures, Flat6Labs launche funding programme for Egyptian tech startups",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWnZDa01qSzlyekY1SFd4QXlfRnV4YzJmc0QzOGRaOEZjeGFRQ1ZJUlFXaHpHeGw0YXMwMnRfeXNFTGlkalp6dzVUWnRjS2NmS09Fa0NYX2NneGlqWVpTbmNRRHBZZm1QMFdkY01yckNwYmFhOWxYSjdIdzRiSFJDS0lRVzNqRjZVZW9JRTgtRnZfNEVteFplejlqaDhZa0Q5bURaazIxQmxCcXM?oc=5",
+   "source": "Wamda",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6f19eb224c13",
+   "title": "5 مواقع مجانية للحصول على كورسات بشهادات دولية في البرمجة واللغات والتسويق.. اعرف طريقة التسجيل",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9JWk1ZMUdfVFZvMXUwUjZnWGxlU0xXaUQ4MWlUMlJ6NU5HejBCRVFnNHN1elB6ZUwwd295X0taS0pkSmpERWd3bnI4QU5vN2VLdl9nS0hYV1EzSnl6SlNF?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "7a44734cedec",
+   "title": "شباب مصر الرقمية: دفعة جديدة بـ6 مسارات تقنية والتقديم حتى 25 ديسمبر",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE50MTE2WEpmVW5GdS1PWUlLNnhBdkNiU3V5UlNSUkdEYnZ0cDBSSFo3Vkw1OUFpQy04R2FFOGdnUlB4Z3hEZXloR2Vuc1FwcHFnX21xV1EtMVhaY0N2elNiWEV5YmtmbEpCQ1lEVFUtaGpRb0pqcWc?oc=5",
+   "source": "أقرأ 24",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "35ed0707881d",
+   "title": "خلال مناقشة منحة من «الصين».. «الخارجية»: سيتم توجيهها وفقا لأولويات مصر",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45S3UyeXRVQnBZbEQzd0gyX054SmROMXJ5bEx6aWpLUDRxLUpaR2V5SUN4VlQ0aU5POVR2WVNrWFV2dmlmTXRKWTRYa3poQkhlWGNqb1NKWkU5OVp0NkFR?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "d3be3522c53d",
+   "title": "التفاصيل الكاملة لاتفاق منحة صينية لمصر بقيمة 100 مليون يوان",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOSHVyZUZqejlaZUhPM0QtazNjQ2pwTVRnM3J3bkdpS2ZrNXdkeXhLNFJUUzdNV09lMXJidGtMeUdJWVdqS1RtRWZUdmpIaE9Ndll2NFNXYUFHbnpqaXF6LWdRM0w4WF8xa2F0d3ZJYTlLVndqb1FlTm9FZkNibUZXeFJ0R2UzWTJ2NWV4REtOT2xteF9PU2hOalJranBzdGxPUHQwdEwzNlhhaTVnek1NWkczLUp5Wl82b0tJTkdwTVNNOWhYamJkRFZSNWg3YTdzMjc4cUlPc3RSS2xaY3g3bTBhX1lDbVpMRVc3aW5iQ1RWd3BKS0N5MXlWRS11dEk3NVQ0cUpJcFBFcmJsZ1ZBcGY2dUwxS2ZxelRKZlhURlRBMi0yWnRzN2ZVcnZqeUJKdmtpSWFvM1g1a0xteWMzMjJoQXhPRm10b1JQaEFhQUpSUloyZUhKZHJSSENfQVhldTlIVUM2ZG8wSGoxdjI2S2VSUkZEZXd5N0k1czZmaGtmNnpaNEE?oc=5",
+   "source": "جريدة المال",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "4771ae33cdd5",
+   "title": "اقتصادية النواب توافق على منحة صينية لمصر وآلية تحديد المشروعات المستفيدة",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5iUC1mbzNGd3Z1REZkOVdxZ0t3MHdSQkY4YndzYVY4YVJxZjMxajRxd0s2WFRsNjJraDc2bnd1T0NkdHJELWs3ZDlCbkxpLUw2cXJ5T0ViSHdlOFJZUE1LRFY3RUhfdkdmRVNZUVFQVQ?oc=5",
+   "source": "صحيفة اخبارنا",
+   "date": "2026-12-13",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "b4a13b72c45f",
+   "title": "نقابة الصحفيين المصريين تمنح جائزة \"حرية الصحافة\" لشهداء الصحافة الفلسطينية",
+   "link": "https://news.google.com/rss/articles/CBMi1gRBVV95cUxPZVZRazBZTy1qeVhEY0w3RHFNeE5NYzNDVUdKanViMTNWX0U1cW5aQ3hvbXkxVTlTbE1ZdTJlcnZjNndrNU5GNnJXUGhlOGczZlpuOHZQYXVZZWFldDNHVnkycFhKc1JFRmFUbHFNYTc1TFlCT1RSSFB3anRPcURwWUxVNDhhWFZfaExTald4d2R4ZWROMEFja2Y2LWJYeGhjSjZINzVpdWJFQVdpTkZROTVvUzlpb2ZYLXJGbTJ0YkNhblpXM1FzZG04R3NsYzBBbmxOT3ZyRXVYbmhFZ0llTEl5TWhsSzBCMS1ZV2xsNi1FTTlLNnhLa2N5cDBLRUF3dmt5VkY2OHBEY2hrNHNsR1dSellGQWgwZHpHMkZOdnZCX3pqT0pfdFZTZTR1MFJQOHNWVlFrU01wYWVxazBRcDVZTmxHTXd0aGE4cWlXNHZVR0NHblhoQ2t6cU93VHlrbnRwcHpaR3JVUXJmWlhnVWtjTzcya0QzdXlQQ0wxcWJaSEpjNmdqWU1DVnNxaVNhN0s4amhkbFpfWVlWWG5rSGMwcTJ6SjZVVW9RMlNvZWFnTmJURGdrVVhEQ1NKdnFaZE5qNV9tLVN1ak0zUTZDdko1V29VcUZLaEtYVl9qTGRaUG4zdWk2dllkSElxai02OW1JY3l1QUp5UmlrXzlPeGNudFh3T1V5ZHJUMjdOSmZFbVlJWFY3d0J3cU15MnQ2REZudzVJdExPbGl4d0NxRF82YnVzVjR1bEVCdURmY09KMnFBUjhFR0plVHRvaU9MVlZ5THFn?oc=5",
+   "source": "بوابة اللاجئين الفلسطينيين",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6ed762d55041",
+   "title": "بيان صادر عن وزارة الاتصالات وتكنولوجيا المعلومات: المهندس رأفت هندي وزير الاتصالات وتكنولوجيا المعلومات يشهد ختام منافسات البطولة العربية والأفريقية للبرمجة ال 29 بالأقصر بمشاركة 1200 طالب المهندس رأفت هندي: بناء القدرات الرقمية من صميم استراتيجية \"مصر الرقمية\" وندعم الشباب في تحويل أفكارهم المبتكرة إلى مشروعات وشركات تكنولوجية قادرة على النمو والمنافسة عالميًا وزير الاتصالات يدعو الشباب العربي والأفريقي لتوظيف البرمجة في ابتكار حلول تكنولوجية تخدم قطاعات الصحة والتعليم والزراعة والارتقاء بالقيمة المضافة للمنتجات والخدمات الرقمية 150 فريقًا و40 جامعة مصرية في منافسات الدورة الـ29.. والبطولة تفتح الطريق أمام المواهب الجامعية إلى النهائيات العالمية شهد المهندس رأفت هندي، وزير الاتصالات وتكنولوجيا المعلومات، فعاليات ختام البطولة العربية والأفريقية للبرمجة لطلاب الجامعات (ACPC 2026) في دورتها التاسعة والعشرين، والتي أُقيمت بمحافظة الأقصر بمشاركة نحو 1200 طالب يمثلون 150 فريقًا من 10 دول عربية وأفريقية، فيما ضمت المشاركة المصرية طلابًا من 40 جامعة. حضر فعاليات الختام كل من المه",
+   "link": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxNMlgzRV9VYWxBeVI0ak9PSkhBU2pWX3BXNVUwdEJ3YUhBQzE4dXVqbjY2dnQxUDZjSEp1U04tX1FBMUF0ZnB5UklLU2hGSjhvMGh0aG43WlNtMEZhdDNIVVNITDRocWZmSkxlaUVOMkl4R19BYnVaWVRiRXpFTWdMaUxYdnhDTDlIR1BQMER2cEJlVUpTcnlWaHBtTHJ2TjBBOC01eVk3LXBXckZlMWxCd0FGLXdBZWdCWXZCMkRGaFZtTnZoVWVfY1UyM2g1QWZIZWdia3BCS2QyZjJRTng3dzdNNWxLNUc3VkJEd08wTUhCUXN5cjl4aFZlTVh1LTlTU3F4Q2hmZHBjYkowNWpUQlpSSEhfdERrNHA3Wkdsb2tyNFZTOW83TjFCUUNUdHcwLVVxN0ZoZVQ0UmJnNWNTNUhZNUx4RmkwempSWFMyUGFCM0ZzekViSkRWUnd2aWZIdFRhX2tSTURSVVdzcnFFVnJtb01objdFV3RVOHhjYWNaNmtMVXFyYTJpNUdzazNEZnB3cFZ4SVpyWjN6c1BfTFZzdUM3by1ISXZpdFIxUUI2MFJONjdEWXVYZlctdElFTzRXNFVZZlBGNnlQX0lzOEJqcVBqSktZZlRDSEQ5X0VWeTdSUWNVMllueGRMSThwUHpoOV8tRzdOcUVveXo1WjNtbVJ2SUhnOTU4NHM3aTFDV3VoajdxQkR2MnhnS25rT2FmVWdwZmVfZGdYNEtOR0NsRndBZWx6YVF1MXA3MDVaSmtZQzBlLTlvOWtuVFk3Vm95d3ZRVkFtLVhWajdGLXZ3QlJaazlqeGpLOUJRQ2IzR2FCU2dQN2ZLcllUXzVhMml6NkdSRTRLNmxnSFVzWi1tRkgyZWx6bEpCdVFpTDFZS0lMTDJYdkJB?oc=5",
+   "source": "Facebook",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "1c93686cbc1c",
+   "title": "Top 7 Free Microsoft Courses To Upgrade Your Resume",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81MFU0cUc3dEUtVzJMQnBOeFE1Sjk0T1RNMTFLQkZlR0FyUnNSRGw4R1pCZFZITlY1VHE2MGpkRFZ4dTh6ODN3NVlaeDFHRmRndWFHMWJmZ0pNM29Wdk5wdTRnSlhDaE9DOGc?oc=5",
+   "source": "Simplilearn.com",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "fb7e4e519939",
+   "title": "شريف الأسواني يطرح مبادرة لتحويل الإسكندرية إلى مركز للتسوق والسياحة والاستثمار طوال العام",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxOZnhLWVBXVGZjTUs0TzhCVU1uc3JXek1OU002aWh6S2ZoaGR3ZC1iTTJDS1czd191TkdXTHhRMzdxTF9hNEk1b19LOFB1ZlN5WTJXYmZQaWJFa1B6ZGVUa1Y4c0taeFBWQlJtR0NNSFUxM3JlRUFhV05RUG1Rd29XZkJFeU9fWnZNVWpDN0RRMFE3U2sxNmRlVDIzMDc3Vmd5aGx6dE44R1BrdjNBdVpfazRsMDlIUXY2bGNJTDVvME9lMG8wQjFybjZQQ1BuUXJxMTRSWTZqVGxvblA3UXRRYXFyRHZWcUpLV0h4NVZVam5meEZKMGpWc3ZCSVZud1pkbHdZRGdIa2R3N0xCWGl4bWFzX1B4b0tRSzRFNXZiSnFhUlFiVzNlZUpmclFqcVdSdW9VMmZyczI1T2dpMEg0MDVMSVFWVnlxWWJmQkNBcmx5Vy1oZXZJZ016N083VHFJZUROOTNhc2MxM1VuUlVLTWtGT3JYS1R3amZnOXM1RjZldFlONkhVX29PbXBzRTNBSWNRdkVn?oc=5",
+   "source": "جريدة المال",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "12becd115075",
+   "title": "2027 Richard C. Longworth Media Fellowships: Journalism Grants of $8,000–$15,000 for Chicago and Midwest Journalists",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5YZTJfWE5DQnNicnhvLURvM29uOXg0ZXFwQWxQRWdOLW1QN3psbkNVT3UxcmJzVjJMcXlUSlY3Q3NkUFVfSG9LTVNybjZ0cl8tMVRoZk9YNkhtaklCNnNiU3VvWnJILVplbF9RdjZWSUtXYVpua3c?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-10",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "0a45fb544db5",
+   "title": "David Sainsbury International MSc Scholarship 2027 in the UK: Fully Funded Master's at the University of East Anglia",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBhekVWVHJ0dGJtd21PLWpZRGpRZGY0TWt3MGFOamlwNXIzWi0yVmJONXAxbDdaR0FTTXBJWGJrS2dtN2pybUo3TWlILW4wU2dvS0M4eU84LVFQeDVFZlhwZ0NsbDByYURCaEE?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3e80093fe447",
+   "title": "Coinetic AI Security (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-coinetic-ai-security-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Coinetic AI Security turns the built-in Windows Firewall into protection you can see. It shows every program that goes online, asks before a new one connects, and automatically bans attackers who guess passwords or scan your PC. It also sto…"
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
+   "id": "f08408fe2e36",
+   "title": "piDock",
+   "link": "https://www.giveawayoftheday.com/pidock/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-07",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
+  },
+  {
+   "id": "12685e430d48",
+   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
+   "source": "ANSA",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-14",
+   "foundAt": "2026-12-14T19:39:27.827Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
   },
   {
    "id": "69c207287748",
@@ -273,30 +525,6 @@
    "tag": "Course",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "1ea747148277",
-   "title": "TechLeaders: Critical Emerging Technologies Exchange 2027 (Fully-funded)",
-   "link": "https://opportunitydesk.org/2026/12/11/techleaders-critical-emerging-technologies-exchange-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-13",
-   "foundAt": "2026-12-13T20:17:17.230Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "Deadline: February 2, 2027 Applications are open for the TechLeaders: Critical Emerging Technologies Exchange 2027. The TechLeaders: Critical Emerging Technologies Exchange (TechLeaders) is a professional development exchange program for em…"
-  },
-  {
-   "id": "6607eeab002c",
-   "title": "The United Nations Convention to Combat Desertification (UNCCD) Land Heroes Initiative 2027 for youth-led/serving organizations (USD 1,000 grant)",
-   "link": "https://www.opportunitiesforafricans.com/the-united-nations-convention-to-combat-desertification-unccd-land-heroes-initiative-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-13",
-   "foundAt": "2026-12-13T20:17:17.230Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Application Deadline: 15 January 2027 at 23:59 Central European Time (CET). Applications are now open for the 2027 United Nations Convention to Combat Desertification (UNCCD) Land Heroes Campaign. As part… The post The United Nations Conven…"
   },
   {
    "id": "e28467116be1",
@@ -404,42 +632,6 @@
    "foundAt": "2026-12-13T20:17:17.230Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-13",
-   "foundAt": "2026-12-13T20:17:17.230Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
-  },
-  {
-   "id": "f08408fe2e36",
-   "title": "piDock",
-   "link": "https://www.giveawayoftheday.com/pidock/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-07",
-   "firstSeen": "2026-12-13",
-   "foundAt": "2026-12-13T20:17:17.230Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Win one of the 200 licenses for piDock! The AI Organizer sorts your existing desktop clutter into sensible categories with one click, entirely offline — nothing about your files ever leaves your machine. From there you can build out whateve…"
-  },
-  {
-   "id": "12685e430d48",
-   "title": "The “Light of My Eyes” exhibition in Cairo for Italian Design Day",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOV01vUzNPcTJmTVZ4M1h4c1hnWEV2T0FCbUlqTnVLWUx3T0JuMWE4RnItY0dZb21OSWdwMEZzX1o2OWwyMXBWTlFqdWNkSGpVMXQyRnNGbEtza0ZLX05BSTg5S3ZDMFR5Qy0yYXU2bzJSa1VISWk1Q0N3WnBnSGZfcHVDMXJYV3JCUzNGREUxNXVmNThldC1qVU95R25zTFlrdVZySkhCMEZOb0V3eEZoTkxBWDdwMGZCX1QtWDA4b0YwR1NwSXVKZG5tVGMtYXhfNkloZU5UZm1ldHc2c002OXBhVHVqOWJzOEtPc295M0Rzd21KRnFTRWN6RVdHRlhpcVRr0gGDAkFVX3lxTE5XTW9TM09xMmZNVngzWHhzWGdYRXZPQUJtSWpOdUtZTHdPQm4xYThGci1jR1lvbU5JZ3AwRnNfWjY5bDIxcFZOUWp1Y2RIalUxdDJGc0ZsS3NrRktfTkFJODlLdkMwVHlDLTJhdTZvMlJrVUhJaTVDQ3dacGdIZl9wdUMxclhXckJTM0ZERTE1dWY1OGV0LWpVT3lHbnNMWWt1VnJKSEIwRk5vRXd4RmhOTEFYN3AwZkJfVC1YMDhvRjBHU3BJdUpkbm1UYy1heF82SWhlTlRmbWV0dzZzTTY5cGFUdWo5YnM4S09zb3kzRHN3bUpGcVNFY3pFV0dGWGlxVGs?oc=5",
-   "source": "ANSA",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-13",
-   "foundAt": "2026-12-13T20:17:17.230Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
@@ -3656,193 +3848,6 @@
    "foundAt": "2026-11-30T00:37:12.108Z",
    "tag": "Course",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "bdb93b8478fb",
-   "title": "Delphi Computech to Host Free Live SAP Career Webinar for Freshers and Professionals on 12 December 2026",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOakhNREwweTZ5UTZPRF9lR0ltd01LN2FIU0lyYWRaMWtKS0R0bzJEaDdzQWhaUy1uUVNBUXJZS2I2ZUNBZWZ4WDRFMUpfWmtrYUhmWFk0ZkIxcTVRdjN5bUREcHpHUllLdmhpSjcwNFJNa1poMzllTHBfRFBfczh3YnZSSTZjN1hHUjE3OWlwRWJiV3Z0NnhZYWlNd0hUTmluVW5VQTZtWFRzNHdnSGZubWxTOEJGRzBjOEZseHl2ak9HTFA1dHBjbl9VZGNEU3BuQXJ6bnc1VHg0cnlvTW5uSw?oc=5",
-   "source": "Issuewire.com",
-   "date": "2026-11-21",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "b9abed910dc5",
-   "title": "Top AI Ethics and Governance Certification Courses 2027 - AICERTs - Empower with AI Certifications",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYVZtSDdVQ1FWS2xTOXlmQzFPMGNoZlhOWk5FRFRFRWJuOUxiVS03N2laV19BYkRBalFsQlJtZk5zVVVybzIxaFVVX2tmd3BTemJud3NIaGE3WWxUdWRwZkZubGNtY0VHLWF1VmFwUVU5ejZUYldrQjJLWXl0WTluWTQwNDhsZXdlT2RMcUdR?oc=5",
-   "source": "AICERTs",
-   "date": "2026-11-17",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "86d6d1e600d9",
-   "title": "Online IIM Courses & Certificate Programmes 2026: Fees, Duration & Eligibility",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hdl9ZU2JONkV5cmRQZ2xzOTFoLVp6MmtiZWppeE5EdEE4d1owcGN5NUtQMTMyLWhKMTZkQXJIMzNETTlrRkh3YjUwRmQ1OUZfVGxRNHdQUEpJQXEzVGpRTjJUXzg3Vl9vcXc?oc=5",
-   "source": "PW",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "b29013c71f3c",
-   "title": "Apply Now: Fellowship for Advancing Science Journalism in Africa and the Middle East",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOEJOTktmY2lJV3cxX2kxVkVwNmpXODhKYzMzdXg4WlJseURfNXlYODF4Qmc5TzJ1TlNTUFNiWUZqdXlEeE9uMGhudXFlLTVtaXdFSjR5RnFoTmV0Z014VmpGN0xFWG5HWUUyLThZN0Rycklnd0p0dkJVb3NBOWVHTm9Xa01ob3BLWWhpRlpUMFpCdUdoZE40bnJYQTg0akMwOEFpT01VbkpmaXhIYWNiMG1n0gG3AUFVX3lxTE5mQUlSX2lXTWxnSXZDZGU2OG1zWTZPdkh0QmNzUTJ4aU9hQWJ6aWw1elFLdXdlVEtEampFdWswdmZ6MkNhbWxYV0ZDYTAzS3Bmd2hfOHhxLWlZQnh5YTNzRXJrRDI2V1FqVHpOaGQtWFN4M0hjVlo3TFAyUlRuQlo1dzQ4Z0kxVjdlU3o4X2xrTTZRX0Q1OHpWY3Btb2RWNXNiMFNKeDhFRGI4SGRrOFZnYmtwN3R3dw?oc=5",
-   "source": "fundsforNGOs",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "5d537ff8563a",
-   "title": "المصرية للاتصالات تشارك في ملتقى التوظيف الأول لمبادرة «الرواد الرقميون – DIGILIANS» | صور",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82VzRSNkdNQ3JZQmxCS3YzSGVGVW5STlpiaFJ6X0JMMkpWcDFpSEE4WVh1RkJ0OHUzUXMwWlBhYmVMR2M2VmlGZ0ZMUHJrX2RFUTlMaDNn?oc=5",
-   "source": "بوابة الأهرام",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "cb1dae13506c",
-   "title": "«معهد تكنولوجيا المعلومات» يطلق مبادرة «أثر» لتأهيل أكثر من 500 أكاديمي بالجامعات المصرية",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tSE9PYlZUR3B1dGktdWUxWTIzbFFTOHg0VlNpRndZOGM1R3B1RjlFT21zVUptbTVHalRJNTZwdWVkQWdWUFBuSTd3?oc=5",
-   "source": "بوابة التكنولوجيا المالية",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "8daba1a55b6c",
-   "title": "أكاديمية الفنون بالإسكندرية تطلق ورشة للتأليف المسرحي ضمن مهرجان المسرح العربي",
-   "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxPX1BaNW1WUHAtTUN5UXJOQjJ1U01yY3JMcmh5WC1ES2JoZUQtZjJqTl8xSUtLaWFVdjdhanF3MkNmUjRBek1yaGppU1lBX3pZZmN2WFZ5RFUtdjU4cldxRFNtNVpGRWdsRXZCTGliQjFJejBRQzdPUlpzbFhGaWlNRngyMzc1Q0pkUmNoUWFvaEVfekJXUlVOOW5xMFBmZXlZclhlVno3THViZTNVS3lBOVZSVUljMGllZ1VkVEN3djB6MTNaY08yMll1U2YzNDBtYnE5Zl9LUGJVUTVReVZaMFY5ZENWOEdWdVNLd2lTS0I0aWRfcGtiVVdoVmY3RTl4dHVNUGk3bENqSXR2R0JfTDVOT0V4RVV2NXNBeDl3RHdxLXVnNmE5aGl0QURJNjRqbWswNUJEdWF2QmVzbUJidkRXZnF2ZFNTSDhSV3ljZjJzdTVGV2swRDR6aDhWY2NxWVl0cndyZmd1SVBCVVhKUF94ZkNBSWZ4d2N0ZllB?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "01119d60d0ea",
-   "title": "إيلي الصعيبي يكشف لـليالينا عن كواليس فيلم ورشة بمهرجان القاهرة السينمائي الـ47",
-   "link": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxOMXJqMVgxWnF1RVdYQmtCNm1zSGFEOFdXQXRrNnZtczl2S0VGdk1sRW5ZcnM2UVZ6S2hKbkl2SXhnM1plNUZzbk0td2I5RExWRE9hTmdsT1dLVzhBVU93UVFtUHJYZmN2MVpod3dKekxJUG5TZFNhTDBvbndLM0h1Z19YbTEtRTlsenp3LUZMN3RDejRKUzgxTHVxYXJOaGlFZXlfNFJaYXY5SEN6OGhFN0RRdlllNjMxLWlyeEFOQlA5SXZVY0xCcmlNRUg0QXFzMXdLUk44TVhtWjh4SzY4MnBZSkh1ZEMxWWZ3Wlc2T1AxcllwTDh3bmxpMncxUGxubW9vbEN3ZjdtMXRCdUdENVExeWk2eUtleFRhUExhcGJldWhqWkZCQUppcVNBaVFkTGRuR2lGZzY0Q2VZTm9uUERyODhtbUlhYmlReDdhUTJMSWx6Nzd0RFhjckFkVm5uSm9kSkRfVTUxRnBqeC1hME9jeW0yclJnWkNQaW9oNzFmM1BSYUtJbUlEc1pOLXFDQmhxUExNbGJsV2pOYWNFLUdVYWgwTmFLT1dXX3EzQ0hJWEVGZjlqZmstODgxTDBGLWdVODhDZEVjRllnOGsxRWFWZzBlcGk2UDlhWGtpV3BVNWV2eHpHS20zeEctWDVBSUE3dlBxOHhFeGhSOS0wUV85QWdNTFc0cEJTbVhvTGU2N0ZXX2txOElIZ2kxVHhnYW52TmdCekZLSXFYNWZxcnFmVWdkWXFjNENSSHp4a3VnYkxjVVhud2MxV1RIZkc5WFJCRHdzR0JubzBFXzdyYlRXOUtsWFHSAecEQVVfeXFMTjFyajFYMVpxdUVXWEJrQjZtc0hhRDhXV0F0azZ2bXM5dktFRnZNbEVuWXJzNlFWektoSm5Jdkl4ZzNaZTVGc25NLXdiOURMVkRPYU5nbE9XS1c4QVVPd1FRbVByWGZjdjFaaHd3SnpMSVBuU2RTYUwwb253SzNIdWdfWG0xLUU5bHp6dy1GTDd0Q3o0SlM4MUx1cWFyTmhpRWV5XzRSWmF2OUhDejhoRTdEUXZZZTYzMS1pcnhBTkJQOUl2VWNMQnJpTUVINEFxczF3S1JOOE1YbVo4eEs2ODJwWUpIdWRDMVlmd1pXNk9QMXJZcEw4d25saTJ3MVBsbm1vb2xDd2Y3bTF0QnVHRDVRMXlpNnlLZXhUYVBMYXBiZXVoalpGQkFKaXFTQWlRZExkbkdpRmc2NENlWU5vblBEcjg4bW1JYWJpUXg3YVEyTElsejc3dERYY3JBZFZubkpvZEpEX1U1MUZwangtYTBPY3ltMnJSZ1pDUGlvaDcxZjNQUmFLSW1JRHNaTi1xQ0JocVBMTWxibFdqTmFjRS1HVWFoME5hS09XV19xM0NISVhFRmY5amZrLTg4MUwwRi1nVTg4Q2RFY0ZZZzhrMUVhVmcwZXBpNlA5YVhraVdwVTVldnh6R0ttM3hHLVg1QUlBN3ZQcTh4RXhoUjktMFFfOUFnTUxXNHBCU21Yb0xlNjdGV19rcThJSGdpMVR4Z2Fudk5nQnpGS0lxWDVmcXJxZlVnZFlxYzRDUkh6eGt1Z2JMY1VYbndjMVdUSGZHOVhSQkR3c0dCbm8wRV83cmJUVzlLbFhR?oc=5",
-   "source": "فيديو ليالينا",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "2b08ccd52c85",
-   "title": "«المصري أصلي».. مبادرة بالقاهرة لدعم المنتج المحلي وتنمية مهارات الشباب",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBRdFJZRWQ5VkNfLS1EV2VnUFFsYjJvYlFqc05Uak9hS3QzYU9MeWRmenUyTF9fYTNDeUgzbWFyY3U2WkI1cU51RUxXTThXUQ?oc=5",
-   "source": "بوابة روز اليوسف",
-   "date": "2026-11-25",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "ac8db110af60",
-   "title": "VidiFab Streaming Video Downloader 2.5.1 for Win",
-   "link": "https://www.giveawayoftheday.com/vidifab-streaming-video-downloader-2-5-1-for-win/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Tired of downloads expiring, shows leaving your watchlist, or ads interrupting your favorite series? VidiFab Streaming Video Downloader is a desktop app for Windows and Mac that saves movies, series and originals from Netflix, Disney+, Hulu…"
-  },
-  {
-   "id": "cea6a6a417ba",
-   "title": "Tipard DVD Creator 5.3.32",
-   "link": "https://www.giveawayoftheday.com/tipard-dvd-creator-5-3-32/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T00:37:12.108Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Tipard DVD Creator is a Blu-ray and DVD burning program to create any video and audio into a Blu-ray or DVD/folder/ISO file. It supports many popular and rare video formats. You can also edit your video, such clipping, cropping, upscaling, …"
-  },
-  {
-   "id": "753a74951eea",
-   "title": "Harry Frank Guggenheim African Fellow Awards 2027-2028 ($10,000 grant)",
-   "link": "https://opportunitydesk.org/2026/11/28/harry-frank-guggenheim-african-fellow-awards-2027-2028/",
-   "source": "Opportunity Desk",
-   "date": "2026-11-28",
-   "firstSeen": "2026-11-30",
-   "tag": "Contest",
-   "score": 3,
-   "summary": "Deadline: January 15, 2027 Applications are open for the Harry Frank Guggenheim African Fellow Awards 2027-2028. The Harry Frank Guggenheim African Fellow Awards (formerly the Harry Frank Guggenheim Young African Scholars) recognize African…"
-  },
-  {
-   "id": "8c71610bf7a8",
-   "title": "Ertegun Graduate Scholarships in the Humanities at University of Oxford",
-   "link": "https://www.scholars4dev.com/ertegun-graduate-scholarships-oxford/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-23",
-   "firstSeen": "2026-11-30",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": "2027-28 Ertegun Graduate Scholarships are open to students from all countries. The scholarships cover full course fees and a living-costs grant for a full-time Master's or DPhil in the humanities at the University of Oxford in the UK. Deadl…"
-  },
-  {
-   "id": "7855c8f87aae",
-   "title": "Mastercard Foundation AfOx Graduate Scholarships for the Oxford MBA",
-   "link": "https://www.scholars4dev.com/mastercard-foundation-afox-graduate-scholarships-oxford-mba/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-16",
-   "firstSeen": "2026-11-30",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": "2027-28 Mastercard Foundation AfOx Graduate Scholarships are open to Africans who live in Africa. The scholarships are towards the full-time MBA at Saïd Business School, University of Oxford, and cover full course fees plus living costs. De…"
-  },
-  {
-   "id": "d3311cd3a4e4",
-   "title": "450+ Free Google Courses with Certificates & Badges [2026]",
-   "link": "https://www.classcentral.com/report/free-google-certifications/",
-   "source": "Class Central",
-   "date": "2026-11-23",
-   "firstSeen": "2026-11-30",
-   "tag": "Course",
-   "score": 3,
-   "summary": "Google runs more than 450 free courses with certificates and badges, across Google Skills, Kaggle, Skillshop and more. Here's the full list, and where to find each one. The post 450+ Free Google Courses with Certificates & Badges [2026] app…"
-  },
-  {
-   "id": "098287582fad",
-   "title": "AUC Graduate Fellowships 2027: Fully Funded & Partial Master’s Funding in Egypt",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05WktubGhuNXlmblp0YzdqZVdScC1jMmR4LWlya1lkSGY4b2c1SGpoZkk0dzNDOGl5VVBreFBqMTZUT2pyaVBnc1FtazhnQkJfOVJENnVkV1lNZ2wtRE8xSjZ4ZFh5MWRPSkE?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "tag": "Scholarship",
-   "score": 3,
    "summary": ""
   }
  ]
