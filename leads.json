@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:27:03.297Z",
+ "updated": "2026-12-16T01:29:36.741Z",
  "lastMessage": "2026-12-16",
  "sources": [
   {
@@ -11,19 +11,19 @@
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 3,
+   "added": 2,
    "leads": 23
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 4,
+   "added": 1,
    "leads": 28
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 6
   },
   {
@@ -41,13 +41,13 @@
   {
    "name": "Class Central",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 1
   },
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 10
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "We Work Remotely",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 19
   },
   {
@@ -83,7 +83,7 @@
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -101,13 +101,13 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -137,19 +137,19 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -251,6 +251,90 @@
  ],
  "leads": [
   {
+   "id": "25aac8a01e23",
+   "title": "ExplorerFocus 2.2.9",
+   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "104c7c48b711",
+   "title": "موعد غلق باب التقديم على وحدات الطرح الثالث من مبادرة “بيتك في مصر” للمصريين بالخارج",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTHVidTBwZEV0dFRCZlFkTnlET1pGbUFkaWUwbkR5Nk9OVTJsQ1gwdUFNMXF4UnBjYkkxVDZXN0tNZU8xR3gtanFsS21WX2piWG1hMy1xWVBOdHFJOGdOOVllam1wNVgydnhMSTJpZWREcHpoaXFEbGRPTzViVXo1SmlxYmRVT0luV053NGlsazhBVkpSc3RkUU40MUtiVmhBMGZQTUtEV3pCN3c4ekNF?oc=5",
+   "source": "الجريدة العقارية",
+   "date": "2026-12-13",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Other",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "4d59835d4d1d",
+   "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
+   "link": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-middle income countries. The visiting scienti…"
+  },
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "c3248fb4c209",
+   "title": "Claude Corps Fellowship 2027: Earn $85,000 Salary to Build AI Tools for Nonprofits in the United States | Anthropic and CodePath Fellowship",
+   "link": "https://opportunitiesforyouth.org/2026/12/15/claude-corps-fellowship-2027-earn-85000-salary-to-build-ai-tools-for-nonprofits-in-the-united-states-anthropic-and-codepath-fellowship/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The Claude Corps Fellowship 2027 is an exciting opportunity for early-career individuals who want to use artificial intelligence (AI) to create meaningful social impact while developing valuable professional experience. Offered through a co…"
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T01:29:36.741Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
    "id": "eb86b0e5b76d",
    "title": "Opportunities for Africans: Global Jobs, Fully Funded Scholarships, Fellowships, Internships and Grants",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNR1hWQlJ0aTRBb3NMVFdKZjBFSGxhS1dNZHhRSW5DNU5jZGVJS3c3Ul9Pd3JDdzMwdnNhSkI1OV85dDctYmstREpVV00yMTdKVlpHWGZfdnpBbWlweW53QnY5bXNsR0dscmpkd1VxODQtaFdRWHhPMmJrOUNHbFRHcVptTlg5Y0ZtYkhZdjhNb0wwdXhMRnRNZVA1LTc5MEstbUxlbnI5TnM1YmZfYTAyYTRVV1M1dkNrWHpVNnV6ZmFKZlh5bXZkSkhtMEFwSHBmQUIxajRDYw?oc=5",
@@ -311,18 +395,6 @@
    "summary": "Google runs more than 450 free courses with certificates and badges, across Google Skills, Kaggle, Skillshop and more. Here's the full list, and where to find each one. The post 450+ Free Google Courses with Certificates & Badges [2026] app…"
   },
   {
-   "id": "25aac8a01e23",
-   "title": "ExplorerFocus 2.2.9",
-   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-09",
-   "firstSeen": "2026-12-15",
-   "foundAt": "2026-12-15T23:27:03.297Z",
-   "tag": "Software",
-   "score": 3,
-   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
-  },
-  {
    "id": "ab822fa5b108",
    "title": "FansAPI: Technical Support Engineer (Laravel/PHP)",
    "link": "https://weworkremotely.com/remote-jobs/fansapi-technical-support-engineer-laravel-php?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
@@ -333,18 +405,6 @@
    "tag": "Job",
    "score": 3,
    "summary": "Headquarters: Tallinn, Estonia URL: https://fansapi.com Contractor (B2B), remote. Europe or the Americas preferred. We mainly need coverage of US time zones. You're a developer who likes helping customers of every technical level, from seni…"
-  },
-  {
-   "id": "4d59835d4d1d",
-   "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
-   "link": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-15",
-   "firstSeen": "2026-12-15",
-   "foundAt": "2026-12-15T23:27:03.297Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-middle income countries. The visiting scienti…"
   },
   {
    "id": "73208e234552",
@@ -359,30 +419,6 @@
    "summary": "Application Deadline: 31 January 2027, at 11:59 PM CAT. Applications are now open for the 2028 University of Global Health Equity (UGHE) Mastercard Foundation Scholars Program. The Master of Science… The post The University of Global Health…"
   },
   {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-15",
-   "foundAt": "2026-12-15T23:27:03.297Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-15",
-   "foundAt": "2026-12-15T23:27:03.297Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
-  },
-  {
    "id": "6be4510b75e7",
    "title": "Gender Justice Organizing Fund 2026: Apply for $10,000 Bread & Roses Community Fund Grants for Community Organizing Groups",
    "link": "https://opportunitiesforyouth.org/2026/12/15/gender-justice-organizing-fund-2026-apply-for-10000-bread-roses-community-fund-grants-for-community-organizing-groups/",
@@ -393,18 +429,6 @@
    "tag": "Contest",
    "score": 2,
    "summary": "The Bread & Roses Community Fund is accepting applications for its 2026 Gender Justice Organizing Fund, which awards $10,000 grants to groups that use community organizing to advance gender justice at the local, state, national, or internat…"
-  },
-  {
-   "id": "c3248fb4c209",
-   "title": "Claude Corps Fellowship 2027: Earn $85,000 Salary to Build AI Tools for Nonprofits in the United States | Anthropic and CodePath Fellowship",
-   "link": "https://opportunitiesforyouth.org/2026/12/15/claude-corps-fellowship-2027-earn-85000-salary-to-build-ai-tools-for-nonprofits-in-the-united-states-anthropic-and-codepath-fellowship/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-15",
-   "firstSeen": "2026-12-15",
-   "foundAt": "2026-12-15T23:27:03.297Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "The Claude Corps Fellowship 2027 is an exciting opportunity for early-career individuals who want to use artificial intelligence (AI) to create meaningful social impact while developing valuable professional experience. Offered through a co…"
   },
   {
    "id": "67becc35de93",
@@ -489,18 +513,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": ""
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-15",
-   "foundAt": "2026-12-15T23:27:03.297Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
   },
   {
    "id": "8b890ab28ff5",
@@ -3835,18 +3847,6 @@
    "firstSeen": "2026-11-30",
    "foundAt": "2026-11-30T01:55:37.929Z",
    "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "1dc68af2ac7d",
-   "title": "How to Apply for the Fully Funded Commonwealth Shared Scholarship 2027 -",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUHBhU1pmbnF5RXUyOHRoRXBKd2xoQ3ViRGxjMk9BcU90VUJ2WkZKTl9pN2lTaXA4RVduYWJJbDVCTk13eERaVWFYbzZNZ2tTUS0tRnJndnZ1aDZhNFZJdVZqNnRLLWFCbzRRcWpLVmRmM0xNUFRTYnBmdjNzVUtPS2dndm96c2tGWkpPYXhoOXRWY080TnZ0eXRxcVh5U3FlRWc?oc=5",
-   "source": "MSME Africa",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
    "score": 2,
    "summary": ""
   }
