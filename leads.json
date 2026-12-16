@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:36:06.295Z",
+ "updated": "2026-12-16T16:16:56.622Z",
  "lastMessage": "2026-12-16",
  "sources": [
   {
@@ -11,14 +11,14 @@
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 3,
+   "added": 2,
    "leads": 24
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 2,
-   "leads": 29
+   "ok": false,
+   "error": "HTTP 403",
+   "leads": 28
   },
   {
    "name": "Opportunities Circle",
@@ -40,21 +40,21 @@
   },
   {
    "name": "Class Central",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 403",
    "leads": 1
   },
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0,
-   "leads": 10
+   "added": 1,
+   "leads": 11
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 3,
-   "leads": 11
+   "added": 2,
+   "leads": 10
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -107,7 +107,7 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -137,25 +137,25 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 4,
+   "added": 2,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -245,11 +245,155 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1,
+   "added": 2,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "25aac8a01e23",
+   "title": "ExplorerFocus 2.2.9",
+   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-09",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Software",
+   "score": 3,
+   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "6c3f0a64f6b3",
+   "title": "NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95TkdEU1Q2cGE3SThaMDFuSXVTRFBqcUxZZkdOU3VqTXVQZG1sbnVrSThCandORjRkcV9zc29tYmtMNnNlZ2EyS1VrcDVocG1FWjVpRUM2Y0lfeUtRQjNlWXFhZ0c0Tko5?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "d83660ba5b85",
+   "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
+   "link": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour market policy. Fellows may produce new academ…"
+  },
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "bd89c52d7eca",
+   "title": "Windows Speed Tuner (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-windows-speed-tuner-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Windows Speed Tuner speeds up your PC in a few clicks — it tames background services, trims startup, frees RAM and applies safe Windows tweaks, with every change fully reversible. Over time Windows slows down: too many background services, …"
+  },
+  {
+   "id": "fba70217c610",
+   "title": "Logistics Analyst Salary: Your 2027 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CSjN5dDFHMXI5eFVVZU1tVVBoZlBBOXNFQlN3YmhITkwwZHBneEcxUGFnQ29oOHdlVEw0V29wb3pDdzJWWGFBS1h4bmhSRE1BUGF1M1R0MWVzM1RqdDZQT3cwbFNQZ1E0b2c?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "a38e07712a31",
+   "title": "البنك الأهلي المصري يشهد احتفالية تخرج الطلاب الحاصلين على منح دراسية بأكاديمية السويدي",
+   "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOckZ4Mmd1RTRxVEtmUkJYbWQtUVp6ZzJCSmN4R0paWmNiR2ZmX2pCckt2eUNkTGZIb00xaDV1SUJub2R3NHEwbVRHTGJEMzE3R0tiYlc4MzBPZ09qQndWbm9jNUtOcndHZjhlTV9jb3J2T3YxMVNUY1c4WWZCU3Y0dTd3XzVCZWJ6QktqdVRvQ3FvYzVvcEZIa2tKZWp6WFM5Z3o4amNYOFBIazN3b2JiSzljNXRSSGFIOGxGdEo4UkZ2dUJZeTQ3TjRzYi1odzl0bDFFaVpHVEdTUFJaOFNaUVdMYmsyaVNLZFdjaFlidS1jeGpmUnpIdGJTWWFmQmhVOEhQRnF6cURUSHpDdFBQR1o2b3dFbkZ0elJoVGJIMk42SmllanUwWlZ3X3ZlTlh6SV9qRERuNUFYSHA2R3F2V1h5dWo4ZVF1MHp0eWszYW1DckNxYlJjcmlmMjhrWW9nbzRVdjFhUklRT2txZzNGV1FqbXNsemZfSEg2bHRWSnhya0dsT0E?oc=5",
+   "source": "جريدة المال",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e59f94ffff00",
+   "title": "البنك الأهلي المصري يحتفل بتخرج 125 طالبًا من الحاصلين على منح أكاديمية السويدي للتعليم الفني",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1nZVZobWNURW1aTGUxdWZoYUlOVGNKa2VYdDFsdUJ3V1p4R216MmR1cWNNa2hDQ0hvQVdtNEJia3hDdTZYczRsRm1ZZUpkUGlLQU93?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "58f5dd08d892",
+   "title": "12 Egyptian deep-tech startups graduate from ITIDA-backed accelerator",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQN3lBVEdBcWxkUFNKOUs5YmdmdkRCUERRd0pXOHQ5b19sd2pOeDlYckRuS3BqaW9GR3pQUHR3YUxUNDVMdDkzRlRTbGpkeVJVSjI5UXZiQ2dIdVlDN3gxMW9yanA3NXNYOUtPM0N4cWJYSzloU0RraUM2TlliT2lYSmZTcWRxUFplaTk0TVpLcXhRaF8xUkxDZ0xuOFBUaktoYVN5MS15SlJZM1Nn?oc=5",
+   "source": "Egyptian Gazette",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "21cd3e312338",
+   "title": "Explore the Economy of Francesco Academy Fellowship 2027–2028: Applications Open with Research Grants of Up to €7,500 for this International Research Opportunity",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WajYyak1DdTF5QWpXdzFLV1RVUlZuQkhRMEVWUWlPTmFYNy1jQXB5aVBocDJIeERncnFtZllKZVNUb3JOTVJ0Z2RINjVvaXIwYUg3SW5GQ0RZdlFYNFI3c1YyeDYxeTBJNTZUVWxVZw?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T16:16:56.622Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
   {
    "id": "3d1208d780a7",
    "title": "منحة مجانية لمدة 4 أشهر.. تفاصيل مبادرة «شباب مصر الرقمية – برنامج الجاهز للتوظيف» | آخر موعد ورابط التقديم",
@@ -285,66 +429,6 @@
    "tag": "Scholarship",
    "score": 4,
    "summary": ""
-  },
-  {
-   "id": "25aac8a01e23",
-   "title": "ExplorerFocus 2.2.9",
-   "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-09",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T14:36:06.295Z",
-   "tag": "Software",
-   "score": 3,
-   "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
-  },
-  {
-   "id": "d83660ba5b85",
-   "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
-   "link": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-16",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T14:36:06.295Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour market policy. Fellows may produce new academ…"
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T14:36:06.295Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T14:36:06.295Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
-  },
-  {
-   "id": "e81f4dbd7d1f",
-   "title": "CERN Opportunities 2027-2 in Switzerland: Earn Up to CHF 3,907 Monthly Through Fully Funded Technical, Administrative and Doctoral Student Programmes",
-   "link": "https://opportunitiesforyouth.org/2026/12/16/cern-opportunities-2027-2-in-switzerland-earn-up-to-chf-3907-monthly-through-fully-funded-technical-administrative-and-doctoral-student-programmes/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-16",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T14:36:06.295Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": "The European Organization for Nuclear Research (CERN) is inviting applications for its 2027-2 Technical Studentship, Administrative Student Programme, and Doctoral Student Programme in Geneva, Switzerland. These opportunities provide studen…"
   },
   {
    "id": "26ec46e90826",
@@ -441,18 +525,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "360 Total Security is an all-in-one Windows security and optimization suite with antivirus protection, ransomware defense, web protection, junk cleanup, and startup speedup in one easy-to-use app. - Virus Detection. - Full Protection. - Ant…"
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T14:36:06.295Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
   },
   {
    "id": "104c7c48b711",
@@ -3776,78 +3848,6 @@
    "foundAt": "2026-11-30T13:58:31.603Z",
    "tag": "Course",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "50475fb05313",
-   "title": "From Classroom to Corporate: How Free SAP Learning is Shaping Careers for Students",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMVBKc1pTRFMwS2wxaE0yRHpjVGN0UnhWNFlBNW1WT0Zhdl9UU0l2ZV81NGdrU2hzOVlQcE1LQXB4bHQ0bWotUFdCa1o1N2MxTUFNTmE1d2JEbkYyekg3QWl2T2haTWNDSnFTU3hvdmtvanFqMkVSWS0wVzhCUU80QU1Ec3A5ci1SMXFySGFPWmRnd0dWNHpkaTJPSVhxR0dvNVVmUlRGM2RBRXhjcjRLYWlzVjVqX1pwWkhmdnFxejEwMzB4STdRajdJWVU?oc=5",
-   "source": "ANI News",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "39cf18e5e4f2",
-   "title": "5 Startup Grants to Launch or Grow Your Business",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcWNnUDZ4MkdSZmJiMGFPNnl6VkdZR2w3aFA5MDFLZUZXVHhGVXVOR3NPT2Z1cThMWGNaRHFBYVJNYVNuaWpnZHJHbXdWeXZMWTBNb2xqc1Q1ejloX3gyQ3hvcmplY2h5RnVTdzlSYlUzY2ZEU05mZHloVkFpN1RKMlRmc243M3B1X0hCZjY0SQ?oc=5",
-   "source": "GrantWatch",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "4463bbbe383f",
-   "title": "بنك القاهرة يطلق شبكة شركاء SME+ لتقديم عروض حصرية وخدمات قيمة مضافة لعملاء المشروعات الصغيرة والمتوسطة",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iLUVFSEdHUk44RlFnYXBlMHZZNlBOSENMTW5EWmVEUjhCUUhCSnFIY1drRHdwbVUyM182clNqZkhncGltam1F?oc=5",
-   "source": "بنكي",
-   "date": "2026-11-26",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "fe0277468680",
-   "title": "iReaShare Android Manager 2.4.58",
-   "link": "https://www.giveawayoftheday.com/ireashare-android-manager-2-4-58/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Android Manager, featured-packed data transfer and management software for Android phones and tablets, helps users efficiently transfer, back up, restore, and manage their contacts, SMS, photos, videos, music, apps, etc. * Preview, select a…"
-  },
-  {
-   "id": "2bc966d7b646",
-   "title": "The African Research Universities Alliance (ARUA) Early Career Research Fellowship Programme 2027 for early-career African researchers (Fully Funded, plus US$2,000 monthly stipend)",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeGNSUWhhMHBfanJyQW5WM3FJenVaODg1UmdXa2hZcnZlbUtrczItR3ZMV05KMUxDeFF1YTZTWEZTSmp2N2ZxN05faDA2Vm9MazItSmVwbzh3R2Zlcmdad2xpUktibFNPdVZUOS0weV9zRlQ4cUNzUHZEMlJockhvdUFaanZzWnE3ZVdlMkVubFpzQVlTU2c5N3B4bWJJS2ljRFRubFFvejRadXY3Wktod3l6QjZRMzNKbXl2R0pEVy1xTHlYWkNMYXVqbVRha2pSaUg0?oc=5",
-   "source": "Opportunities For Africans",
-   "date": "2026-11-26",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "32a5b942e3a9",
-   "title": "Fully Funded IQMR Fellowship 2027 at Syracuse University, USA: Opportunities for African, Latin American and International Researchers",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CQUVRems0N1ZTVnduNXFqTGVFbVVMTmk4S1RQYkJtN0ZuV3B5VlNhQnpud1Q4TFNCZGltN2FVZks0NDdKLUVxMlZrVmdoelZoYUY2T2IzTkhaaWtNc0RjSXQ0ZThTai03RjRJ?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-23",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 3,
    "summary": ""
   }
  ]
