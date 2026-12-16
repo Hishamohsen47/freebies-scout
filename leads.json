@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:29:36.741Z",
+ "updated": "2026-12-16T14:36:06.295Z",
  "lastMessage": "2026-12-16",
  "sources": [
   {
@@ -11,14 +11,14 @@
   {
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 2,
-   "leads": 23
+   "added": 3,
+   "leads": 24
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 1,
-   "leads": 28
+   "added": 2,
+   "leads": 29
   },
   {
    "name": "Opportunities Circle",
@@ -53,8 +53,8 @@
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 2,
-   "leads": 10
+   "added": 3,
+   "leads": 11
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -137,13 +137,13 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0,
+   "added": 4,
    "leads": 0
   },
   {
@@ -155,7 +155,7 @@
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -245,11 +245,47 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "3d1208d780a7",
+   "title": "منحة مجانية لمدة 4 أشهر.. تفاصيل مبادرة «شباب مصر الرقمية – برنامج الجاهز للتوظيف» | آخر موعد ورابط التقديم",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQQndDUE5nTXNZbGZtVkZzSW9WbjdXRXBsMkQtd2FJWVRIMnlxUlg3MUo3Yi1TUmItbkVJMFBZN2pvQjdUNnlicEZlZzRSWW5fU29qUElB?oc=5",
+   "source": "بوابة الأهرام",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Scholarship",
+   "score": 5,
+   "summary": ""
+  },
+  {
+   "id": "469fdaea1ba8",
+   "title": "The CERI 2027 Advanced and Translational Training (ATT) Fellowship for early-career scientists (Fully Funded)",
+   "link": "https://www.opportunitiesforafricans.com/the-ceri-2027-advanced-and-translational-training-att-fellowship-for-early-career-scientists/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": "Application Deadline: 15 February 2027, 23:59 SAST Applications are now open for the 2027 CERI Advanced and Translational Training (ATT) Fellowship. The Centre for Epidemic Response and Innovation (CERI) at… The post The CERI 2027 Advanced …"
+  },
+  {
+   "id": "eeff715c0159",
+   "title": "منحة مجانية 4 أشهر.. تفاصيل مبادرة «شباب مصر الرقمية» لوظائف المستقبل (الراتب من أول يوم عمل)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9NU01lb1Znak56czh3SzJuX1JjcExXcExnR3g1VURreUREcjgzc2dWNklFUF9CemYxRjdpVXVvZFJ6NWM3c0g4bUZoLWotY0FSdTNNZXRrd3I2Z0FvR2xN?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Scholarship",
+   "score": 4,
+   "summary": ""
+  },
   {
    "id": "25aac8a01e23",
    "title": "ExplorerFocus 2.2.9",
@@ -257,10 +293,166 @@
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-09",
    "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T01:29:36.741Z",
+   "foundAt": "2026-12-16T14:36:06.295Z",
    "tag": "Software",
    "score": 3,
    "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "d83660ba5b85",
+   "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
+   "link": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour market policy. Fellows may produce new academ…"
+  },
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "e81f4dbd7d1f",
+   "title": "CERN Opportunities 2027-2 in Switzerland: Earn Up to CHF 3,907 Monthly Through Fully Funded Technical, Administrative and Doctoral Student Programmes",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/cern-opportunities-2027-2-in-switzerland-earn-up-to-chf-3907-monthly-through-fully-funded-technical-administrative-and-doctoral-student-programmes/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": "The European Organization for Nuclear Research (CERN) is inviting applications for its 2027-2 Technical Studentship, Administrative Student Programme, and Doctoral Student Programme in Geneva, Switzerland. These opportunities provide studen…"
+  },
+  {
+   "id": "26ec46e90826",
+   "title": "EU STREAMING Innovation Transfer Grant 2027: Apply for Up to €50,000 in Funding for Sustainable Food Innovation and EU-Africa Cooperation",
+   "link": "https://opportunitiesforyouth.org/2026/12/16/eu-streaming-innovation-transfer-grant-2027-apply-for-up-to-e50000-in-funding-for-sustainable-food-innovation-and-eu-africa-cooperation/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "The EU STREAMING Project has announced its Innovation Transfer Grant 2027, an exciting funding opportunity supporting organizations, research institutions, universities, businesses, and civil society organizations developing innovative solu…"
+  },
+  {
+   "id": "8bb75cf3aa8a",
+   "title": "«شباب الإسكندرية» تطلق برنامجًا تدريبيًا لاكتشاف المواهب وتنمية مهارات الطلائع",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5icmtpbjlFLWhFLXBhc1JJcXh1T1R4SkdhMHJsbmxRV1A1UXFmZkREdXpzSGsxc0RmYXZHSUZQMmRnQjM0am0wY1dLN2VwSTN3eFpOSnVsbkdSU0FuMmt3?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6db2ee12f379",
+   "title": "القومي للاتصالات يفتح التقديم لمنحة مجانية لتأهيل الخريجين لسوق العمل",
+   "link": "https://news.google.com/rss/articles/CBMixwRBVV95cUxPd2VmQjJnTWpxejEtOTBXLXY5Z3pFeDVlZTZvWEN3YmpjYzBURUhiNV9xb3lrUTdqNGlISm43R01xNWZPQnNucWtmMEVoS1FyNWpmRkxnM3JiNEZ1LXQ1QnB4T2xnQTlkLTRGRlpKNkwzdi03U0ZfMFNROTFKLWFsT3NhQkJTeUxtU0UwM2dqRlhnT1hiQnYwd1NKOXdMNEhrZ01aQ2xHSk94Wk5mdXFIQ0dqamxjTXZyV0xiSEVCWVRSTndkaU9MczZEODMzd0R6Vm5zOGVpcUoxem5hTzh2ZHgtRERVQ0pDNkhTZDFjV29iMEx2RlhDM1FDNnRQZlRIWFlKSzBWWS1xeElnZFVyMDlJYnJaUFV3aVhraDdZamU1d1paVXZmRE13cHM0bTlJUDVZaDFUV2Jqd2lDTHVNdkdRVTczcURsRVhyRHJ1b0NxaWNMTjJRY1dvdEE5TU5OTFFKb1pxek12WWRQZlZxWjJhQ3duTHRKc2VUalB1Y0ZxQzRYTC1fWEZJSDBDR3NfeUFOTEkzSHdfS1YwRm1rbzNsQm05R29abTRNam1FTkQ1ajhVS29WOVl3WmNmTEtRRnZBZ0FQLVEyS2x2LUQ0U2M5NUtEQXNpV1VMdy1WU0NlWGNmREJoX2ZPejJucnc0WmtlRzJHOVRxQWFwdXA1dzgxNk0xQnlFZXRzVUtTNGpDdTQwZWRwMXVOd0RObFM0R0dQS3l6N242SVE0T1Jxd2VFYU40MmQ5ZkFSOW42SDJiOUtrZXZr0gHCBEFVX3lxTE5ZNUphQm1UREY5a3V4MzNjSVdoQUNheE55TlBpZjNpYlJ4aVBaVHRtNVJNT3VWczQzcld5bEFGX0R6VG5CbUItUjgwdFJOTUF3YXhBQzdHcnlNWUFWOXdSNlBONHJBYUFGX0VKRC04M0hyNlgyOWJZR2dfTFNycFpUZWZ6dFdmU2NoQlFPbEdSMkdzRFh4a3pab2w3eVFVUkVkaDBrbG9CWEc3QklOaGZBQS1LZXFIQk1rMENMekZOay1UaWRYRWNQVWEzalZ0eFBfdHBKd1JCSFh5VmhneGZVSWFlU1I1am5YQVRBRTNIR1NmdE1lX0t5NjIzUGg5X1MtelZQTVNrNTR3NS1VaWlvYTZQSm1zSzdqV1dWWThfMVJEc0JJc1NTa0JZTk9FUzdheTUzaFRBcEExV0J4QmZ1N1JtVU1FNVU0RWxkd1pyb2FpU3dNWk4zblJRdFliY2oxU1pqMVFwdHExUndtRjVYMzF5NmVXWnRUWU5nYjNMRlZaMldfV21qUkRaUzBtRkE0RHRNU2hTYzlJVHdad01hU1NGOEZRanJKRWcyUEtqZDlFUDRTelR2WTJXanl2RGJSUnd2TW00WEJSSktoNmFVQkktM1V4NDVOdzA4S21xbkpsNENiZWNKcXhVM0VhVHJaVVE4Ny1JVkhoa3FXNkhoemlXTE1QQldRV0JXOWhndTlEX2Y1bzRsal9penZRd0pyWWhaMi1PZmdVRGlxM2lIel9JN0IteDIxRGFleU1SUU5R?oc=5",
+   "source": "اليوم السابع",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "969bf8f6334c",
+   "title": "«جوائز الصحافة المصرية» تمنح محمد طاهر شهادة تقدير عن حملة الانفرادات ضد الفساد في الآثار",
+   "link": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxNcDdfMF9WNkdhTnAyVnFRTThGRmNvUEd4aXlxUHRKUUhyNmxNYVVqV01wdWdYXzJKNWlqVkM5a1l5Wnc5TjF3WGdackw2MVd2OG1pQ0dYZzhnUVhnQkhPaFBTNFU0dWhEVFQ0Vm5fcGJzeXhVcVIxUXlEcmdGQXN1M0Izc0d5TGtrUWVOSU05UGs3NjZxUkNRTFJaRFVQWGQ0N2hWUFNkU256UXVYZkFvVkpEcHZieGdOV1NvbzkycHRxYXZpMTlRU0p5UUVTOVdfSHl5OG5Wb3VFaG1CTG9UQ1JZemdBbmUzNlJLVm9wMkZvQmtZMDl5LUZrUU5pV29ZQnUyRk5raGxYdm1IaF9VakhCQVpLWnhJRmpReDU4YUI4SzJ1ZVREdHRyNHVwZzdfR1dXWmpMcDdpeGdObF9tb1hNTnh1d2VSR3VZTF92UzhKUEpqNEdWQmNMX2p5cWFGNE8yRTFUNml1QmtGOEY2Uw?oc=5",
+   "source": "بوابة أخبار اليوم الإلكترونية",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "69d3aad8e0c8",
+   "title": "تقنية الطائف تدشن مبادرة «ذكاء» لتوظيف تطبيقات الذكاء الاصطناعي في البيئة التدريبية",
+   "link": "https://news.google.com/rss/articles/CBMivAVBVV95cUxPbThpYWZ6eU84a3hVeGcxcnJDMnE3SEVEYTRRV2VEZnBDaW9ZanBIVTNPQ1VxcnQ0NDBDYkkyVWJxamtMV1RsWlJWR3NuRjJDY2RzSkttN0syeXhkLTliWU5FOW8wTjRwTkVjSVVjMjl4cUZQMDJiS09ySGozZGZRYXZYRmdxdjBjdkN0b0psMHAzOXh3QnVUWmQ2V0Ffd3NqT2VycVB0MWVKREh5YkZsYm1TckxibkNDWnZyQWxENHZkZHAwNkhfSTVmZDFSakVfNFMwM1p3cXBBRkd1RFdHTW1lbU5CLUxJZkJCVDd4MnpNX0o3MVZSR3pvXzQ5MllXUl9rLXk3cGFiQkJhamRoeWw2dnNwV0FUZ3c4RVZldHJYTTM4bnAyaHBhd0ZjTlRyaVNsbllKR25mcVFDdkNSa3BCSU1aTVRzb0tDRTBCMXA1MFZJOTNzdTRqTjY2UzVIa2t1aEY1MXk1dUVOdE50TTd4aWlvWVkxbVF5eG52bTJQOWZXSW1GZ212OTIzb2V1V3hTSGt6aHF4QkVTeTF3UkY2a2NzMkhzR3ZpS1MxdXU5TXlLR0k5NGpyREl1SGx3ZGozeGM5UkptcEtnMUkwMlJVaHJkQV8tc0w0UXQ4Zkc0LUFSTFgwbnZNV0hoMkUyNTEwNXg4bTZ6QVd3UHVsNlM5MzNUb04xcnVUN0Eyd21BMUZrOXRZYzBZSGNFdXFPM05fbzQ2NFV5WUN4NGFuVnpiaDZBc3VobnQyQUVzb1lwVE0zUlVoQW5ZOVQ1Sk9PaXlMSjdRX0hSSjYzWVM0TnVJem1ucVlvV0NwYUhSVHRSMmVEbXpQaFhHb2tEMkU0bnVIVzgyd2ZFb2FGUEFxbFQ4LU9QUVJwcjZxNGNVcUZGZ3RNVXVFVUM2WW40eHRKcXAxUkh0SEx6M0o30gFXQVVfeXFMUFRGbkhzNFNpQ1JEeExJcG5ReHZ3eDB3TjVRTHctbVpDdjd1ME1McFZXV1JWdkY0cjFPUHAyRzlRYThiVkVJRWZJbzJ4NzR0aEhZX3BTajBj?oc=5",
+   "source": "جريدة المدينة",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "ba4b7d1166a6",
+   "title": "البنك المركزي ووزير الإتصالات والأكاديمية العسكرية المصرية يتعاونون في المبادرة الرئاسية \"الرواد الرقميون\"",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNYUs0ajlOMEdkcDJmMFF1WExlWDhDaHV4UGxLWVRBQnltR2RFVnQ3eHQxTWJ0WlRsaHJOY1lTMUFlRUZVTlBUSExzYUNZc0JWU256dzZjUVp2ckJyY1lSbWJOUkh6eTVrRnI5eDBGV1BsZVJubXFld0FRcHFCTXpYc2Z0UUhtaGx2V0JBQ1Fsa2Qzc1V1Y1ROa3p5RzJpTHg0ajg5aV9iT29QcTlqQzBUSUpZTmZPSWpzQ043X3ZRbk1VeDR4OFcyT2VmdFdZZ0M5NFNhcHNITjdXMG1Ccm9LeTVYd3V3UVdlNnpNM3BxYWFGMXhIaEZQbGxfOEZKYURPT1ZvSUdLalFrMFJDMDNpRFZBX2NkR3RheTkwZmhNMTZua0hhRHFLTktfZzFHblczTVczSl93RlJzT3Jzem5oVVdsc0U?oc=5",
+   "source": "بوابة الاقتصاد",
+   "date": "2026-12-03",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2ba5263db026",
+   "title": "IGSR Research Training and Internship 2027: Free Online Research Programme for Students and Early-Career Researchers Worldwide",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXUEpZSlJIZGR4YzRqMlFSWTZYeDQ3Y3hXdlNidVlISUhSOTVyU3FueUtpT1lUTmE1UFpKbnFZQU9rLVdlYzNpQjk1djRjWmdTeVVXQW5XQ1VHUWkyNWdfZ1B2OGlqOUho?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "71dda36c5c1d",
+   "title": "360 Total Security 12.0 Premium",
+   "link": "https://www.giveawayoftheday.com/360-total-security/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "360 Total Security is an all-in-one Windows security and optimization suite with antivirus protection, ransomware defense, web protection, junk cleanup, and startup speedup in one easy-to-use app. - Virus Detection. - Full Protection. - Ant…"
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-16",
+   "foundAt": "2026-12-16T14:36:06.295Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
   },
   {
    "id": "104c7c48b711",
@@ -273,66 +465,6 @@
    "tag": "Other",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "4d59835d4d1d",
-   "title": "ETH for Development (ETH4D) Faculty Exchange Visiting Scientist Grant 2027 (up to 10,000 CHF)",
-   "link": "https://opportunitydesk.org/2026/12/15/eth4d-faculty-exchange-visiting-scientist-grant-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T01:29:36.741Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "Deadline: January 17, 2027 Applications are open for the ETH4D Visiting Scientist Grant 2027. ETH4D provides grants for visiting scientists, belonging to an academic institution in low and lower-middle income countries. The visiting scienti…"
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T01:29:36.741Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T01:29:36.741Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
-  },
-  {
-   "id": "c3248fb4c209",
-   "title": "Claude Corps Fellowship 2027: Earn $85,000 Salary to Build AI Tools for Nonprofits in the United States | Anthropic and CodePath Fellowship",
-   "link": "https://opportunitiesforyouth.org/2026/12/15/claude-corps-fellowship-2027-earn-85000-salary-to-build-ai-tools-for-nonprofits-in-the-united-states-anthropic-and-codepath-fellowship/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-15",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T01:29:36.741Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "The Claude Corps Fellowship 2027 is an exciting opportunity for early-career individuals who want to use artificial intelligence (AI) to create meaningful social impact while developing valuable professional experience. Offered through a co…"
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T01:29:36.741Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
   },
   {
    "id": "eb86b0e5b76d",
@@ -3716,138 +3848,6 @@
    "foundAt": "2026-11-30T01:57:20.719Z",
    "tag": "Scholarship",
    "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "e717af4e2d13",
-   "title": "SAP (XTRA:SAP) Stock Forecast & Analyst Predictions",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCZkY0eWVFREladGxvQmJBWXktWHBKTGVqTUNSSXV2d3hESmZxcEtGaHZmNFdnR1VRak15QU5ZWkRBV2cwSDBJQk93dzR5bUh1MFFualdsbExJUU5xLThSTFVYNnJMLUxYWU5PbGZOMUlIakM5?oc=5",
-   "source": "Simply Wall St",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "cc579fe2f9d5",
-   "title": "The East Africa Biodesign Fellowship 2027/2028 Health Innovation Fellowship for African Innovators (Funded)",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeWw2c0JnOGJUampWVVpJSGVUQW1DQzAtY2VRYUhORHcxRGNLTm1ZaE41MS03SWNzUldjaW9PbThuN1F2VWpTNjlDOS1qMEZGMTJjM2VXU3ZTTDM2dzVwaXc3NExEUTF5U3BjTmRLSXM0bURrd0RTYUlqSmRaUnJuOXhHUm81ZVdFZk03VlkzOUk3R1R2b056M2dNMXFvbmsybmVSbnBVck9MNGpoVWotYTJDaWt1RGpl?oc=5",
-   "source": "Opportunities For Africans",
-   "date": "2026-11-17",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "c2cbbabfc1a7",
-   "title": "AIM Safety Fellowship 2027 in South Korea: AI Safety Research Programme with Expert Mentorship – Apply by December 18 (remote participation available)",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PaGlhUmF4TzlQdHR1SWRPTHBzc1ZUc1BJZ2NmbXpaZ243TTM0MGRZX1h4RE5UVk5xekl3R2RUVkdkUmRVSFl1Zm9fWTh1bDA0STRWVGFVWF96TV81ZGh6Z1hCczhCYWN0aVE?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-24",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:57:20.719Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "e1cb75223bac",
-   "title": "Online SAP Courses in 2026: Types, Free Learning, Fees and Certification",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XQlhDVVJSMkRJVV9BblVfemRFV1lvaFBXMlVKb3d6c1Brb2wtV3lBU0NqaWt1Z3VoY19UTGJoQ0Q2cU94TmMtQnduTnd2X1Jsd1BXVTI1M1ptbm5ESzNwWGdhVERCQlE3OVE?oc=5",
-   "source": "PW",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Course",
-   "score": 4,
-   "summary": ""
-  },
-  {
-   "id": "f1974a9bd156",
-   "title": "Fully Funded Workshop Scholarship in Germany 2026: Opportunity for PhD Students from Africa, Asia and Latin America",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBxYWtVMHpoM3ZlVFUzSkYyWXB3SldDX1lfUG5wMFltY091WVBTMXBFa1V3YUl4V1o4dVpIcjFpZU5BY0VWajkzMTFycG5QNmRoTjN6ZU9TNUNsUzFmNHBjU252eGpnYzUtdk5F?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "36363cd71435",
-   "title": "NAPB-APBA Borlaug Scholarship 2027–2028: Fully Funded Opportunities for African PhD Students in Plant Breeding",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tQlRWZ3B5OU44R2c1YWxxOUthaFNXbWVHZk5OTmZ0OWRvTzFRX1NhbFFlbVpCSjc3MXBBRkViNWJnNUVsVm5YLV9DaFhtcGhPaUFWdzZhYkVoSEMybHJQM1JUZzZPUkFB?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "78c8aedaf190",
-   "title": "Supply Chain Analyst Salary: 2027 Guide",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE40ODVEYlVjUUhmcElfWVNiODVIQ2kwMTZJczVTV0tNLWlUVF9NNXVzbGR1d2RubjU1QzJtTWEyT2p3NXhmdkhjbWVqaUtWZ3pIcG1JU1FrUExuMkZnLW1OdVkzYmNIZVdCLUZfN3ZB?oc=5",
-   "source": "Coursera",
-   "date": "2026-11-20",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "16f96d8d5d58",
-   "title": "أكاديمية البحث العلمي تعلن فوز 10 مشروعات بمبادرة مصر للتكنولوجيا العميقة بتمويل 65.4 مليون جنيه",
-   "link": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxPdmpDZkktSzJVYjdyZ1Rnd3pwMmp6NXItMjJJV2VCX3BBUUYtRTBBLXRsNmF0cnRYM0tpU2ZBdl9rVF9UWDVyQjJxeWRSdUhCeWxkYjNja0JFbEc4cFBFRGRleDRQNGpaQlpwUVNnaHV5VEowdTAyQTltZVpXbU9oVDAyOWZvUWtfN0NtaGdvVlRTS3BVYWpMcXpweWJ1bjgyenoyS1FXRjctUjJHbzNpdWw2b1RoQmowSGhaTWg3WDAzVFl6Q2xHRGdVT05RXzZHV2szTzQzNW9BZjlNd2NobFhfUV9wQlpXT2E0S2IxVWZJaFZRRmxxNlpxYWpEUHBUNWJMSzlfZXhnSUNYZHJTMXh4bUVQX1lsRDVjdVJpX1RfVXB0ZmVZdnVJRVBpNEh0NlVDTjNzMi00OGpjTEhVU1lJLXlvSmhEc0Z3bTlFZkxtZW5XVEw3ajh4ZHlsbzk1cVNRbkhjcFBqQQ?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "date": "2026-11-29",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "c6819453b371",
-   "title": "التعليم العالي: فتح باب التقدم للدورة الثالثة من مبادرة «معًا» لتمويل دورة التشغيل الأولى للكيانات القائمة على مخرجات البحث العلمي",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0zOVYtT2k3Y1VJMnFTVHR3Q1l6NTRfdWZEUkk2OWhPaG0waVFEellOSW1aN2l5TU8xSFpsZVQyQmM5NUhXdW1uMVlhQ2FQWFph?oc=5",
-   "source": "جريدة الأهالي المصرية",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "e5e42e0ebc07",
-   "title": "Alternativa Film Festival opens 2027 submissions and heads to Africa for the first time - Señal News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd2sxaEZiWWhUa2EwRWJLM19QQ2xTc01NUWMtWld0b2JELUVkWlVYVktpQVI0YWRIVjFLWEt1SjB5RkNFQkFPV3k2aERlZFJmOWxOdjZHeHEyT2tTcFB4NXR0RjdrNGNkQVBmbHluRDRRRC1LekRHSElZcmdnaDAwQTVuamx3amg0TjhuMzFLcm42cVlnd3RQdllQWFhPXzhEWHExblRWOTZtMkw2WGlnd2c1NDBXYUdKVHJR0gHAAUFVX3lxTE9wcllIaDNoZm5EQXlqc3pmT01YNkhaLTNjRnNvWkcxYXl2dlZLNk1Td0lpdU53cXNrUi1IVUhHdVljVWhzZXkwT3JIaEFkbkhrRzd5V2pLREJFOVJUZEVsT0JuSWRDZzJNbEdnQUwtaW5peFdxOG9udGt1ZEVXMlk4eGFwSWUwbnFkNHJOVTZTQUgzdmtEQkxYbll6LWFzMGNtZ0RWU2ZPMFVKdVYyZURoZ1VXTGFWd2M0MjJmcTMtOQ?oc=5",
-   "source": "Señal News",
-   "date": "2026-11-03",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Event",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "14ce4a06663c",
-   "title": "محمد نبيل: حرصنا على تقديم برنامج عربي قوي بالدورة الـ47 لمهرجان القاهرة السينمائي رغم تراجع عدد الأفلام| خاص",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQ3B6cTFONkQtLXdHTXUybTQzc09vekxlR293eEhZTEJnOElEQU9UOEZRbVZqRHduQU5ERlVXVUEzVDZ5ZFppMnhqTTJZd19WcG0zUVV3?oc=5",
-   "source": "بوابة الأهرام",
-   "date": "2026-11-12",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T01:55:37.929Z",
-   "tag": "Course",
-   "score": 2,
    "summary": ""
   }
  ]
