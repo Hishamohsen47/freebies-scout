@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-16T16:16:56.622Z",
- "lastMessage": "2026-12-16",
+ "updated": "2026-12-17T10:05:31.452Z",
+ "lastMessage": "2026-12-17",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 1,
-   "leads": 15
+   "added": 0,
+   "leads": 13
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
    "added": 2,
-   "leads": 24
+   "leads": 23
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 403",
-   "leads": 28
+   "ok": true,
+   "added": 4,
+   "leads": 32
   },
   {
    "name": "Opportunities Circle",
    "ok": true,
    "added": 0,
-   "leads": 6
+   "leads": 5
   },
   {
    "name": "After School Africa",
@@ -36,7 +36,7 @@
    "name": "Scholars4Dev",
    "ok": true,
    "added": 0,
-   "leads": 4
+   "leads": 2
   },
   {
    "name": "Class Central",
@@ -47,13 +47,13 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 11
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 2,
+   "added": 3,
    "leads": 10
   },
   {
@@ -72,7 +72,7 @@
    "name": "We Work Remotely",
    "ok": true,
    "added": 0,
-   "leads": 19
+   "leads": 18
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -89,7 +89,7 @@
   {
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -101,7 +101,7 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "leads": 0
   },
   {
@@ -143,13 +143,13 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -197,7 +197,7 @@
   {
    "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 429",
    "leads": 0
   },
   {
@@ -244,23 +244,203 @@
   },
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-   "ok": true,
-   "added": 2,
+   "ok": false,
+   "error": "HTTP 429",
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "5b08202be6b2",
+   "title": "Lilly Puts $242M Into College AI, Canada Opens a Free AI Course. How Institutions Fund AI Certification Through Grants and Employer Sponsors - AICERTs - Empower with AI Certifications",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZkRndUhxVGtUMDIxX3FFSmpLV1hYQlJUUE5vaW5KTHdtNDZVSmR0RUR3QU1HOTB5b3ZHVThNSFRVWkNtMGhnbnFrMzh2NUhXRHRfYUt3cVItV09lNDVCdFdfUEdhRFRneVVpTWVOMV9PTVRNRC1McUhFd3VHMDA5ZTJjbXJIU1NiZkhNVWc0c2FNQndjZF9tUE9Pc2FRb25ubEhDUkp4Z1U?oc=5",
+   "source": "AICERTs",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "43bdaf17b9dd",
+   "title": "2027 AWIS Distinguished Doctoral Research Scholarship: Apply for a $10,000 Award Supporting Women in STEM Research",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/2027-awis-distinguished-doctoral-research-scholarship-apply-for-a-10000-award-supporting-women-in-stem-research/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": "2027 AWIS Distinguished Doctoral Research Scholarship: Apply for a $10,000 Award Supporting Women in STEM Research The Association for Women in Science (AWIS) has officially opened applications for its 2027 Scholarship Programme, offering a…"
+  },
   {
    "id": "25aac8a01e23",
    "title": "ExplorerFocus 2.2.9",
    "link": "https://www.giveawayoftheday.com/explorerfocus-2/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-09",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T16:16:56.622Z",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
    "tag": "Software",
    "score": 3,
    "summary": "ExplorerFocus is a file organiser for Windows that keeps your files and folders tidy and one click away. Instead of one endless tree, you create profiles (Work, Photos, Projects...), each showing only the folders that matter, with its own t…"
+  },
+  {
+   "id": "f5fc2b8b760e",
+   "title": "Cassava Technologies and AISCA Launch the Africa AiPreneur Prize, With $300k for the Winning AI Startup",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNN3hMSmZkamVxV0JQOXU3TUxoUmtfck41XzZNcEJTcmxjZWhEYUFWQ2lVYVE0WFk5VE5ieHp4UkIwNV81aXRrRU9aNkd6Tk5TWUJrTndqVVZleEFCdkM2ZkNXMTU3SHdQdXNqOHhJWHBuQ05JbUhIRmVrOHE2TGdGOWZGRmVFNmpjallOMUk4c0RZaWozTExlUGctZjJKUllYS3VSSGU2RlFLZE1feGJISXZubE50eU5CRjJKZDlneXRlY1BRbG45Uld4RQ?oc=5",
+   "source": "Tech In Africa",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Contest",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "9fd7791b9e2a",
+   "title": "اشتراك Google Gemini مجانًا لطلاب الجامعات المصرية لمدة عام.. رابط التسجيل وآخر موعد",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fZ25CcGlnTDhtUlBFeWt5VHhNZjQwTjFEeDAyTWZGZU1LZlpWbTJsUF9hdFNtcm56SktRMXBVaGV5UXpFeXB1STE4cWFrY3Q3SzFN?oc=5",
+   "source": "شبكة تواصل الإخبارية",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Other",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "a6b71fe3391e",
+   "title": "Amujae Initiative 2027: Applications Open for Sixth Cohort of Women Leaders in Africa – Leadership Mentorship, Executive Coaching and Training",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/amujae-initiative-2027-applications-open-for-sixth-cohort-of-women-leaders-in-africa-leadership-mentorship-executive-coaching-and-training/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "The Ellen Johnson Sirleaf Presidential Center for Women and Development (EJS Center) has officially opened applications for the sixth cohort of the Amujae Initiative 2027, a prestigious leadership development programme designed to empower A…"
+  },
+  {
+   "id": "325bccf12c43",
+   "title": "2027 Ocean Leaders Fellowship by Sustainable Ocean Alliance (SOA) – Fully Funded Global Leadership Development Opportunity for Ocean Conservation Leaders",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/2027-ocean-leaders-fellowship-by-sustainable-ocean-alliance-soa-fully-funded-global-leadership-development-opportunity-for-ocean-conservation-leaders/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The 2027 Ocean Leaders Fellowship is an international leadership development opportunity organized by Sustainable Ocean Alliance (SOA) in partnership with Dona Bertarelli Philanthropy. The fellowship aims to support emerging ocean leaders w…"
+  },
+  {
+   "id": "e288dd50d7e9",
+   "title": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate Resilience, Innovation, AI and Grant Management",
+   "link": "https://opportunitiesforyouth.org/2026/12/17/global-resilience-partnership-grp-programme-officer-job-2027-apply-for-a-remote-international-opportunity-in-climate-resilience-innovation-ai-and-grant-management/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Global Resilience Partnership (GRP) Programme Officer Job 2027: Apply for a Remote International Opportunity in Climate Resilience, Innovation, AI and Grant Management The Global Resilience Partnership (GRP) is inviting applications for the…"
+  },
+  {
+   "id": "b8bf24bbd253",
+   "title": "SoftOrbits Photo Retoucher Pro 14.10",
+   "link": "https://www.giveawayoftheday.com/softorbits-photo-retoucher-pro-14-10/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Software",
+   "score": 2,
+   "summary": "Enhance your photography experience with SoftOrbits Photo Retoucher PRO, a versatile software designed to bring new life to your black and white photos through both automatic and manual colorization modes. Whether you're a seasoned professi…"
+  },
+  {
+   "id": "9ccb102a1f9b",
+   "title": "World Bank to offer free online course on good governance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcS1hQk93eVRLc1VtS25nNVpodlU1SDNXS2lEeWtpdVFZVmdoQjZQZXFCQ3h4NWRKd3Nqd3JUZjlBNzRGTHZ6ZlBEVXNCYXRlZXQ3ek43cVJ6UldiUEJlRTgtRWdSSGVLN2ZJNkhkRzkyMU83Zm4wS095UW1xWjM4enNKY2stODNqYUZ5OHBXd3JJR25zVm53VXlrVEw?oc=5",
+   "source": "Global Government Forum",
+   "date": "2026-12-05",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "57a15ba75137",
+   "title": "From Classroom to Corporate: How Free SAP Learning is Shaping Careers for Students",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYmNLS2lKeVBuWU9DOVFMaERpZnpYTGRheWJQZTdXVS1NQUFuQTVtNlduMlNNMTZteTVKcGxkb0FXd1BadDdHelVpR2lEaDB6NnZnb09yY2dkaWpDNlZFRDktRW5iTnd0VE5mU2JMUG1kOEtEWDMxa05pYXVodlV6dlNVNXBFRjdSM3NlYnlRRDlpUVVPWTZnOGh4VmVGV3RidGZHREg4QmxJT0dSbXA3LVptOTlBcGQ4Unh5QXJHZnQ5TnB1NzR6S0k3UTRSQdIB1AFBVV95cUxOdTI4eEVobEMybndxZVB2SUNLUWpuclhsNGVxcXlySG5NM0RHN3psSlJzUGdiTEFIMVJHUGJTaGlvTDE1NUpiMXkxUXh3Uno1UmRpa0QxZTgtTERNbGpVd21DakF6REFCb3dldGtLWmM5N3FBbDI4ekpUVEFibnlJbHQxOTEwLXc1TFU5M0RmNlF4cEtNRU5KSDdVcl9FejRFS3A0UVN6ZWw3bTJPRzRCa0NCZGo3WHFjVmF5WTRHdzFadlF5ZVNtODJMM194dVY3anNZYw?oc=5",
+   "source": "ANI News",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "69c0bceec03f",
+   "title": "Egyptian startups invited to apply for funding by 31 Dec",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT2NZVjd2WmVhaVgxQ2xZSV9nZFU4N0dyQ2VnOEcxbURJUUdDdlN1MnpaX2wtY3FDeTJucTBjaUdSdmhDRTFObDd1dWcxMTdtM1FBSmhNTE5xQkoyRFYtRWFmeEJHaFZFcWVBRUJrUGtxTTFOX3hmb0ZPTU5lRVlHNWN6TXpaOUtYbWRndQ?oc=5",
+   "source": "My Startup World",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "377f6e94ff6a",
+   "title": "وزير الصناعة: مبادرة “شمس الصناعة” تمنح المصانع المصرية شهادات التوافق البيئي وتفتح أبواب الأسواق الأوروبية والعالمية",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5U193NC02R2NFbHpsRGJ5VVJGX3RuNGdlVjFHc2dVR2JEeG0zYjFIRUROOEVsa0VraVh5NU9DX21EVUxIdFE?oc=5",
+   "source": "العالم اليوم",
+   "date": "2026-12-17",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-17",
+   "foundAt": "2026-12-17T10:05:31.452Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
   },
   {
    "id": "6c3f0a64f6b3",
@@ -273,42 +453,6 @@
    "tag": "Scholarship",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "d83660ba5b85",
-   "title": "Instituut Gak Fellowship at NIAS 2027-2028 (Stipend available)",
-   "link": "https://opportunitydesk.org/2026/12/16/instituut-gak-fellowship-at-nias-2027-2028/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-16",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T16:16:56.622Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: January 4, 2027 Applications are open for the Instituut Gak Fellowship at NIAS 2027-2028. The fellowship allows researchers to concentrate fully on a topic in social security or labour market policy. Fellows may produce new academ…"
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T16:16:56.622Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T16:16:56.622Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
   },
   {
    "id": "bd89c52d7eca",
@@ -330,7 +474,7 @@
    "date": "2026-11-30",
    "firstSeen": "2026-12-16",
    "foundAt": "2026-12-16T16:16:56.622Z",
-   "tag": "Other",
+   "tag": "Course",
    "score": 2,
    "summary": ""
   },
@@ -381,18 +525,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": ""
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-16",
-   "foundAt": "2026-12-16T16:16:56.622Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
   },
   {
    "id": "3d1208d780a7",
@@ -3717,138 +3849,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "Speed up your workflow with a complete universe of cinematic photo overlays! This bundle includes an extended commercial license, allowing you to use these overlays repeatedly to create stunning designs for both personal and client projects…"
-  },
-  {
-   "id": "d96cccf87235",
-   "title": "PopPop AI Vita3D Basic",
-   "link": "https://www.giveawayoftheday.com/poppop-ai-vita3d-basic/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-01",
-   "firstSeen": "2026-12-01",
-   "foundAt": "2026-12-01T21:32:20.069Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Please note: the offer is online platform and requires no installation! Vita3D is an AI-powered 3D creation platform that delivers a complete closed-loop workflow — from image to fully animated 3D model and final video. It lets you generate…"
-  },
-  {
-   "id": "b2319d3344fd",
-   "title": "SAP Young Professionals Program 2027",
-   "link": "https://opportunitydesk.org/2026/11/30/sap-young-professionals-program-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Course",
-   "score": 4,
-   "summary": "Deadline: Unspecified Applications are open for the SAP Young Professionals Program 2027. The SAP Young Professionals program is a free, full-time training initiative for recent graduates who are unemployed or underemployed and eager to lau…"
-  },
-  {
-   "id": "3ef3704b6ea4",
-   "title": "The Merck Group Innovation Cup 2027 for postgraduate students Worldwide (€25,000 prize and fully funded trip to Darmstadt, Germany)",
-   "link": "https://www.opportunitiesforafricans.com/merck-group-innovation-cup-2027-for-postgraduate-studentts/",
-   "source": "Opportunities for Africans",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Contest",
-   "score": 3,
-   "summary": "Application Deadline: January 31, 2027 Applications are now open for the 2027 Merck Group Innovation Cup. At the Innovation Cup, several teams run in parallel, covering the areas described below. Based… The post The Merck Group Innovation C…"
-  },
-  {
-   "id": "97b2760d10b8",
-   "title": "رابط التقديم في براعم مصر الرقمية 2026.. الشروط والأوراق المطلوبة و3 مستويات تدريبية",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE55cjNVS1paWmVmSUVMd0xBWWVleG9UbDNpNGlfMWZpeEpCc1YtSTdxcy11Q1g3UHRrdU5VekdoVE41Nkk3M0UxMw?oc=5",
-   "source": "الأسبوع",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Course",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "04488e764181",
-   "title": "Ghent University Scholarships in Belgium 2027 | Fully Funded",
-   "link": "https://www.opportunitiescircle.com/ghent-university-scholarships/",
-   "source": "Opportunities Circle",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Looking to study in Belgium? Applications are open for the fully funded Ghent University Scholarships 2027. The Ghent University Doctoral Scholarships 2027 are an excellent opportunity for international students who want to pursue doctoral …"
-  },
-  {
-   "id": "eeca63b88379",
-   "title": "Top 15+ UK Scholarships for International Students",
-   "link": "https://www.scholars4dev.com/scholarships-in-uk-for-international-students/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Do you want to study in the UK for free? The British Government and UK Universities provide scholarships for international students who wants to study in United Kingdom. See the Top 15+ UK Scholarships that are available to international st…"
-  },
-  {
-   "id": "4bc0012c6b2d",
-   "title": "ASBS Global Impact Scholarship",
-   "link": "https://www.scholars4dev.com/asbs-global-impact-scholarship/",
-   "source": "Scholars4Dev",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Brief description: The Adam Smith Business School (ASBS) Global Impact Scholarship seeks to attract exceptional students from diverse backgrounds who aspire to make a meaningful difference in the world. This award supports individuals who h…"
-  },
-  {
-   "id": "deb22d33b291",
-   "title": "AbbVie: Data Science Program Lead II",
-   "link": "https://weworkremotely.com/remote-jobs/abbvie-data-science-program-lead-ii",
-   "source": "We Work Remotely",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": "Headquarters: North Chicago, IL, United States Company Description About AbbVie AbbVie's mission is to discover and deliver innovative medicines and solutions that solve serious health issues today and address the medical challenges of tomo…"
-  },
-  {
-   "id": "4a1d295cab22",
-   "title": "Over 130,000 learners sign up for free AI workplace training across the Middle East",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQTTltakxXd0YtV2xkWXVnN1hRVnhDSDdxekt5dFFaX0VGQVRnWHFRSTdtZDBncmZvX0hGamhCdGx0MmxWcTUwejBnclRYMzNYNXY1Sjh5Tk5hNnVBSHM2eWZRRkctYlh1ZTU2bEdqaUYySFNkM0VyYm1jZWJ5QzZUYjZXbGZFVFBORk9INFEwTXFySUNCUDNpRVV3YXpvbFBtNnlmRFp2UHZTQ0M3YTBVRk5yeGtqZ3gtbHN6RFJTWkpFNHJZckU5MjZHdzM3WWpjRTlmRkE5bE12RC1tWWtuX0ttbw?oc=5",
-   "source": "People Matters Global",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "699629eef79f",
-   "title": "Tamil Nadu plans fully funded overseas study scholarship",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTRWclVsV0hVdDRLcXN1VHV4alRDaEJCN3otb2FuSjZrYVFuWXYwZmpmQ1dZMTR6RHhVSEtHTTFCNDdqZjN6ejFmQmVHS3Ixa011RFMycDRFZV9oaDltNmxtekJabGp1Ni1XeHBWQThWTmw2NXltMW1uMmZLTFZZYlpwTXZLQ0lyTGU0bmppdnMyTWxNaGRTeEpvckxON3QyZkYwWHFadGVaNlhEZzZIREdvS0FUOTh1Nnp6UzZQY1JVMmM?oc=5",
-   "source": "British Council Global",
-   "date": "2026-11-27",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "a5d77cc151e5",
-   "title": "HarvardX CS50’s Introduction to Cybersecurity 2026: Enrol in Harvard’s Popular Free Online Course on edX",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZbTVIVXZ0OGZ4QkdhRmllVDZrVU5GWlNFUTd5TzBybzN2ZFpIanNvTmhPNFpRc2VTLVNjbUQ2eFRCNEpwdS1aLVpwTUVidGljaEh5QlBPczBPSUVHdTFCTDR3LXctdUFyZGY4QWxB?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-11-30",
-   "firstSeen": "2026-11-30",
-   "foundAt": "2026-11-30T13:58:31.603Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
   }
  ]
 }
