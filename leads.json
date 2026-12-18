@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-18T09:50:36.444Z",
+ "updated": "2026-12-18T11:34:56.736Z",
  "lastMessage": "2026-12-18",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 3,
+   "added": 1,
    "leads": 15
   },
   {
@@ -17,7 +17,7 @@
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 6,
+   "added": 0,
    "leads": 36
   },
   {
@@ -40,15 +40,15 @@
   },
   {
    "name": "Class Central",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 403",
    "leads": 1
   },
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
    "added": 0,
-   "leads": 9
+   "leads": 8
   },
   {
    "name": "Giveaway of the Day (free software)",
@@ -107,7 +107,7 @@
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -143,13 +143,13 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
@@ -167,7 +167,7 @@
   {
    "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 0
   },
   {
@@ -196,8 +196,8 @@
   },
   {
    "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
-   "ok": false,
-   "error": "HTTP 429",
+   "ok": true,
+   "added": 0,
    "leads": 0
   },
   {
@@ -221,7 +221,7 @@
   {
    "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -250,6 +250,102 @@
   }
  ],
  "leads": [
+  {
+   "id": "ecbcf277639b",
+   "title": "مهرجان القاهرة للفيلم القصير يناشد وزارة الثقافة إتاحة قاعات الهناجر ومراكز الإبداع مجانا للدورة الثامنة",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOd1lwNDc3NHhVT1VFSzBjcXJqbmFEQW5Zb3Yxbjl6TDFCRzgxUV9vdXg5Mlo5TTlWOF9mYVFFenJxdTdua2lsQl9DOGc0SDM0SUtvaktBZDlPZGluQ25NR21ibW9Tc3dlZlVkRjllSDZUYm5saXlpQUNrVHh2WmdoNXBnQUp6bTNIU1NLb3Noalk0UW9WcVBnZXgtY1BiX3hkaTVHNGtiMA?oc=5",
+   "source": "بوابة الشروق",
+   "date": "2026-12-01",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "365d1536ef75",
+   "title": "UNESCO-Equatorial Guinea Fellowship 2027: $25,000 Research Grants for Young African Women Scientists",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5xaWtHaDFIUUlXYXFGcjdCcjU1RW9UeEo2dnRHenJFWlpESE4yTS1Cd2RzelFseWlmdjV1ZF9ITEJOX21IdE5UMHl6bzZKcU1HUHR0U2VDTmpFY1BacUx3dWxkZFZQcW5RVjFOdWczcw?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "0343d65202af",
+   "title": "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027",
+   "link": "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
+   "source": "Opportunity Desk",
+   "date": "2026-12-18",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Deadline: February 28, 2027 Applications are open for the UNESCO-UNEVOC Global Awards for Innovation in TVET 2027. UNESCO-UNEVOC launched the Global Awards for Innovation in TVET to celebrate outstanding initiatives that are reimagining how…"
+  },
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "3c9261a4233c",
+   "title": "منح المخرج محمد عبد العزيز جائزة الريادة غدًا",
+   "link": "https://news.google.com/rss/articles/CBMilANBVV95cUxQMDh4YTZQaVNXVnRvMXg3TFBsR0RBRFViU1ZmQ0YyRTZyYWFhTE1xQW81WHdPUEs1dHlxUzQ4Q1dtazJBdm5xTzF3M3YwaTJGanpUczFXTkVOdS01Rm94bE1EUWtvblFYTzFLQUlwVlhRRExPUWNEcEJDZTBKbFNLRmVLRlJNQ0JaU0ZKbVNVeVR5dXpfb3pLdkR1T2cwb2I0blU0MjNrVTc0emYyR0VnQWNiY1dWeWFfY0JOTXRhOGlNZ3h3MXEycWM5bGViazNYY1hWRkdnY0JZUnpma0tXT0pmSkxFTlZSYjhJekV0alBqSi1VVkUxdVJvWW1BR2tKZmhKTVVvRU1ua2UxelhZTERJTjc3OURQbGNkMjItU2tERVlJY2lpWFpvd21LVGx2cDFZR3ozTEtCN25Ua1RXV0djQmo1b0U4WHV1RDUwTUdDYkRnVlRTUHIyVTdIX0kzT1E1THRpZlFMOU56VzNzRmRDQzN2R1FzUkhFSlIyVTVMYmtXSTNxdkh6RU5Kc3dvclFpONIBjwNBVV95cUxOTVBmXzFDeHJ1c0FSN0ZXTVhBU1FsejhIRnhuTlhGazJQLURUa1JpUEJUOTl5R1VFTnFlSVZqVWJSam02QnFqTFJMUEdIS3d1ZkN5cHNGWGVvYU1VdzExd3NKZnZmN1o3cDAxYndQQnMtVWE0TndYM3lxZkJ6ME5zZlVfMzBaQ29ISkpEdVctcDVLMm1DVm9ldDVDbjlJTkp1cjN0Y3R6RVJtMGowX1BVcHJPR0huaHRUZVRWS2FSbU94TVU0Rl9LVU01dGJQTU9od3pQUDZDeHJnUWl3SHZ5RFZNRXFLMV9NTmxFTmNKSTBzQlFKOTdzeDdjOXpHVHpuWFYtcjJoNEJYM25hT0NZTXRtRWhhSHktNVlObWZ5MjRicG1xWnRIZGoxVlJScFlQcll0SmJLdXJyNWE4VXY1b3UyajVHS2I2UHJGcERaZWF5dlJsbWgzQ3pRTHZHV3JCeGJLQ09GWi1JRWh2TEVCdUY0ek5SQ09SdGZsNmtPcUtuVlRjdzJVSXhDR2VmTXM?oc=5",
+   "source": "اليوم السابع",
+   "date": "2026-12-15",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
+   "id": "77f49f09279a",
+   "title": "Sudan's Apedemak Festival Brings 'Roots Never Die' to Cairo in April",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVk5yV0xfWkhGX0xvdnlJSnF0Ull0V3VlUzRCQVlmbWVoaFhhQS1RNVViMFN2bkdoWWN2NDc5OVFGcWFGVER2SHppdV9VYTlZQnQtbktzV2c1MFdMRWJoeGRIYXozT21peFZBbDc4eEE2T2ZnNy1MSF9RUFk3X0ZrMHhQYXNfUXoxWUE5SA?oc=5",
+   "source": "Animation World Network",
+   "date": "2026-12-16",
+   "firstSeen": "2026-12-18",
+   "foundAt": "2026-12-18T11:34:56.736Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "f4dc87bc9f41",
    "title": "Africa AiPreneur Prize 2027 ($200,000 grand prize)",
@@ -323,42 +419,6 @@
    "summary": ""
   },
   {
-   "id": "0343d65202af",
-   "title": "UNESCO-UNEVOC Global Awards for Innovation in TVET 2027",
-   "link": "https://opportunitydesk.org/2026/12/18/unesco-unevoc-global-awards-for-innovation-in-tvet-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-18",
-   "firstSeen": "2026-12-18",
-   "foundAt": "2026-12-18T09:50:36.444Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": "Deadline: February 28, 2027 Applications are open for the UNESCO-UNEVOC Global Awards for Innovation in TVET 2027. UNESCO-UNEVOC launched the Global Awards for Innovation in TVET to celebrate outstanding initiatives that are reimagining how…"
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-18",
-   "foundAt": "2026-12-18T09:50:36.444Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-18",
-   "foundAt": "2026-12-18T09:50:36.444Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
-  },
-  {
    "id": "0dcd67bfed01",
    "title": "St. Gallen Global Ideas Competition 2027: Win a Share of CHF 20,000 and Attend the Fully Funded 56th St. Gallen Symposium in Switzerland",
    "link": "https://opportunitiesforyouth.org/2026/12/18/st-gallen-global-ideas-competition-2027-win-a-share-of-chf-20000-and-attend-the-fully-funded-56th-st-gallen-symposium-in-switzerland/",
@@ -402,7 +462,7 @@
    "date": "2026-12-17",
    "firstSeen": "2026-12-18",
    "foundAt": "2026-12-18T09:50:36.444Z",
-   "tag": "Contest",
+   "tag": "Grant",
    "score": 2,
    "summary": "Overview: Columbia University Opens Applications for the Global Impact Lab Accelerator Fall 2027 Are you a researcher, entrepreneur, startup founder, nonprofit leader, or impact-driven professional working on innovative solutions to climate…"
   },
@@ -500,30 +560,6 @@
    "foundAt": "2026-12-18T09:50:36.444Z",
    "tag": "Scholarship",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-18",
-   "foundAt": "2026-12-18T09:50:36.444Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
-  },
-  {
-   "id": "77f49f09279a",
-   "title": "Sudan's Apedemak Festival Brings 'Roots Never Die' to Cairo in April",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVk5yV0xfWkhGX0xvdnlJSnF0Ull0V3VlUzRCQVlmbWVoaFhhQS1RNVViMFN2bkdoWWN2NDc5OVFGcWFGVER2SHppdV9VYTlZQnQtbktzV2c1MFdMRWJoeGRIYXozT21peFZBbDc4eEE2T2ZnNy1MSF9RUFk3X0ZrMHhQYXNfUXoxWUE5SA?oc=5",
-   "source": "Animation World Network",
-   "date": "2026-12-16",
-   "firstSeen": "2026-12-18",
-   "foundAt": "2026-12-18T09:50:36.444Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
@@ -3811,42 +3847,6 @@
    "firstSeen": "2026-12-03",
    "foundAt": "2026-12-03T02:40:05.139Z",
    "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "e9d92a63d7e8",
-   "title": "Victoria Chick PhD Scholarship 2027: Fully Funded 3.5-Year Doctoral Opportunity in the United Kingdom",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwLVJzeFJra213LWJOT3J4YUt4STJpYnJybzQ2YU51UENuQ3J1c0ZpOFVTSk9CZ3RaZkQ4ZU1rb3ZjZGxaNjJkUGpoazdDdXRBQlFmWDBKaEJ4aHlQQUNzdkxlTm1XZHFVaTc3SUt4b3Mydw?oc=5",
-   "source": "Global South Opportunities",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "7bab8db46c1a",
-   "title": "Rookion Pro (100% discount)",
-   "link": "https://sharewareonsale.com/s/free-rookion-pro-100-discount",
-   "source": "SharewareOnSale (free software)",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Rookion is an AI chess coach that goes through your own games with you and helps you understand why you missed the better move. You know the feeling: You lose a chess game, open the engine analysis, and it immediately shows you a better mov…"
-  },
-  {
-   "id": "a2689c84897d",
-   "title": "Her Startup Cohort 2.0 Offers Up to $5,000 in Funding for African Women Entrepreneurs",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRF9jZkN0MW96dHlwRHBRaGJPZHZHdTVGckszTE5pOXZaQ3lNMERWdTdOX3AzRXVTQlJWTWhNX0g2MzM3ZlAta2d1WWpCRDFIWFNLS0dTU0o5b3pQVzVLY2dKdHNjbEdwNkl6MXhOeVZuMGVFejVSY2c2TUM4TU9mQXc2R1MwLVpoazFMUkx1dzZvanVWVlVjVDEzdTVHeTVRbm9zb2h4Q0dYU3N5S21McDJzOA?oc=5",
-   "source": "Tech In Africa",
-   "date": "2026-11-27",
-   "firstSeen": "2026-12-02",
-   "foundAt": "2026-12-02T00:15:55.315Z",
-   "tag": "Grant",
    "score": 2,
    "summary": ""
   }
