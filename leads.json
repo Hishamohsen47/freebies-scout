@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-19T09:25:49.149Z",
+ "updated": "2026-12-19T10:58:00.420Z",
  "lastMessage": "2026-12-19",
  "sources": [
   {
    "name": "Opportunity Desk",
-   "ok": false,
-   "error": "This operation was aborted",
+   "ok": true,
+   "added": 0,
    "leads": 14
   },
   {
@@ -17,7 +17,7 @@
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 3,
+   "added": 0,
    "leads": 39
   },
   {
@@ -53,7 +53,7 @@
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 10
   },
   {
@@ -143,7 +143,7 @@
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -251,6 +251,54 @@
  ],
  "leads": [
   {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-19",
+   "foundAt": "2026-12-19T10:58:00.420Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-19",
+   "foundAt": "2026-12-19T10:58:00.420Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-19",
+   "foundAt": "2026-12-19T10:58:00.420Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
+   "id": "963dbb6951cd",
+   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
+   "source": "Sada Elbalad English",
+   "date": "2026-12-18",
+   "firstSeen": "2026-12-19",
+   "foundAt": "2026-12-19T10:58:00.420Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
+  {
    "id": "31827f01d63e",
    "title": "Erasmus Mundus Human Response Joint Master Scholarship 2027–2029 in Europe and Africa – Fully Funded, €1,400 Monthly Stipend",
    "link": "https://opportunitiesforyouth.org/2026/12/18/erasmus-mundus-human-response-joint-master-scholarship-2027-2029-in-europe-and-africa-fully-funded-e1400-monthly-stipend/",
@@ -273,30 +321,6 @@
    "tag": "Course",
    "score": 3,
    "summary": "Celebrating Innovation, Inclusion and Sustainability in Technical and Vocational Education and Training Technical and Vocational Education and Training (TVET) plays a critical role in preparing individuals for employment, entrepreneurship a…"
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T09:25:49.149Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T09:25:49.149Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
   },
   {
    "id": "9bdda354ba79",
@@ -333,30 +357,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "Please note: Leawo DVD Ripper works as a module of Leawo Prof. Media suite! Leawo DVD Ripper allows you to decrypt and convert DVD to video, to extract audio content from source DVD and save in various audio formats like AAC, FLAC, WAV, MP3…"
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T09:25:49.149Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
-  },
-  {
-   "id": "963dbb6951cd",
-   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
-   "source": "Sada Elbalad English",
-   "date": "2026-12-18",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T09:25:49.149Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "ecbcf277639b",
