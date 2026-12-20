@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T09:33:39.732Z",
+ "updated": "2026-12-20T11:05:34.789Z",
  "lastMessage": "2026-12-20",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
    "added": 0,
-   "leads": 13
+   "leads": 12
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
    "added": 2,
-   "leads": 18
+   "leads": 17
   },
   {
    "name": "Opportunities for Youth",
-   "ok": false,
-   "error": "HTTP 403",
-   "leads": 38
+   "ok": true,
+   "added": 0,
+   "leads": 36
   },
   {
    "name": "Opportunities Circle",
@@ -47,7 +47,7 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 9
   },
   {
@@ -101,13 +101,13 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "leads": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -137,13 +137,13 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 0
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
-   "ok": true,
-   "added": 0,
+   "ok": false,
+   "error": "HTTP 429",
    "leads": 0
   },
   {
@@ -245,11 +245,131 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1,
+   "added": 2,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "a2b5fe990995",
+   "title": "Fully Free AI Security Course 2026: Protego Offers Advanced Training for Security Architects and Engineers",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zSWxhSVZfdm4xdGZpcjVNYmJXZ0FDWndjSm9LLTZEUXhXUU8yUVRkUnRCbzYwblRsX2tMMml4emp4eWZpdEt1cUFwTmxBdm5VSEIwSG5IUVAxV0FDSGFrMUFyelJHNXhpY3E3dQ?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "ed70e48e6748",
+   "title": "شروط التقديم على منح جامعة كيان للطلاب المصريين.. تفاصيل الالتحاق بـ 700 منحة دراسية",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2dmVxVlRjSk5vemNPWjlYeHAwcW9JQ01qZFYxWlNQWFJ3Y0lTMVRlM2prOC10eFYtNkluSEg4cGE4UGVCZEE?oc=5",
+   "source": "القاهرة 24",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "086e2eda5297",
+   "title": "What Is SAP Certification? 2027 Guide",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14V0xUU01XUUVrdEdhS291WkJFMXBEM0VWczJ3ekVURWRKcDZEdGh1WThUeDRSN2VTSmhuenhCbU4yWE90VF9MV2JGcWpwM2dsODEwSkFwQnA2VTRtQ3VEMA?oc=5",
+   "source": "Coursera",
+   "date": "2026-11-30",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "33a4b3cbd7ea",
+   "title": "10 Best Data Analytics Certifications In 2026",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmR2cy1tY1B6UHpXdTlxNUtFNWRFOWEyOUVmck42RXp4M0c5cS1ySnBMd2Z6bDJ4TF9GMF9SUy1oajIyRE1sRWd1VTVBcGliYnZ1YXFWejlzWTB5b0tlc0VwQVFDSWtTc0NmRjBaWE94Y2phNEZzZUJzbk5JVDhXVmxyMFFlaW5Jdk5ReW5CWVMzWElOM2c?oc=5",
+   "source": "Forbes",
+   "date": "2026-12-01",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "7ec458519c4e",
+   "title": "2026 Pan-Africa Policy Challenge: Win Up to $1,000 in Cash Prizes – Applications Open to African University Students",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hX2ItcmRRd1R5ZFNkUGhrNll1VFJDUEJvVHJiTVlzQWNkTTU2Y0RHbkJ6WGxVNnh3elIwME5pU2M1MHJvcGdoai1BQ3JBUVdBT1h3UG1EakRoRVVGMTFTSHplVVFLZU9HXzdELWZMc0c?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-10",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "990029051544",
+   "title": "Apply for th Kingsgate Young Scholars Academy Cohort III 2027: Fully Funded Leadership Programme for Young Africans",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nLVVRRW9GdldTRWUwZTZ0S2tpbVYtRHR6NTdER19tM1c2MHZrR0VuNUhTalJDRnRON1pNUGFVQUlINnRqWnJvQlFNWTRhWGNyellSNWRwSXBieUd0VGpva2M3amQyME5LMl83ZmtB?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "716de742136f",
+   "title": "Word Password Recovery 1.2",
+   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
+   "source": "Giveaway of the Day (free software)",
+   "date": "2026-12-12",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
+  },
+  {
+   "id": "963dbb6951cd",
+   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
+   "source": "Sada Elbalad English",
+   "date": "2026-12-18",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T11:05:34.789Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "7c4025ff3496",
    "title": "بالبلدي: الشباب والرياضة بدمياط تفتح باب التسجيل في تدريب مجاني لتعلم اللغة الفرنسية",
@@ -285,30 +405,6 @@
    "tag": "Scholarship",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T09:33:39.732Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T09:33:39.732Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
   },
   {
    "id": "c20e6e55533c",
@@ -357,30 +453,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "AOMEI Backupper is reliable Windows backup software for PCs and Servers. Protect your OS, files, and apps with fast disaster recovery, dissimilar hardware deployment, and boot-safe cloning for seamless hard drive upgrades. Keep your data sa…"
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T09:33:39.732Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
-  },
-  {
-   "id": "963dbb6951cd",
-   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
-   "source": "Sada Elbalad English",
-   "date": "2026-12-18",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T09:33:39.732Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "31827f01d63e",
@@ -3777,78 +3849,6 @@
    "tag": "Scholarship",
    "score": 3,
    "summary": "Application Deadline: 12 January 2027, noon CET (Geneva time) Applications are now open for the 2027 ISHR Human Rights Defenders Advocacy Program. For the last 10 years, this flagship training… The post ISHR Human Rights Defenders Advocacy …"
-  },
-  {
-   "id": "a45d6e65d255",
-   "title": "JSPS-UNU Postdoctoral Fellowship Programme 2027 for young scholars and policymakers (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/jsps-unu-postdoctoral-fellowship-programme-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": "Application Deadline: 31 January 2027 (23:59 JST). Applications are now open for the 2027 JSPS-UNU Postdoctoral Fellowship Programme. UNU offers Postdoctoral Fellowships to provide young scholars and policymakers, especially from… The post …"
-  },
-  {
-   "id": "2359964bbf5a",
-   "title": "Bayer Foundation Women Entrepreneurs Award 2027: Win €25,000 in Funding and Join a Six-Month Global Accelerator for Women Entrepreneurs",
-   "link": "https://opportunitiesforyouth.org/2026/12/02/bayer-foundation-women-entrepreneurs-award-2027-win-e25000-in-funding-and-join-a-six-month-global-accelerator-for-women-entrepreneurs/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Contest",
-   "score": 3,
-   "summary": "The Bayer Foundation Women Entrepreneurs Award 2027 is inviting applications from women founders, co-founders, and senior business leaders across Africa, Asia, Latin America, and the Middle East who are building innovative businesses addres…"
-  },
-  {
-   "id": "fbf51364e3f5",
-   "title": "Harvard Growth Lab Policy Research Fellowship 2027: Paid One-Year Research Opportunity in Economic Development and Public Policy at Harvard University, USA",
-   "link": "https://opportunitiesforyouth.org/2026/12/02/harvard-growth-lab-policy-research-fellowship-2027-paid-one-year-research-opportunity-in-economic-development-and-public-policy-at-harvard-university-usa/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": "The Harvard Growth Lab Policy Research Fellowship is an opportunity for qualified economists, policy researchers, development specialists, and data analysts to contribute to applied economic research at Harvard University in Cambridge, Mass…"
-  },
-  {
-   "id": "08cde58dc47f",
-   "title": "التسجيل في برنامج سفراء الذكاء الاصطناعي 2026.. تدريب مجاني للشباب ومنح للمتفوقين بالتعاون مع هواوي",
-   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxORld4WGRRaC0xaXZlZDk1Zk9CaXhlSl9pOGtRNThmTGE0ZkNxU21qdlVCTFRzYkowRXQ3VUEtaFRWbGlFWVdvQ3dqZVdQQTlQR3hsaWEwbVJseGV3Y2s0TDI3dURUYmRjT0pnaUFtbVpubC1Ra244ZjRYVFZURGJkbTBINXRuS3BGcTF0ODdWSk5pYlcxdEdWRm0zbVF2em1oYWM0TnE1cF84VlZmRklkSW4xT2ZSc0JuRlBGemxHXy1lTHBTd2E4M2tENXVfN2pfRDN0VUNqMmE5akl1Y2RjR1NGeUgxOHVlYTZQSE1QZEViZXJQajBvaERYWXE5bE1vRlU4M1pGNlBQblBFMXJ1NzlaVWtlSTFvU01FM1pPb0V6UFFpVllqX3k4MXpFVU9NdE1sVjRQV1ZzT1h1NWRuR25nOTZLMzE1LWN4SjJTd0RiQjFHZVIxREJrVDN4ZUljMU1RY0o2SnJoaU9T?oc=5",
-   "source": "مصر الآن",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "b60208f2c8fc",
-   "title": "منح مجانية بالتعاون مع هواوي.. فتح باب التقديم في برنامج سفراء الذكاء الاصطناعي للشباب",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxQdTdPTTJzaDNwODlPam5jMFA4Uzg2R1FsRzRJVnp1YXhheml4RFpmZzc4eC1lY1B6aEF3aFVSaUVNQ2RONHJ6Q3dKTGJRdzJuTjZjdU1xMENzVlpqSjVXSG9qRmk3ZWQxb1oyZGlRTVBHZVY1bEdyTDJPNF9jWDhra3RXeDdpVG1ja2hLYXJUdlZCOUU5VklaclFiT0dPcU1oQmd1bXdnaTNVektHY1Ixd3ZQV01pc3JBNUNwRnVmQXZqbDRXX1NlR1BxZmZkT1NYc2hrc0ZKRHRHaFd3NGd6M3ZmZnRLdE5aVWktdHFsakpQaW9KQkc1SDRPcWR3QlpBQy1IeHNXRGVhSkNFYmdZNm9WbU9qSDExSWp0YjJ3bEpMX2lDU1E5cTVESWlSSGJqamE4UmFLOWt4LWROcC1EaQ?oc=5",
-   "source": "اوان مصر",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "727a1cb8eaf9",
-   "title": "United Nations OHCHR Minorities Fellowship Program 2027 (Funded)",
-   "link": "https://opportunitydesk.org/2026/12/02/un-ohchr-minorities-fellowship-program-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders fr…"
   }
  ]
 }
