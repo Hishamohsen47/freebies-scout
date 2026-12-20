@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-19T10:58:00.420Z",
- "lastMessage": "2026-12-19",
+ "updated": "2026-12-20T09:33:39.732Z",
+ "lastMessage": "2026-12-20",
  "sources": [
   {
    "name": "Opportunity Desk",
    "ok": true,
    "added": 0,
-   "leads": 14
+   "leads": 13
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
    "added": 2,
-   "leads": 19
+   "leads": 18
   },
   {
    "name": "Opportunities for Youth",
-   "ok": true,
-   "added": 0,
-   "leads": 39
+   "ok": false,
+   "error": "HTTP 403",
+   "leads": 38
   },
   {
    "name": "Opportunities Circle",
@@ -47,8 +47,8 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0,
-   "leads": 8
+   "added": 1,
+   "leads": 9
   },
   {
    "name": "Giveaway of the Day (free software)",
@@ -119,7 +119,7 @@
   {
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -137,13 +137,13 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "leads": 0
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -245,19 +245,55 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "7c4025ff3496",
+   "title": "بالبلدي: الشباب والرياضة بدمياط تفتح باب التسجيل في تدريب مجاني لتعلم اللغة الفرنسية",
+   "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1SNjZjcUdpWVlGZ2J3MENyRGltU3hMOUJ1RXdnZGV1SDJPYVJOT2tOcVMxUk5hQW9JRGltSjRqaWV5OW8?oc=5",
+   "source": "belbalady",
+   "date": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Course",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "638fc7ba6129",
+   "title": "جامعة الوادي الجديد تعلن منحة مجانية لطلاب 3 كليات وتحدد موعد التقديم",
+   "link": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxQcVRKY0c2ZmxyZ2NFa01WRnpCaWEzalFOeDFpQmhULVlBeHBJZ20zWVVNSVh0cVlYaHd2aEg4alByelZGTnBCTHp4SHRaYm95U1JxbTJaSWxxY3IwbVZRNEF0OUw5RVFOQ21CelY2OXZTUE9PQXc2NDJqRU9VUXdRcFZhSDhGNHZaRzB5WmZKcFk2ZmdweUVjU09wZlgwejFRYUFkNHZCUkdEbFZfMG44QmY1YW9sckNOMno0RVg4NGEyZnRvMmFDODU4d1RVN2lZLU9jczZ4Q29xRFBSdUt6ejVkenhHUnlmZFI1VURLZXNGYmFSNVBqUWl1YzI5N09VaGNVaFVRRjRzeS1xMHhJQTU2M1NuWVNjM3RWeHV4MG5fMllodW1KRnRtSmNDSXhsMXlzbEJvZDUxbi1Sc3V1aWtFdjRqQm5haTBickpLLVF6bHZVOElCMllNVFlfZmhVbHBUTXFzdmhHdGdmTFZkZUFsem9ya1NPVEp6WGo2aXV6dUJIRGZKUlJqYnBWbGJTT1d5M0lmVzVnVFA0ODRPbGs3OUJ1UHpoT2o0T09wb3RVd0xfNHNldndjZ3Z3bUVWYmx2SVBnMFVBeWVjRDNveU9hSlV5dTlyMlhURlFIZFVlV215cllHZmRTUTdZWXlGb3k0VGZOaC1BMms2RTQ0NjZ1dE13RjNDZnM0Y2NUZWdoY3Q4UnJEU1ZNcTZNLUdjVFJWNENnMUs4UWhHTjhKY0RBam1sekdoMTZMalRZSmhpOTFId0pDamNIV2p4TmYycHgyamM4X1J0R1FfdTltUFlnOV9XaU3SAewEQVVfeXFMTjlBQk5VWnRkdDltMmNCVC01ZlNtNVhQd0UweFN1OEgtR3N5d2JNMHVDdzIyVVd5UVZBTDlSblRDTjVLNV9hWlZVSVM2MWc3SUY4Um4wQy0wc3Jsb0hya0haU0FZRXl0T2Zlb1JCbkQ3cEw3RERZUVI5N1N3SmtzYmJEd1RicmpwdUlmUTZTM3pRRklRd0hUZjY2VTF4NVhoUWljcGVBV3pQZzRXODlPQmFYRkF1bENEeUJlUG5sc0lfQ3QydFQwS1pvV2ZJai15VVVLQ1RlSHZYbWpUcGE4UE5ab3pud2RieUg0eFNxY0RveW9mTGMtTHYyOGt4ckdFS0lTS3Y3MklvZVJRY1pmdGdieW5FaU55VGFCWE84WWFBZ0tiOU1fc040N0NoRUZkemNwTjNHVmxJUVl4dERxZWRTRjlhWWRqa1pIWGFXSXpXV2NBaHRYc3lUbFJCX1pjU3R3OVg3YW1ScDRHTkI0eGZTOTRoRk1QcTgxS3RGYjZTUVluVDBERHZuSkpuRXFRQ1Z6VGxHOFlmRzItSTZjUG1rQlFGYXdlendvSVFQRkdDU3VSOGp1ekNtODlZa3VTaEpMM2pVX2lZTlNWMF9DYTFCaklkWjFlSmJ6UWRsSF9DV1FmTUxOSjV3NkJiYmFBX01VU1NfVG83d0JpWlFYam9RcFR2NUhlS25ETGFOZDIyZktoMWxkazYxejJzdjQxTFpER1BOWWppN2poT3E3UVhwMDBkS055NWpmQ245c2FGRWRudnB3dUpJWU5oZVZMcGNJczMzS3FCempJZHc3TVFiQUVVNmxOdmJGd20?oc=5",
+   "source": "Masrawy",
+   "date": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "22495e6bb5d7",
+   "title": "Apply for the FDL Africa Research Sprint 2027: Fully Funded AI Research Fellowship in Cape Town, South Africa",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1pRFdOaGRKYVNqOEY2Y3ZrMGZRaU9qY3BvLXBrZWJuUEtsODZrY0xFNDlFMDBCSzM5d3FfV0Y3ZDUwcXlGRjNuOHRyeXZZQ0k4RlU1dk5xb19xcDkzaXBIVXFvQVhVZWZTTEs4Zkp2dzk?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-06",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
   {
    "id": "e98136729f11",
    "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
    "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
    "source": "Opportunities for Africans",
    "date": "2026-12-14",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T10:58:00.420Z",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
    "tag": "Contest",
    "score": 2,
    "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
@@ -268,11 +304,59 @@
    "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
    "source": "Opportunities for Africans",
    "date": "2026-12-14",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T10:58:00.420Z",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
    "tag": "Contest",
    "score": 2,
    "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "c20e6e55533c",
+   "title": "Flat6Labs and Germany’s develoPPP Ventures Launch €100k Matching Grants in Egypt",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTEtMk1rbm5wN0hwTm5XMW1aeWRTMktIVjdSaDVLVjZkYTVJZENrOUFaanR5Q2NlZUh4NXNSdERRZkk1RlM1Z0h6NFNaMzdIMXI0UjRvLXI2Ni1nUW1MZkRYa3Z4SEJ0R183eTk5LWhxMWxuTkRXanRXU0ZTNjFEQnpIS1ZORFg3b3Q2b1VqeEthVmc4bW1nWW5teGVKc2h2MXZmUlJGMkZWc1ZXRXRtaHA1WEttUEtJS3JEUA?oc=5",
+   "source": "Launch Base Africa",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "cccd679bad5b",
+   "title": "منحة التضامن من الفيفا.. انتعاشة مالية جديدة تنتظر اتحاد الكرة المصري",
+   "link": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPa0NBWGY4c0dRQ05Obkd1ZlJweHhCTTRkcGNtamlzb2RmNlQyNDdWdGtsMjFxX05ZT01WVTh6YnhOaXdVUThhTnZTR2paVV9falFCZTYtUjNMQ3RiVnZoLUxad2dhaFoxY09ieVJUNzNYd1B1Z3hhY21JdFpLZnRlUVdWdnBVY3U1cEVXYXZfeFpEVXYxbThpZmNMSFNpR0NDSUdBeDhheGJKLWhvTVhGeEQxOTRvVmVXcXZJd3dvR21CdTUtNFJidFV2Rkt6cHlpNU9ybkZUalY1bXBQU2l3RTVvaV9rNW9nVDRTNnRnQW1FOGI4akRkaENPNHJsbHRIemFXbmh3RXRjN1c2VkJCQ2pPYUhwX091ZFZFQmRxNVFIdk1icERVQWNPbWF3NVhvVmQ0YTFsNFVJaEN2NnU0TmNGR2VLRFdpWlFZbWV5QnZTRlZwM1BpZmxEeFV5bkVIN0tZNC1hRjRRSkVRcGs0Ykl6dHhSd1dYdGxfR0hpQUFEeUpoQ2l5RmRNRDF0ZVF0cGhhZzQtbjZyd2hQaFcyMnNIb21BbWp1dFQyZnkxdVVUSEFPSHNyM0djNUg4ZjRGUFpwT1lfRnBxN3duNGxqb2RTRm1TbTJIbDhHTlQ2ZGFYc2ZEakFTemxDZ0dRLWFiMzlVSGl0cnZiZVgwZldJ?oc=5",
+   "source": "winwin",
+   "date": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "cab4da95bb88",
+   "title": "معالم منطقة الشاطبي.. 41 صورة و7 فيديوهات نتاج ورشة للتصوير بقصر ثقافة الإسكندرية",
+   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE01M0JLQUdybUlhMWRZY0dsZWNNTnAtMVhGcGlRUmVGY0dPWThvNzB2N0pzUWRPNlVrd2tFRlVRMFhuSVdKbmc?oc=5",
+   "source": "القاهرة 24",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "50e17a73be2d",
+   "title": "AOMEI Backupper Home (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-aomei-backupper-home-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-19",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "AOMEI Backupper is reliable Windows backup software for PCs and Servers. Protect your OS, files, and apps with fast disaster recovery, dissimilar hardware deployment, and boot-safe cloning for seamless hard drive upgrades. Keep your data sa…"
   },
   {
    "id": "716de742136f",
@@ -280,8 +364,8 @@
    "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
    "source": "Giveaway of the Day (free software)",
    "date": "2026-12-12",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T10:58:00.420Z",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
    "tag": "Software",
    "score": 1,
    "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
@@ -292,8 +376,8 @@
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
    "source": "Sada Elbalad English",
    "date": "2026-12-18",
-   "firstSeen": "2026-12-19",
-   "foundAt": "2026-12-19T10:58:00.420Z",
+   "firstSeen": "2026-12-20",
+   "foundAt": "2026-12-20T09:33:39.732Z",
    "tag": "Language",
    "score": 1,
    "summary": ""
@@ -3765,90 +3849,6 @@
    "tag": "Scholarship",
    "score": 2,
    "summary": "Deadline: January 31, 2027 Applications are open for the UN OHCHR Minorities Fellowship Program 2027. Launched in 2005, the Minorities Fellowship Programme (MFP) is OHCHR’s most comprehensive training programme for human rights defenders fr…"
-  },
-  {
-   "id": "42a8aa08ec81",
-   "title": "Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027",
-   "link": "https://opportunitydesk.org/2026/12/02/ghent-university-special-research-fund-doctoral-scholarships-for-candidates-from-the-global-south-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "Deadline: February 9, 2027 Applications are open for the Ghent University Special Research Fund – Doctoral Scholarships for Candidates from the Global South 2027. With support from its “Special Research Fund” (BOF) Ghent University grants a…"
-  },
-  {
-   "id": "9c24da4d0f70",
-   "title": "AESP/IPA Pan-Africa Policy Challenge 2026 for African Undergraduate Students (USD $1,000 in Prizes)",
-   "link": "https://www.opportunitiesforafricans.com/aesp-ipa-pan-africa-policy-challenge-2026/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: December 18, 2026 Applications are now open for the 2026 AESP/IPA Pan-Africa Policy Challenge. Organized by the African Economic Scholars Program (AESP) and Innovations for Poverty Action (IPA),… The post AESP/IPA Pan-…"
-  },
-  {
-   "id": "374a6da105b6",
-   "title": "Research Grant Opportunity: US$10,000 Funding and Professional Development for Female Early-Career Researchers in Early Childhood Development and the Future of Work in Africa",
-   "link": "https://opportunitiesforyouth.org/2026/12/02/research-grant-opportunity-us10000-funding-and-professional-development-for-female-early-career-researchers-in-early-childhood-development-and-the-future-of-work-in-africa/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Overview: Research Grants and Capacity-Building Programme for Female Researchers Female early-career researchers across Africa have an exciting opportunity to advance their academic careers, contribute to evidence-based policymaking, and st…"
-  },
-  {
-   "id": "086e2eda5297",
-   "title": "What Is SAP Certification? 2027 Guide",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14V0xUU01XUUVrdEdhS291WkJFMXBEM0VWczJ3ekVURWRKcDZEdGh1WThUeDRSN2VTSmhuenhCbU4yWE90VF9MV2JGcWpwM2dsODEwSkFwQnA2VTRtQ3VEMA?oc=5",
-   "source": "Coursera",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "33a4b3cbd7ea",
-   "title": "10 Best Data Analytics Certifications In 2026",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmR2cy1tY1B6UHpXdTlxNUtFNWRFOWEyOUVmck42RXp4M0c5cS1ySnBMd2Z6bDJ4TF9GMF9SUy1oajIyRE1sRWd1VTVBcGliYnZ1YXFWejlzWTB5b0tlc0VwQVFDSWtTc0NmRjBaWE94Y2phNEZzZUJzbk5JVDhXVmxyMFFlaW5Jdk5ReW5CWVMzWElOM2c?oc=5",
-   "source": "Forbes",
-   "date": "2026-12-01",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Course",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "e891d00624c3",
-   "title": "Applications Open for International Prize “Women, Entrepreneurship and Digital”!",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdmhqa0JGRzZmdEMtNnhiVDZyTFFlekRzS3Y1UFNNSTFrb0s5VGtmclg1M01melZlT2xoNFloYlR3dU95WjRaZVBydG1EaUcxbTQyN3QzQjVNUTNRbTc2ZFV1dEhEemNxNU95anBDbVd6UUhCVGVKRzdfYTBDVWtSdGpiQ1F6R21mNzFBX0FWLXE2RUx5OGxHcEFjNENKdnlBUC1ocTZ1SHlpNkF4M1FROFpYQ20tcGxpSWtaM3Q1MUxWNjdQanfSAboBQVVfeXFMTUlMNUtTeHVGS0RkZ0ZhMmY4aUt3YzRuT2VqNl93T2hBeWQ5REJyeGhZRzFwRngyNGNpYXFYLTRuTGNRN05RMWJUUTk3THF6M2xDWmtOZ2ZQdGdfZGxnTG40VXpsRUVpRmhTeTg1cjFpb2NHUk50dFFaMU1DVnFFWW1YSk9BcWxSeXpic0dpNlVIZmhqWEJsN2hpQjUtcTFjaVAyMm5CQjZJUEMxYUpfRUYxNmJMSEkzQ2RR?oc=5",
-   "source": "fundsforNGOs",
-   "date": "2026-12-01",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "66090d89d2ad",
-   "title": "فرصة جديدة للشباب لتعلم تقنيات الذكاء الاصطناعي.. منح مجانية للمتفوقين بالتعاون مع «هواوي»",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qQjRCUDNFSnJWUmRQdVJobngxWWtLMUNrV0VsS0pmNWEzUENaNHZfa1pSQnVtZnQxcXdkVUZnZUhTeXpxNG9OYnhCZUZHdw?oc=5",
-   "source": "التعمير",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
   }
  ]
 }
