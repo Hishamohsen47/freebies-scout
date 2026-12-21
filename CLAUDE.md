@@ -1,15 +1,11 @@
-# Freebies Scout — notes for Claude (or anyone helping Hisham)
+# Freebies Scout — maintenance instructions
 
 For app development and future upgrades, begin with [AI-HANDOFF](AI-HANDOFF/README.md).
 
-This repository is a personal web app that tracks free opportunities for **Hisham** (31, Egypt).
-It runs entirely on GitHub Pages: no server, no accounts, no Claude needed to use it.
+This is a personal opportunity tracker hosted on GitHub Pages. No server or account is required.
 
-## Who it's for
-- Materials Engineering graduate (GUC), Google Data Analytics certified, Order Handling Specialist (SAP) in supply chain.
-- Goals: a **remote job** (analytics, supply chain, engineering or creative), growing **Onza** (his online bag store; he shoots the product photos), personal growth.
-- Gear and skills: Fujifilm X-T4; PC with Ryzen 5 5600X + RTX 3060 Ti; Excel, SQL, Power BI, Tableau, R, SAP, SolidWorks, ANSYS, Premiere, Lightroom, Photoshop, DaVinci Resolve. Arabic and English fluent, German and Italian basic.
-- Enjoys gaming, photography, filmmaking, calisthenics, travel, tech.
+## Scout preferences
+Use the public category structure and the owner's private eligibility preferences. Focus on Egypt-eligible remote work, data analytics, supply chain, engineering, creative skills, e-commerce, and free learning. Confirm age-specific or other private eligibility criteria with the owner before marking an offer verified. Keep personal profiles in private storage.
 
 ## How the app is built
 | File | Role | Who edits it |
@@ -22,12 +18,12 @@ It runs entirely on GitHub Pages: no server, no accounts, no Claude needed to us
 | `robot/list-names.mjs` | Prints everything the app already has, to avoid duplicates | Run it, don't edit |
 | `.github/workflows/leads.yml` | Runs the robot daily at 03:23 UTC with a 05:41 UTC backup and republishes the site on every push | Rarely |
 
-User progress (statuses, notes, own items) lives in each device's browser storage, **never in this repository**. Nothing you change here can wipe it. The app matches items **by name**, so don't rename an existing item; if a name must change, add the new one and leave the old.
+User progress (statuses, notes, own items) lives in each device's browser storage, **never in this repository**. Preserve storage keys, schemas and IDs to avoid losing progress. The app matches items **by name**, so don't rename an existing item; if a name must change, add the new one and leave the old.
 
 ## Adding checked finds (the "scout" job)
 1. Run `node robot/list-names.mjs` to see what already exists.
 2. Research. **Verify every claim on an official page** (the organiser's own site); news articles are leads, not proof. Skip anything you can't verify.
-3. Fit for Hisham: open to Egyptians living in Egypt, aged 31, and actually free (say so in `catch` if something costs money). Prefer items that serve the remote-job hunt, Onza, his gear, or his learning goals.
+3. Fit: open to Egyptians living in Egypt and actually free (say so in `catch` if something costs money). Confirm private eligibility criteria separately. Prefer offers that serve the owner's goals.
 4. Append to `scout.json`:
    - `items[]`: `{ "name", "category", "what", "catch", "fit": "Top pick|Useful|Nice to have|Not for you", "when", "link": "https://… (official page)", "addedOn": "YYYY-MM-DD" }`
    - `deadlines[]`: `{ "what", "date": "YYYY-MM-DD", "start": "YYYY-MM-DD|null", "end": "YYYY-MM-DD|null", "when": "in words", "todo": "next action", "confidence": "Confirmed|Expected|Recurring" }`

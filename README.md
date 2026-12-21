@@ -52,7 +52,7 @@ so open each one and confirm it's free and open to you before you act.
 
 ## Good to know
 
-- **Your progress lives on each device.** Your phone and PC each keep their own copy. To move progress, use **More → Export backup** on one device and **Import backup** on the other. Export a backup now and then, too.
+- **Your progress lives on each device.** Your phone and PC each keep their own copy. To move progress, use **More → Export backup** on one device and **Import backup** on the other. Export a backup now and then, too. Restore previews the date and counts, offers a pre-restore download, and keeps current progress if storage cannot be written.
 - **Keep an online copy.** Export a backup, then upload the dated JSON file to a private Google Drive folder. The app does not upload automatically, so you stay in control of the copy.
 - **The list itself is public.** Anyone with the link can see the freebies list, but your statuses and notes are never uploaded anywhere.
 - **Reminders:** in **Deadlines**, tap **Add all upcoming to calendar**. Your calendar app then reminds you even when this app is closed.

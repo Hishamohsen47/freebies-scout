@@ -25,3 +25,6 @@ jobs:
           node --check robot/lead-rules.mjs
           node --check robot/list-names.mjs
           node --check robot/telegram.mjs
+
+      - name: Browser backup and offline smoke test
+        run: node scripts/browser-smoke.mjs

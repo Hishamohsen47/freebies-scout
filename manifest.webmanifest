@@ -1,7 +1,7 @@
 {
   "name": "Freebies Scout",
   "short_name": "Freebies",
-  "description": "Hisham's freebies, deadlines and daily leads. Works offline.",
+  "description": "Personal freebies, deadlines and daily leads. Works offline.",
   "start_url": "./#today",
   "scope": "./",
   "display": "standalone",
