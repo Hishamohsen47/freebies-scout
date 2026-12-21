@@ -1,24 +1,24 @@
 {
- "updated": "2026-12-20T11:05:34.789Z",
- "lastMessage": "2026-12-20",
+ "updated": "2026-12-21T10:52:43.567Z",
+ "lastMessage": "2026-12-21",
  "sources": [
   {
    "name": "Opportunity Desk",
-   "ok": true,
-   "added": 0,
-   "leads": 12
+   "ok": false,
+   "error": "This operation was aborted",
+   "leads": 11
   },
   {
    "name": "Opportunities for Africans",
    "ok": true,
    "added": 2,
-   "leads": 17
+   "leads": 16
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 0,
-   "leads": 36
+   "added": 4,
+   "leads": 39
   },
   {
    "name": "Opportunities Circle",
@@ -35,8 +35,8 @@
   {
    "name": "Scholars4Dev",
    "ok": true,
-   "added": 0,
-   "leads": 3
+   "added": 1,
+   "leads": 4
   },
   {
    "name": "Class Central",
@@ -47,14 +47,14 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 0,
-   "leads": 9
+   "added": 1,
+   "leads": 10
   },
   {
    "name": "Giveaway of the Day (free software)",
    "ok": true,
-   "added": 1,
-   "leads": 10
+   "added": 0,
+   "leads": 9
   },
   {
    "name": "Remotive (remote data jobs)",
@@ -72,7 +72,7 @@
    "name": "We Work Remotely",
    "ok": true,
    "added": 0,
-   "leads": 18
+   "leads": 16
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -101,13 +101,13 @@
   {
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 0
   },
   {
    "name": "Google News: \"supply chain\" OR logistics free course certificate",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -137,13 +137,13 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 1,
+   "added": 3,
    "leads": 0
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -226,8 +226,8 @@
   },
   {
    "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
-   "ok": false,
-   "error": "HTTP 429",
+   "ok": true,
+   "added": 0,
    "leads": 0
   },
   {
@@ -245,11 +245,191 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "e98136729f11",
+   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
+   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
+  },
+  {
+   "id": "32251d2713c6",
+   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
+   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
+   "source": "Opportunities for Africans",
+   "date": "2026-12-14",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Contest",
+   "score": 2,
+   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "8162bc93f47e",
+   "title": "Free Online Course on UNFC and UNRMS: Learn Sustainable Resource Management and Critical Energy Transition Minerals",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/free-online-course-on-unfc-and-unrms-learn-sustainable-resource-management-and-critical-energy-transition-minerals/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": "Are you interested in sustainable resource management, renewable energy, critical minerals, environmental governance and the global transition towards a low-carbon economy? An online course introducing the United Nations Framework Classific…"
+  },
+  {
+   "id": "439cb67bbe4e",
+   "title": "DELTAS Africa Platform 2027: Apply for Up to US$6 Million in Research Grants to Advance African-Led Scientific Innovation, Health Research and Institutional Development",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/deltas-africa-platform-2027-apply-for-up-to-us6-million-in-research-grants-to-advance-african-led-scientific-innovation-health-research-and-institutional-development/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "1. Overview of the DELTAS Africa Platform Funding Opportunity The DELTAS Africa Platform is a major pan-African research funding initiative intended to expand African-led scientific research, strengthen institutional capacity and improve th…"
+  },
+  {
+   "id": "7df665e5d46e",
+   "title": "Boston New Urban Mechanics Summer Fellowship 2027: Applications Now Open for a 10-Week Civic Innovation and Public Service Opportunity",
+   "link": "https://opportunitiesforyouth.org/2026/12/21/boston-new-urban-mechanics-summer-fellowship-2027-applications-now-open-for-a-10-week-civic-innovation-and-public-service-opportunity/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The City of Boston has officially opened applications for the 2027 New Urban Mechanics (MONUM) Summer Fellowship, offering an exciting opportunity for creative, curious, innovative, and entrepreneurial individuals interested in public servi…"
+  },
+  {
+   "id": "f7a24d951694",
+   "title": "Youth Leadership Program 2027: HeR Liberty, Digital Opportunity Trust and Mastercard Foundation Open Applications for Young African Leaders",
+   "link": "https://opportunitiesforyouth.org/2026/12/20/youth-leadership-program-2027-her-liberty-digital-opportunity-trust-and-mastercard-foundation-open-applications-for-young-african-leaders/",
+   "source": "Opportunities for Youth",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": "Are you a young graduate passionate about leadership, entrepreneurship, digital innovation, community development, and creating meaningful social change? The Youth Leadership Program 2027, an initiative under the Going Beyond Project, prese…"
+  },
+  {
+   "id": "8cbed80b7f06",
+   "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+   "link": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
+   "source": "Scholars4Dev",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …"
+  },
+  {
+   "id": "04eec41a4748",
+   "title": "فتح باب التسجيل المجاني لزيارة معرض الخريف 2027 في نسخته السابعة والثلاثين",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TeEJqRWFhMTN0MV95UTZ1RGtQbkNCRFY2U2V1ZVpYM2xlQ2phQTgwaE1JMzR5QmppQlNZZVBLTXZkMzA0SG5rTFJRQUxndkxFUE9Ca1NTNndWSGpZcmdHaHppVQ?oc=5",
+   "source": "Alayam.com",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Event",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "804b60f18154",
+   "title": "الجامعة المصرية اليابانية وإحدى شركات السيارات تطلقان 12 منحة دراسية | صور",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uaWVlNVNxelNfa3pTa2dYQUdjQWU5RF9lQndobWsyLW02MEROYmEzTDF5bE5SNHEzWl9Hek0xRlZVSXRFZXJQdllET1ZqaW5Ga0N5Ym13?oc=5",
+   "source": "بوابة الأهرام",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "3afc56023ed4",
+   "title": "منحة 30 ألف يورو ومنازل مجانية.. 4 مناطق أوروبية تغري السكان بالانتقال إليها",
+   "link": "https://news.google.com/rss/articles/CBMi7ARBVV95cUxQMUhWS1hMU3lUbDI1bTBRVjU3TS1qWUpPVFNsSDl0Zm5iU3Z4ZklidlNRQ20xajJQWHVsaHZrdVFKUkZuY3I1aXZyd1NCbGpCY1d6aXNxTVNlOXkyN29PNVdDNW1yYnVxdDVLOXNfQWYyNG0zU2RZMVIzYXJGR0VMY0hpSGxROF8wMldTd09jNGpOTVFzRHRLNU0yV1QtSU5GcU0xdWoxbTAwRlpPV2g1SHpWZDZPOFBZNEFTMUtKNXlWWmRMdkdDajJpYWZxaFU2OTlvdGROU3JFQmhxU3NnRmE2YUVZbmp2UDVmS2Y2a2VLdlVxd1pCbHp0cGhHRThUUVRmMHRMZGxQNHhLMFp0YzhBZHJqZ0MzZ1ZJOHJUd3UyS2V6LXlOSEd5T3ZOdmNScW5qeURRM3A0aHBEMnpVcEdsUDB3QnpGek5PSGwyaTRfTmc2bUFaODZacnF4aXdvczBEY3JXVDdVTy1lNkF3eTBWTmhqN1Z5LVZlOVUwTl9tYnRQMmZNZWFfMVpsVkRSa1ZSZTJlVVJ6VmpWXzZRZDJwVzRjLTJWRi0zY0RSUWxuSEVzOHdZTkRLNG5ocUFUVzhEWm80QnFxRk1LWmE2X0djM1BMWlpUUTA4dk5PMFdEYU9tMm0yMFh4cEdON2Q1ejhNOTZjQXdVLW5VZDliWDJaaDR0MWhJbDdrOFZSVUs3c0FOSnNWVDkwSkxvXzFYNnJDX2h4N2p6eHdvZTBJdkJHWk5kMTFudzlnc1JSdGRDeWt2SkU2bHRRX2t5WnU3V0NjVGxvZ2VyNDFVTF91V01NU3NfLXg3Z0xRdtIB8gRBVV95cUxOOTJ6STVxYm5oQkxIQnBETnZIVlRuZ0tyR3ZUckVVUmFZU0luX1RpYnhFNTJfaW9VR09yN0dtQTk4UUJzZXVlYWV0eGdWcXJKbUQ2UjlGTWRUbU9rcDhsRmRyMlFYcDRNQkZVT2RCN3l6djFicWQwckhEZnBpUENzcENseXc3aW5jZkhUdDBfVVAyTmRRVFBsYUNnWTdtV3gzR1E1MWI3N2lWcV9XSzExX1FlTXI1WkM4Zl9lcjNIWEtZanUza1c2S3NaQS1EVXlJM2RSbUtUZHBrODNkRDRFb0E2elJzVm5zd0JjNW1oeGtza0VsT3NmUkp3OTdtbFBBbDFMU1NyNEZZMFdYRWlDNlhBbkFzbmVQY1ZNdTdKSkxJQVFmUlNTYkJzRFJlTHlVdVRwVVgzVlRYNlpFOVdRSC1ZMWt1VTgyNEtlYkVfbVRkRkxSaG9jU01mQXlvd3ZJMXphdmd4ZlRKa2FqX0xXa2g2VmdBS2xRTWh3VzRiaUFJRE5pSUhURFBWOUhoZTBnTWR6dkV1VUduN2dYNjVyQ1FvZ1dNZlNsU09zZEhFeldSNk01eHZhdkVqRHV0aUhXR3B5ZkpFbjRyWnhjQ1YwLWhjdkZDMW4zbkd2STZ3andFSFd5b2NSa0hnLTNSODR1WFhBUmh3MVhaMDJnSWItOVZrbFFsWG91ckJJME9uaXhWZm9UUUhyRzB0RHV5cGpJZ0t2Ulo0WlVTUDJQV0VjLVJkVF90OE5VV09VYWtlSWprYjNScmxySW5tTUFUeTdwWURUNWVnTVMtS3Fyd2QzSTZyNkNoOFdfRGVZYm1FSWNCZw?oc=5",
+   "source": "Masrawy",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "341fadc395c1",
+   "title": "منح دراسية وخصم 50% من رسوم الالتحاق بالجامعة المصرية اليابانية لأبناء الصحفيين",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHa190RVRNWE1adlVtbElCNUNpY3V6N0pxYmxYazNSMjdqNFNDVm9IWWNodXZrVFV1ejZ2ZWY5M0pfSWFsQmg5WjM3UzdIM21zU3pkQ3ROVUN6UFMtMWE0?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "e950a47205a6",
+   "title": "رئيس مياه القاهرة يطالب بورشة مركزية متطورة بالأميرية",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBSYzJIa1Y4cnB5RzNxcG5SeWZCME9WTUNqN2Y5alVLbU9VNWkwZXBGcHV6RldmNE9CdWJENW9iTjBFSnR4NUN3Rldn?oc=5",
+   "source": "بوابة مولانا",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Course",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "0ee78ede2804",
+   "title": "Call for Applications: Aspire Leaders Program 2026 (Cohort 4) – Fully Funded Global Leadership Fellowship",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOWUI3bnJVMU9BTXNZYzItVlliX2lZSUdKcHdSN3k5VFpVSVVERm8xOEdqbFdQa2ozaXFwaUM2Y1FpcWU2NEJEY3JhQy0tVExDZmxCZjZURjNoQ0lXUWhvTzlXZkhXZTViRzFMV29qYVRvaFZ1VTdTLWVxUDJ5eFVHeGM5TWc2RlR1d3dhc210ZnJMeV83Y3h4RjctZlY0dDYtNWQ3WWhSSlhiN3RjUE5QNXJYQlMyREZMNTNiM1pCOGxDRkFRZncyaEpB?oc=5",
+   "source": "MSME Africa",
+   "date": "2026-12-11",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "5114f1c6a40f",
+   "title": "25 Christmas Fonts (100% discount)",
+   "link": "https://sharewareonsale.com/s/free-25-christmas-fonts-100-discount",
+   "source": "SharewareOnSale (free software)",
+   "date": "2026-12-20",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Software",
+   "score": 1,
+   "summary": "These fonts are suitable for Christmas cards, wedding invitations, branding, stationery, blog design, custom art, custom stamps, custom embossers, or any design purpose. You can use it for your personal use, or for a commercial project. The…"
+  },
+  {
+   "id": "963dbb6951cd",
+   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
+   "source": "Sada Elbalad English",
+   "date": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T10:52:43.567Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
+  },
   {
    "id": "a2b5fe990995",
    "title": "Fully Free AI Security Course 2026: Protego Offers Advanced Training for Security Architects and Engineers",
@@ -273,30 +453,6 @@
    "tag": "Scholarship",
    "score": 3,
    "summary": ""
-  },
-  {
-   "id": "e98136729f11",
-   "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
-   "link": "https://www.opportunitiesforafricans.com/the-2027-gcsp-prize-for-transformative-futures-in-peace-and-security/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T11:05:34.789Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
-  },
-  {
-   "id": "32251d2713c6",
-   "title": "2027 Commonwealth Youth Awards for Excellence in Development Work.",
-   "link": "https://www.opportunitiesforafricans.com/2027-commonwealth-youth-awards-for-excellence-in-development-work/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-14",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T11:05:34.789Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
   },
   {
    "id": "086e2eda5297",
@@ -344,30 +500,6 @@
    "foundAt": "2026-12-20T11:05:34.789Z",
    "tag": "Course",
    "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "716de742136f",
-   "title": "Word Password Recovery 1.2",
-   "link": "https://www.giveawayoftheday.com/word-password-recovery-2/",
-   "source": "Giveaway of the Day (free software)",
-   "date": "2026-12-12",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T11:05:34.789Z",
-   "tag": "Software",
-   "score": 1,
-   "summary": "Word Password Recovery recovers forgotten open passwords from .docx and .doc files, and instantly removes edit-restriction protection without any password. Load one or more Word files - edit protection is lifted right away, no password requ…"
-  },
-  {
-   "id": "963dbb6951cd",
-   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
-   "source": "Sada Elbalad English",
-   "date": "2026-12-18",
-   "firstSeen": "2026-12-20",
-   "foundAt": "2026-12-20T11:05:34.789Z",
-   "tag": "Language",
-   "score": 1,
    "summary": ""
   },
   {
@@ -3717,138 +3849,6 @@
    "tag": "Job",
    "score": 2,
    "summary": "Application Deadline: December 18, 2026 Applications are now open for the 2027 Africa Finance Corporation (AFC) Summer Internship Programme. AFC is a Multilateral Financial Institution, created in 2007 by sovereign… The post The Africa Fina…"
-  },
-  {
-   "id": "1f8e7295cc6b",
-   "title": "Best photography competitions to enter in 2026",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcGtxMmJ1YkFmVnN6TUVXOFBubVJyWmd2dXJ6RmNscy1tSTlNS3RQMEhST0lvTHJFMy0xNENzeXFzVGdSei1lcVFobXRTUVk4Yy1DMWEzSUF4RzhSQ0N2ZDJlczJXT0tMUDV6d012a0dyNHVrejdMR2h3TVc5blVyRVprWXE3anpBT1NKSFZVcXk?oc=5",
-   "source": "Amateur Photographer",
-   "date": "2026-11-30",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "726b5fa9fabb",
-   "title": "Seven of the 21 startups in Visa’s latest Africa fintech accelerator are Nigerian. Here’s what each one does",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVE5ZamhkVEc2Vl9idW1Gb2FBaXktaFI1a0pMbXZIYVp0VTNrWWxIeHNrWk00eVdyTEc1RVdxMUhyZmhOZ01Ndk1qSjJyWkJxNUpmMC1Obl9fbW1UQlZscEJ2YlVUV2ZuUXZ4V0pER1BhV3BrenVDNnF4aHFSSXVMVEhGZw?oc=5",
-   "source": "TechCity",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "672364b50cf1",
-   "title": "بالصور: من مستشفى الشهيد عوض أحمد بمودية.. بدء التسجيل للمخيم الطبي المجاني للمياه البيضاء",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE84eTBQblh3OU9jVjM3NEkwRmRCNkFpQUdYb1JKeUJaSkxyUHB6dEUtM3MzMHRVWnpaNTFQTzJqT1hOcWdWcEE?oc=5",
-   "source": "الخلاصة نت",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Other",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "e14078cf5c8b",
-   "title": "صفقة حكومية غامضة في مصر: منح طلعت مصطفى أرض \"الحزب الوطني\"",
-   "link": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNMjNkWEcwQWZTalBGRzFUdzFQbzVFUzNET3dEX3k0RmE5NTFNVENLVGZObm9WYmVldlI0TlFUZTBzSU9fUjk0OGNIMVJjM1hjbjZaVVFSZDhGVlVCTURKbVFWRkFaXzg2SGMzM1NrWjNlclh4UjBtWEhiSDZlcWFUbkhrdC10MUVHVDhRUEZsNWI1ekhMWnRNUTV5b1FQdGNWLU1FVmFzMmZNTkZMWGppeXM5NjNOMGo4alpPeU01aXFNVHNYLXI0azQyNGhvb0VaaW9iSnpZODlINFhMOUhGb3FDbnNub2FBcGNPZkdBSURhV3I3bVc3ZnY0UEw5dUtwak0wWXpTSE54WHF1MHdlRmY4UXVqOWM0X2R0VV93RnRBZEx2MElSbjk2djl5QktUYjN5cjhPUHh1Z1I4cHZqUzg5Q1pxSHM4LWJYakczLWJURHlHZnVrTHQ3eEMtZHM3ckdJWFdMcVlhLVNtcW5Db0Y3cTl3OGNBdjEzUjREZy1YODJOWXBvVWs3akxZLUNwNEs2NWU5VldOclJTcnF4T0YzQXUwZEI3MXN1empoUGN1VldmVzVuUWdXRF9tYXliTGc5OEtERQ?oc=5",
-   "source": "العربي الجديد",
-   "date": "2026-12-04",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "4c60ead65f08",
-   "title": "4 دول تفتح أبوابها للمصريين.. منح ومساعدات مالية وسكن للراغبين في الانتقال",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50T2NISnVHZFNCbWJkYkRCUjMwelY2MHRxeEdJbHp3b0xSZGlxT05fZENQN0ZVQnlPNWNWSU95NVJHWDdUa1FmYl80TVpIWWpaY3VxbnFmZ2VGb2dWdEZV?oc=5",
-   "source": "المصري اليوم",
-   "date": "2026-12-04",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "3daa2ddac4c3",
-   "title": "ترامب يتهم النرويج بالتأثير على قرارات منح جائزة نوبل للسلام (تفاصيل)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5WeDJqSWx4endVWUp4X2o3RHdBZVlpQWJzUG11Qzl3Tzctbk42eU9WSk5kejZfY2N4UXJtcnltemgyWVctdTYyN1hzbXQ3QlhWSzNNd3laWm1nOVN0d3Fv?oc=5",
-   "source": "المصري اليوم",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": ""
-  },
-  {
-   "id": "5b57ec06ecb7",
-   "title": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internship",
-   "link": "https://opportunitiesforyouth.org/2026/12/03/wto-announces-2027-internship-opportunities-in-switzerland-apply-for-intellectual-property-government-procurement-competition-policy-and-procurement-internship/",
-   "source": "Opportunities for Youth",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T05:32:14.694Z",
-   "tag": "Contest",
-   "score": 2,
-   "summary": "WTO Announces 2027 Internship Opportunities in Switzerland: Apply for Intellectual Property, Government Procurement, Competition Policy and Procurement Internships The World Trade Organization (WTO) has announced exciting internship opportu…"
-  },
-  {
-   "id": "86b1935d6d62",
-   "title": "Think Ahead: Business Quality Analyst",
-   "link": "https://weworkremotely.com/remote-jobs/think-ahead-business-quality-analyst",
-   "source": "We Work Remotely",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Job",
-   "score": 6,
-   "summary": "Headquarters: United States AHEAD builds platforms for digital business. By weaving together advances in cloud infrastructure, automation and analytics, and software delivery, we help enterprises deliver on the promise of digital transforma…"
-  },
-  {
-   "id": "46bd83ccaa87",
-   "title": "Affirm: Compliance Analyst II, Fair Lending",
-   "link": "https://weworkremotely.com/remote-jobs/affirm-compliance-analyst-ii-fair-lending",
-   "source": "We Work Remotely",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Job",
-   "score": 4,
-   "summary": "Headquarters: Remote US At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About the Legal, Compliance, and Publ…"
-  },
-  {
-   "id": "9d838c33efcc",
-   "title": "Royal Society Africa Prize 2027 (£15,000 grant)",
-   "link": "https://opportunitydesk.org/2026/12/02/royal-society-africa-prize-2027/",
-   "source": "Opportunity Desk",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Contest",
-   "score": 3,
-   "summary": "Deadline: February 19, 2027 Nominations are open for the Royal Society Africa Prize 2027. The Africa Prize is awarded to scientists based in Africa who are making an innovative contribution to the biological or physical sciences which contr…"
-  },
-  {
-   "id": "4b0bbb9011e0",
-   "title": "ISHR Human Rights Defenders Advocacy Programme 2027 for Human Rights Defenders (Scholarships Available)",
-   "link": "https://www.opportunitiesforafricans.com/ishr-human-rights-defenders-advocacy-programme-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-02",
-   "firstSeen": "2026-12-03",
-   "foundAt": "2026-12-03T02:40:05.139Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": "Application Deadline: 12 January 2027, noon CET (Geneva time) Applications are now open for the 2027 ISHR Human Rights Defenders Advocacy Program. For the last 10 years, this flagship training… The post ISHR Human Rights Defenders Advocacy …"
   }
  ]
 }
