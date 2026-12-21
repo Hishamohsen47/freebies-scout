@@ -91,6 +91,10 @@ No GitHub connection? Ask any AI for a CSV in the format described in `SCOUT.md`
 
 Game giveaway data comes from GamerPower.com. News leads come from Google News searches and public opportunity sites.
 
+## Verification and deadlines
+
+The robot extracts explicit full-year closing dates from English and Arabic feed text. These dates are **reported, not confirmed**; contradictory dates, payment warnings and eligibility restrictions are flagged. Reported past deadlines are excluded from priority review and the morning digest. A current structured employer job listing confirms only listing presence, not personal eligibility. The daily collector also checks a bounded allowlist of curated official URLs without following redirects; 404/410 means recheck, and other failures remain unknown. This does not refresh the manual evidence date or prove that the offer is free. Checked future closing dates are automatically added to Deadlines; old automatic Top Picks are flagged for recheck rather than deleted. Reported deadlines due within seven days are separately marked in Telegram.
+
 ## Maintaining the project
 
 Start with [AI-HANDOFF](AI-HANDOFF/README.md). Run `node --test` with Node.js 24. The **Checks** workflow runs the same tests on pull requests and pushes to main.

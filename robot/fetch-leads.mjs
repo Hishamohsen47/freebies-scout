@@ -8,6 +8,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { summarizeSources, appendSourceHistory } from './source-health.mjs';
 import { eligibleLocation, parseGreenhouse, isNearDuplicate } from './lead-rules.mjs';
+import { assessLead, leadAvailability, cairoDay, checkOfficialLink } from './verification.mjs';
 import { topicOf, balancedLeads, orderedFetch, parseAshby } from './lead-topics.mjs';
 
 const OUT = new URL('../leads.json', import.meta.url);
@@ -147,7 +148,7 @@ function passes(title, desc, news, source, min = 2, must = null) {
 
 const isoDay = d => { const x = new Date(d); return isNaN(x) ? '' : x.toISOString().slice(0, 10); };
 const now = new Date().toISOString();
-const today = now.slice(0, 10);
+const today = cairoDay(new Date(now));
 const cutoff = new Date(Date.now() - KEEP_DAYS * 864e5).toISOString().slice(0, 10);
 const key = s => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 // Near-duplicates: the same story from several publishers. Two titles sharing most words count as one.
@@ -163,7 +164,7 @@ try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 // Old leads are re-checked against today's rules, so tightening a filter also cleans the list.
 const sourceKey=s=>s.label?`${s.name}: ${s.label}`:s.name;
 const bySource = new Map(SOURCES.map(s => [sourceKey(s), s]));
-const byId = new Map((old.leads || []).filter(l => (l.firstSeen || l.date) >= cutoff).filter(l => { const s = bySource.get(l.sourceId||l.source); if (s?.kind === 'remotive' && !eligibleLocation((l.summary || '').match(/^Open to: (.*?)\. /)?.[1])) return false; return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).filter(l => !isDup(l.title)).map(l => { const s = bySource.get(l.sourceId||l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; l.topic=topicOf({...l,topic:s?.topic||l.topic}); return [l.id, l]; }));
+const byId = new Map((old.leads || []).filter(l => (l.firstSeen || l.date) >= cutoff).filter(l => { const s = bySource.get(l.sourceId||l.source); if (s?.kind === 'remotive' && !eligibleLocation((l.summary || '').match(/^Open to: (.*?)\. /)?.[1])) return false; return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).filter(l => !isDup(l.title)).map(l => { const s = bySource.get(l.sourceId||l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; l.topic=topicOf({...l,topic:s?.topic||l.topic}); l.verification ||= assessLead(l,today); return [l.id, l]; }));
 const seenTitles = new Set([...byId.values()].map(l => key(l.title)));
 const report = [];
 
@@ -192,10 +193,11 @@ for (let index=0;index<activeSources.length;index++) {
       if (day < cutoff) continue;
       const id = createHash('sha1').update(it.link).digest('hex').slice(0, 12);
       const tk = key(title);
-      if (byId.has(id) || seenTitles.has(tk) || isDup(title)) continue;
+      if(byId.has(id)){const existing=byId.get(id);if(existing.sourceId===sourceId||s.kind==='ashby'||s.kind==='greenhouse')existing.verification=assessLead({title,summary:desc,link:it.link,kind:s.kind,checkedOn:today,previous:existing.verification},today);continue;}
+      if (seenTitles.has(tk) || isDup(title)) continue;
       const tag = s.tag || (TAGS.find(([, r]) => r.test(title + ' ' + desc + ' ' + s.name)) || ['Other'])[0];
       const summary = desc ? desc.slice(0, 240) + (desc.length > 240 ? '…' : '') : '';
-      byId.set(id, { id, title, link: it.link, source, sourceId, date: day, firstSeen: today, foundAt: now, tag, topic:topicOf({topic:s.topic,title,tag,summary}), score, summary });
+      byId.set(id, { id, title, link: it.link, source, sourceId, date: day, firstSeen: today, foundAt: now, tag, topic:topicOf({topic:s.topic,title,tag,summary}), score, summary, verification:assessLead({title,summary:desc,link:it.link,kind:s.kind,checkedOn:today},today) });
       seenTitles.add(tk);
       n++;
     }
@@ -214,7 +216,13 @@ const leads=balancedLeads(ranked,MAX_LEADS,12);
 const sourceLeadCounts = new Map(summarizeSources(report, leads).map(s => [s.name, s.leads]));
 const sources = report.map(source => ({ ...source, leads: sourceLeadCounts.get(source.name) || 0 }));
 
-if(!dryRun)await writeFile(OUT, JSON.stringify({ updated: now, lastMessage: old.lastMessage || '', sources, sourceHistory: appendSourceHistory(old.sourceHistory, now, sources), leads }, null, 1) + '\n');
+let checkedItems=[];try{checkedItems=JSON.parse(await readFile(new URL('../scout.json',import.meta.url),'utf8')).items||[]}catch{}
+const linkResults=await orderedFetch(checkedItems.slice(0,30),4,x=>checkOfficialLink(x.link,today));
+const officialChecks=linkResults.filter(r=>r.ok&&r.value).map(r=>r.value);
+console.log('Official links: '+JSON.stringify(officialChecks.reduce((a,r)=>{a[r.state]=(a[r.state]||0)+1;return a},{})));
+for(const c of officialChecks.filter(c=>c.state==='missing'))console.log('Official link requires recheck: '+c.link+' (HTTP '+c.httpStatus+')');
+if(!dryRun)await writeFile(OUT, JSON.stringify({ updated: now, officialChecks, lastMessage: old.lastMessage || '', sources, sourceHistory: appendSourceHistory(old.sourceHistory, now, sources), leads }, null, 1) + '\n');
+console.log('Verification: '+JSON.stringify(leads.reduce((a,l)=>{const k=leadAvailability(l.verification,today);a[k]=(a[k]||0)+1;return a},{})));
 const added = report.reduce((a, r) => a + (r.added || 0), 0);
 console.log(`leads.json: ${leads.length} leads (${added} new today)`);
 for (const r of report) console.log(`${r.ok ? 'ok ' : 'ERR'} ${r.name}${r.ok ? ` +${r.added}` : ' ' + r.error}`);

@@ -5,6 +5,7 @@ on:
       - 'robot/sources.json'
       - 'robot/fetch-leads.mjs'
       - 'robot/lead-topics.mjs'
+      - 'robot/verification.mjs'
       - '.github/workflows/source-probe.yml'
   workflow_dispatch:
 permissions:

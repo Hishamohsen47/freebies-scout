@@ -78,12 +78,12 @@ test('verified cards include only checked, eligible, still-open offers', () => {
   const app = read('index.html');
   const start = app.indexOf('function verifiedOffers(');
   assert.ok(start >= 0);
-  const code = app.slice(start, app.indexOf('function renderToday()', start));
+  const code = app.split('/* SCORING START */')[1].split('/* SCORING END */')[0]+'\n'+app.slice(start, app.indexOf('function renderToday()', start));
   const today = '2026-12-04';
   const offer = { name: 'Example', cost: 'Free', eligibility: 'Worldwide', checkedOn: today, link: 'https://example.com/' };
   const items = [offer, { ...offer, name: 'Expired', closesOn: '2026-12-03' }, { ...offer, name: 'Open now', closesOn: '2027-01-05' }, { ...offer, name: 'Unverified', checkedOn: '' }, { ...offer, name: 'Skipped' }];
   const result = vm.runInNewContext(code + '\nverifiedOffers(items).map(x => x.name).join(",")', {
-    items, TODAY: today,
+    items, TODAY: today, URL, officialLinkCheck:()=>null,
     S: { items: [{ name: 'Skipped', status: 'Skip' }], deleted: { items: [] } },
     norm: s => String(s).toLowerCase(), str: s => String(s ?? ''),
     urlOK: s => /^https?:/.test(s), isDate: s => /^\d{4}-\d{2}-\d{2}$/.test(s),
