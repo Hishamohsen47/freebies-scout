@@ -24,11 +24,12 @@ test('payment and eligibility warning outrank current listing',()=>{
  assert.equal(v.risk.length,2);assert.equal(leadAvailability(v,day),'caution');
 });
 test('official link checks never follow redirects, never visit arbitrary hosts and never imply offer validity',async()=>{
- let calls=0;const request=async(url,opts)=>{calls++;assert.equal(opts.redirect,'manual');assert.equal(opts.method,'HEAD');return {status:404}};
+ let calls=0;const request=async(url,opts)=>{calls++;assert.equal(opts.redirect,'manual');assert.ok(['HEAD','GET'].includes(opts.method));return {status:404}};
  assert.equal(await checkOfficialLink('https://untrusted.test/',day,request),null);
  assert.equal(await checkOfficialLink('https://sqlbolt.com@untrusted.test/',day,request),null);
  assert.equal((await checkOfficialLink('https://sqlbolt.com/',day,request)).state,'missing');
- assert.equal(calls,1);
+ assert.equal(calls,2);
+ assert.equal((await checkOfficialLink('https://sqlbolt.com/',day,async(url,opts)=>({status:opts.method==='HEAD'?404:200}))).state,'reachable');
  assert.equal((await checkOfficialLink('https://sqlbolt.com/',day,async()=>({status:302}))).state,'unknown');
 });
 test('Cairo dates roll at local midnight',()=>assert.equal(cairoDay(new Date('2026-12-21T22:10:00Z')),day));

@@ -52,7 +52,10 @@ export async function checkOfficialLink(link,day,fetcher=fetch){
   if(u.protocol!=='https:'||u.username||u.password||u.port||!OFFICIAL_HOSTS.has(u.hostname))return null;
   try{
     // Never follow redirects or visit arbitrary lead URLs. A response is link evidence, not offer verification.
-    const r=await fetcher(u.href,{method:'HEAD',redirect:'manual',signal:AbortSignal.timeout(6500)});
+    const opts={redirect:'manual',signal:AbortSignal.timeout(6500)};
+    let r=await fetcher(u.href,{...opts,method:'HEAD'});
+    // Some providers return a different HEAD response. Confirm missing status with a normal GET; discard the body.
+    if([404,410,405,501].includes(r.status)){r=await fetcher(u.href,{...opts,method:'GET'});await r.body?.cancel().catch(()=>{});}
     const status=r.status;
     return {link,checkedOn:day,state:status===404||status===410?'missing':status>=200&&status<300?'reachable':'unknown',httpStatus:status};
   }catch{return {link,checkedOn:day,state:'unknown'}}
