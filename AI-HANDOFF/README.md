@@ -45,3 +45,7 @@ Use the optional top-level `watchlist` array for future calls with no confirmed 
 ## Scoring and Top Picks
 
 The app calculates an estimated match score locally. The unchecked robot feed is never treated as verified just from its score. Supply the verified scout entry with its official HTTPS link, explicit cost and eligibility, checkedOn, and closesOn if confirmed. Optional `leadId` or `leadIds` tie the checked result to collected headlines whose publisher URLs differ; keep them to respect previous dismissals and prevent duplicates. Do not change an existing entry name. High-scoring eligible free offers are promoted automatically, but user-edited or skipped items and deletion markers take precedence. Verification freshness is 30 days for evergreen offers and 14 days for deadline-based offers. The app does not perform AI verification of live official pages in Phase 3.
+
+## Topic coverage
+
+Keep source topic keys stable (`career`, `ai`, `data`, `business`, `creative`, `engineering`, `agriculture`, `local`, `travel`, `gaming`, `other`). `lead-topics.mjs` and the embedded browser topic classifier share the same classification rules; tests enforce compatible coverage. URLs and provider source names stay stable. New source health is visible in More; a quiet valid result is not a failure. `--dry-run --expanded-only` probes the latest expanded sources without writing or notification.

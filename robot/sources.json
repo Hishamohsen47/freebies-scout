@@ -1,5 +1,5 @@
 {
-  "_help": "Edit this file on GitHub to change what the robot checks. 'feeds' are RSS addresses. 'searches' are Google News searches (lang 'ar' for Arabic, 'days' = how recent). 'min' = how many keywords an item must match (2 is normal; 1 for feeds that only post freebies). 'tag' forces a label. 'must' = words the title must contain (separate with |). 'block' = words that drop an item. The robot reports each source as ok or failed in the app's More tab. Feeds with \"kind\": \"remotive\" read Remotive's job API; 'locations' keeps only jobs open to those regions.",
+  "_help": "Edit this file on GitHub to change what the robot checks. 'feeds' are RSS addresses. 'searches' are Google News searches (lang 'ar' for Arabic, 'days' = how recent). 'min' = how many keywords an item must match (2 is normal; 1 for feeds that only post freebies). 'tag' forces a label. 'must' = words the title must contain (separate with |). 'block' = words that drop an item. The robot reports each source as ok or failed in the app's More tab. Feeds with \"kind\": \"remotive\" read Remotive's job API; 'locations' keeps only jobs open to those regions. Optional topic assigns a personal-interest group. expanded marks sources introduced in the Phase 4 expansion; dry-run --expanded-only probes those entries without writing data.",
   "feeds": [
     {
       "name": "Opportunity Desk",
@@ -27,20 +27,23 @@
     },
     {
       "name": "Class Central",
-      "url": "https://www.classcentral.com/report/feed/"
+      "url": "https://www.classcentral.com/report/feed/",
+      "topic": "data"
     },
     {
       "name": "SharewareOnSale (free software)",
       "url": "https://sharewareonsale.com/feed",
       "min": 1,
       "tag": "Software",
-      "must": "giveaway|100%|free"
+      "must": "giveaway|100%|free",
+      "topic": "gaming"
     },
     {
       "name": "Giveaway of the Day (free software)",
       "url": "https://www.giveawayoftheday.com/feed/",
       "min": 1,
-      "tag": "Software"
+      "tag": "Software",
+      "topic": "gaming"
     },
     {
       "name": "Remotive (remote data jobs)",
@@ -48,7 +51,8 @@
       "kind": "remotive",
       "tag": "Job",
       "min": 1,
-      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
+      "topic": "career"
     },
     {
       "name": "Remotive (remote supply chain jobs)",
@@ -56,14 +60,16 @@
       "kind": "remotive",
       "tag": "Job",
       "min": 1,
-      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
+      "topic": "career"
     },
     {
       "name": "We Work Remotely",
       "url": "https://weworkremotely.com/remote-jobs.rss",
       "tag": "Job",
       "min": 1,
-      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
+      "topic": "career"
     },
     {
       "name": "Canonical (Egypt-eligible jobs)",
@@ -71,150 +77,362 @@
       "kind": "greenhouse",
       "tag": "Job",
       "min": 1,
-      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|inventory|data engineer|data scien|reporting"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|inventory|data engineer|data scien|reporting",
+      "topic": "career"
+    },
+    {
+      "name": "Hire Hangar (Ashby Egypt-eligible remote jobs)",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/hirehangar?includeCompensation=false",
+      "kind": "ashby",
+      "topic": "career",
+      "tag": "Job",
+      "min": 1,
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|inventory|data engineer|data scientist|machine learning|ai engineer|operations|marketing|creative|video editor|designer|materials engineer",
+      "expanded": true
+    },
+    {
+      "name": "Darkroom (Ashby Egypt-eligible remote jobs)",
+      "url": "https://api.ashbyhq.com/posting-api/job-board/darkroom?includeCompensation=false",
+      "kind": "ashby",
+      "topic": "career",
+      "tag": "Job",
+      "min": 1,
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|inventory|data engineer|data scientist|machine learning|ai engineer|operations|marketing|creative|video editor|designer|materials engineer",
+      "expanded": true
     }
   ],
   "searches": [
     {
       "q": "Egypt free training registration",
-      "days": 7
+      "days": 7,
+      "topic": "local"
     },
     {
       "q": "scholarship Egyptians fully funded",
-      "days": 7
+      "days": 7,
+      "topic": "travel"
     },
     {
       "q": "\"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-      "days": 14
+      "days": 14,
+      "topic": "data"
     },
     {
       "q": "\"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
-      "days": 14
+      "days": 14,
+      "topic": "data"
     },
     {
       "q": "\"SAP\" free certification OR \"free learning\" SAP",
-      "days": 21
+      "days": 21,
+      "topic": "data"
     },
     {
       "q": "\"supply chain\" OR logistics free course certificate",
-      "days": 21
+      "days": 21,
+      "topic": "data"
     },
     {
       "q": "\"free to enter\" OR \"free entry\" photography competition deadline",
-      "days": 14
+      "days": 14,
+      "topic": "creative"
     },
     {
       "q": "Egypt startup OR \"small business\" grant applications open",
-      "days": 14
+      "days": 14,
+      "topic": "business"
     },
     {
       "q": "Egypt \"applications open\" fellowship OR programme OR program",
-      "days": 14
+      "days": 14,
+      "topic": "local"
     },
     {
       "q": "Cairo \"free entry\" exhibition OR festival OR concert",
-      "days": 7
+      "days": 7,
+      "topic": "local"
     },
     {
       "q": "تدريب مجاني التسجيل",
       "lang": "ar",
-      "days": 7
+      "days": 7,
+      "topic": "local"
     },
     {
       "q": "منحة مجانية للمصريين",
       "lang": "ar",
-      "days": 7
+      "days": 7,
+      "topic": "travel"
     },
     {
       "q": "مبادرة وزارة الاتصالات فتح باب التسجيل",
       "lang": "ar",
-      "days": 7
+      "days": 7,
+      "topic": "data"
     },
     {
       "q": "\"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
       "lang": "ar",
-      "days": 14
+      "days": 14,
+      "topic": "data"
     },
     {
       "q": "معهد تكنولوجيا المعلومات منحة مجانية",
       "lang": "ar",
-      "days": 14
+      "days": 14,
+      "topic": "data"
     },
     {
       "q": "دخول مجاني متحف OR مهرجان القاهرة",
       "lang": "ar",
-      "days": 7
+      "days": 7,
+      "topic": "local"
     },
     {
       "q": "ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
       "lang": "ar",
-      "days": 7
+      "days": 7,
+      "topic": "creative"
     },
     {
       "q": "\"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
-      "days": 14
+      "days": 14,
+      "topic": "data"
     },
     {
       "q": "Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
-      "days": 21
+      "days": 21,
+      "topic": "data"
     },
     {
       "q": "Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
-      "days": 30
+      "days": 30,
+      "topic": "business"
     },
     {
       "q": "\"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
-      "days": 30
+      "days": 30,
+      "topic": "business"
     },
     {
       "q": "\"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
-      "days": 30
+      "days": 30,
+      "topic": "business"
     },
     {
       "q": "دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
       "lang": "ar",
-      "days": 14
+      "days": 14,
+      "topic": "business"
     },
     {
       "q": "\"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
-      "days": 30
+      "days": 30,
+      "topic": "creative"
     },
     {
       "q": "مسابقة أفلام قصيرة مجانية التقديم",
       "lang": "ar",
-      "days": 30
+      "days": 30,
+      "topic": "creative"
     },
     {
       "q": "Goethe-Institut Kairo OR Cairo free OR kostenlos",
       "days": 30,
       "tag": "Language",
-      "min": 1
+      "min": 1,
+      "topic": "local"
     },
     {
       "q": "\"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
       "days": 30,
       "tag": "Language",
-      "min": 1
+      "min": 1,
+      "topic": "local"
     },
     {
       "q": "كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
       "lang": "ar",
       "days": 30,
       "tag": "Language",
-      "min": 1
+      "min": 1,
+      "topic": "local"
     },
     {
       "q": "\"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-      "days": 14
+      "days": 14,
+      "topic": "travel"
     },
     {
       "q": "site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
       "lang": "ar",
-      "days": 30
+      "days": 30,
+      "topic": "business"
     },
     {
       "q": "site:britishcouncil.org.eg arts open call OR application OR opportunity",
-      "days": 30
+      "days": 30,
+      "topic": "creative"
+    },
+    {
+      "q": "site:cloud.google.com/blog/topics/training-certifications (\"free\" OR \"no-cost\" OR credits OR voucher)",
+      "topic": "ai",
+      "tag": "Course",
+      "must": "free|no-cost|credits|voucher|training",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:developers.googleblog.com (\"free\" OR credits OR challenge OR workshop) AI",
+      "topic": "ai",
+      "tag": "Course",
+      "must": "free|credits|challenge|workshop",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
+      "topic": "ai",
+      "tag": "Course",
+      "must": "free|course|training|challenge|hackathon",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:aws.amazon.com/blogs/training-and-certification (\"free\" OR voucher OR challenge OR credits)",
+      "topic": "data",
+      "tag": "Course",
+      "must": "free|voucher|challenge|credits",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:techcommunity.microsoft.com (\"Applied Skills\" OR \"Fabric\" OR \"Power BI\") (\"free\" OR challenge OR voucher)",
+      "topic": "data",
+      "tag": "Course",
+      "must": "free|challenge|voucher|applied skills",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:itida.gov.eg (training OR scholarship OR freelancing) (register OR apply OR registration OR initiative)",
+      "topic": "career",
+      "tag": "Course",
+      "must": "training|scholarship|registration|applications|gigs",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:jobs.ashbyhq.com (Egypt OR worldwide) (\"data analyst\" OR \"supply chain\" OR \"AI engineer\") remote",
+      "topic": "career",
+      "tag": "Job",
+      "must": "analyst|supply chain|ai engineer|data engineer",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:shopify.com (free OR grant OR credits) (merchant OR academy OR marketing)",
+      "topic": "business",
+      "tag": "Course",
+      "must": "free|grant|credits",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:facebook.com/business (Blueprint OR small business) (free OR webinar OR training)",
+      "topic": "business",
+      "tag": "Course",
+      "must": "free|webinar|training",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:agri.gov.eg (بطاطس OR مزارعين OR الزراعة) (تدريب OR ندوة OR مبادرة OR دعم)",
+      "topic": "agriculture",
+      "tag": "Course",
+      "must": "تدريب|ندوة|مبادرة|دعم",
+      "lang": "ar",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:fao.org Egypt (farmers OR potato OR agriculture) (training OR workshop OR applications)",
+      "topic": "agriculture",
+      "tag": "Course",
+      "must": "training|workshop|applications|call",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:ansys.com (free OR webinar OR course) (simulation OR materials OR engineering)",
+      "topic": "engineering",
+      "tag": "Course",
+      "must": "free|webinar|course",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:blogs.solidworks.com (free OR training OR webinar OR certification)",
+      "topic": "engineering",
+      "tag": "Course",
+      "must": "free|webinar|training|certification",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
+      "topic": "creative",
+      "tag": "Software",
+      "must": "free|giveaway",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:polyhaven.com (CC0 OR free) (assets OR textures OR HDRI OR models)",
+      "topic": "creative",
+      "tag": "Software",
+      "must": "cc0|free|assets|textures",
+      "lang": "en",
+      "days": 30,
+      "min": 1,
+      "expanded": true
+    },
+    {
+      "q": "site:itida.gov.eg (تسجيل OR تدريب OR منحة OR مبادرة) (بيانات OR ذكاء OR عمل حر)",
+      "topic": "career",
+      "tag": "Course",
+      "must": "تسجيل|تدريب|منحة|مبادرة",
+      "lang": "ar",
+      "days": 30,
+      "min": 1,
+      "expanded": true
     }
   ],
   "block": [

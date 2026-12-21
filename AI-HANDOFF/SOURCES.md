@@ -19,3 +19,11 @@ Updated 8 December 2026. See `robot/sources.json` for the machine-readable watch
 
 Prefer official free offers with a working access link and clear eligibility. Favor hands-on analytics and supply-chain samples, fully free certificates, photo competitions with a confirmed open deadline, and small-business programs available in Egypt. Skip expired rounds, paid trials mislabeled as free, and broad “EMEA” job listings unless Egypt eligibility is explicit.
 
+
+## Phase 4 source expansion (December 22)
+
+62 configured sources, including two Ashby public job boards (Hire Hangar and Darkroom) that previously listed Egypt-eligible remote jobs. The parser accepts only listed fully remote postings whose location or secondary location explicitly includes Egypt or worldwide. Job eligibility remains a review lead, not a final confirmation. API schema: https://developers.ashbyhq.com/docs/public-job-posting-api.
+
+New official-domain search watches cover Google Cloud/Developer Blog, Hugging Face, AWS training, Microsoft Tech Community, ITIDA, Shopify, Meta, Egypt's Ministry of Agriculture, FAO, Ansys, SolidWorks, Adobe and Poly Haven. These Google News searches are discovery signals and can legitimately be quiet. Do not confuse a responding RSS source with verified offers.
+
+User topic preferences are browser-local. The collector reserves up to 12 of the 300 retained leads per topic, then fills remaining slots by recency and score. Four bounded fetch workers preserve deterministic processing order. Run `node robot/fetch-leads.mjs --dry-run --expanded-only` for a read-only source probe; it never writes leads.json or sends Telegram.

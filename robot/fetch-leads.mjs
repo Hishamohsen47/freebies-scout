@@ -8,9 +8,13 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { summarizeSources, appendSourceHistory } from './source-health.mjs';
 import { eligibleLocation, parseGreenhouse, isNearDuplicate } from './lead-rules.mjs';
+import { topicOf, balancedLeads, orderedFetch, parseAshby } from './lead-topics.mjs';
 
 const OUT = new URL('../leads.json', import.meta.url);
 const CONFIG = new URL('./sources.json', import.meta.url);
+const dryRun=process.argv.includes('--dry-run');
+const expandedOnly=process.argv.includes('--expanded-only');
+if(expandedOnly&&!dryRun)throw new Error('--expanded-only requires --dry-run');
 const KEEP_DAYS = 45;      // how long a lead stays in the list
 const MAX_LEADS = 300;     // cap on leads.json size
 const PER_SOURCE = 25;     // newest items read from each feed
@@ -31,6 +35,7 @@ const FALLBACK = {
 
 // An item must hit at least `min` WANT patterns (title or summary); each extra hit ranks it higher.
 const WANT = [
+  /\b(artificial intelligence|AI agents?|cloud credits|free credits|hackathon|webinar|solidworks|ansys|simulation|CAD|agricultur\w*|potato\w*|farmers?|farming|irrigation|presets?|templates?|HDRI|CC0|skill builder|applied skills)\b/i, /ذكاء اصطناعي|محاكاة|زراعة|بطاطس|مزارع|ندوة|مبادرة/,
   /(?<![-\w])free\b(?!-)/i, /fully[- ]funded/i, /scholarship/i, /fellowship/i, /\bgrant/i, /voucher/i, /certific/i,
   /\bcourse/i, /bootcamp/i, /training/i, /competition|contest|award|prize/i, /giveaway|100% (off|discount)|full version|\blicen[cs]e\b/i,
   /data (analy|scien)|analytics|power bi|tableau|\bsql\b|python/i, /supply chain|logistics|procurement|\bsap\b/i,
@@ -77,6 +82,7 @@ const text = s => decode(decode(s)).replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' '
 const tagOf = (re, block) => { const m = block.match(re); return m ? m[1] : ''; };
 
 function parseFeed(xml) {
+  if(!/<(?:rss|feed|(?:rdf:)?RDF)\b/i.test(xml))throw new Error('response is not RSS or Atom');
   const out = [];
   const items = xml.match(/<item\b[\s\S]*?<\/item>/gi) || xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [];
   for (const b of items.slice(0, PER_SOURCE)) {
@@ -100,11 +106,11 @@ function parseRemotive(json, locations) {
 
 async function get(url) {
   try { return await get1(url); }
-  catch (e) { const m = String(e.message || e); if (/HTTP (403|406|415|429|5\d\d)|abort|fetch failed/i.test(m)) { await new Promise(r => setTimeout(r, 4000)); return await get1(url, /HTTP 41[5]|HTTP 406/.test(m) ? '*/*' : undefined); } throw e; }
+  catch (e) { const m = String(e.message || e); if (/HTTP (403|406|415|429|5\d\d)|abort|fetch failed/i.test(m)) { await new Promise(r => setTimeout(r, 2500)); return await get1(url, /HTTP 41[5]|HTTP 406/.test(m) ? '*/*' : undefined); } throw e; }
 }
 async function get1(url, accept) {
   const ctl = new AbortController();
-  const t = setTimeout(() => ctl.abort(), 20000);
+  const t = setTimeout(() => ctl.abort(), 12000);
   try {
     const r = await fetch(url, { signal: ctl.signal, headers: { 'user-agent': 'Mozilla/5.0 (compatible; FreebiesScoutLeads/1.0; personal use)', accept: accept || 'application/rss+xml, application/xml, text/xml, */*' } });
     if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -120,8 +126,8 @@ const BLOCK = (cfg.block || []).filter(w => typeof w === 'string' && w.trim()).m
 function mustRe(m) { if (typeof m !== 'string' || !m.trim()) return null; try { return new RegExp(m.split('|').map(w => w.trim().replace(/[.*+?^${}()[\]\\]/g, '\\$&')).filter(Boolean).join('|'), 'i'); } catch { return null; } }
 
 const SOURCES = [
-  ...(cfg.feeds || []).filter(f => f && /^https?:\/\//.test(f.url || '')).map(f => ({ name: f.name || f.url, url: f.url, min: f.min ?? 2, tag: f.tag, must: mustRe(f.must), kind: f.kind, locations: f.locations })),
-  ...(cfg.searches || []).filter(s => s && s.q).map(s => ({ name: s.lang === 'ar' ? 'Google News (Arabic)' : 'Google News', label: s.q, url: gnews(s.q, s.lang, s.days || 7), news: true, min: s.min ?? 2, tag: s.tag, must: mustRe(s.must) })),
+  ...(cfg.feeds || []).filter(f => f && /^https?:\/\//.test(f.url || '')).map(f => ({ name: f.name || f.url, url: f.url, min: f.min ?? 2, tag: f.tag, must: mustRe(f.must), kind: f.kind, locations: f.locations, topic: f.topic, expanded: f.expanded, company:f.company })),
+  ...(cfg.searches || []).filter(s => s && s.q).map(s => ({ name: s.lang === 'ar' ? 'Google News (Arabic)' : 'Google News', label: s.q, url: gnews(s.q, s.lang, s.days || 7), news: true, min: s.min ?? 2, tag: s.tag, must: mustRe(s.must), topic:s.topic, expanded:s.expanded })),
 ];
 
 // Returns a relevance score (0 = drop). News items are judged on the headline alone,
@@ -155,16 +161,21 @@ function isDup(title) {
 let old = { leads: [] };
 try { old = JSON.parse(await readFile(OUT, 'utf8')); } catch { /* first run */ }
 // Old leads are re-checked against today's rules, so tightening a filter also cleans the list.
-const bySource = new Map(SOURCES.filter(s => !s.news).map(s => [s.name, s]));
-const byId = new Map((old.leads || []).filter(l => (l.firstSeen || l.date) >= cutoff).filter(l => { const s = bySource.get(l.source); if (s?.kind === 'remotive' && !eligibleLocation((l.summary || '').match(/^Open to: (.*?)\. /)?.[1])) return false; return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).filter(l => !isDup(l.title)).map(l => { const s = bySource.get(l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; return [l.id, l]; }));
+const sourceKey=s=>s.label?`${s.name}: ${s.label}`:s.name;
+const bySource = new Map(SOURCES.map(s => [sourceKey(s), s]));
+const byId = new Map((old.leads || []).filter(l => (l.firstSeen || l.date) >= cutoff).filter(l => { const s = bySource.get(l.sourceId||l.source); if (s?.kind === 'remotive' && !eligibleLocation((l.summary || '').match(/^Open to: (.*?)\. /)?.[1])) return false; return passes(l.title, l.summary || '', !l.summary, l.source, s ? s.min : 2, s ? s.must : null); }).filter(l => !isDup(l.title)).map(l => { const s = bySource.get(l.sourceId||l.source); l.tag = (s && s.tag) || (TAGS.find(([, r]) => r.test(l.title + ' ' + (l.summary || '') + ' ' + l.source)) || ['Other'])[0]; l.topic=topicOf({...l,topic:s?.topic||l.topic}); return [l.id, l]; }));
 const seenTitles = new Set([...byId.values()].map(l => key(l.title)));
 const report = [];
 
-for (const s of SOURCES) {
+const activeSources=expandedOnly?SOURCES.filter(s=>s.expanded):SOURCES;
+const fetched=await orderedFetch(activeSources,4,s=>get(s.url));
+for (let index=0;index<activeSources.length;index++) {
+  const s=activeSources[index],result=fetched[index];
   let n = 0;
   try {
-    const raw = await get(s.url);
-    const items = s.kind === 'remotive' ? parseRemotive(raw, s.locations) : s.kind === 'greenhouse' ? parseGreenhouse(raw) : parseFeed(raw);
+    if(!result.ok)throw result.error;
+    const raw=result.value;
+    const items = s.kind === 'remotive' ? parseRemotive(raw, s.locations) : s.kind === 'greenhouse' ? parseGreenhouse(raw) : s.kind === 'ashby' ? parseAshby(raw).map(j=>({...j,title:j.title+' — '+(s.company||s.name.split(' (')[0])})) : parseFeed(raw);
     const sourceId = s.label ? `${s.name}: ${s.label}` : s.name;
     for (const it of items) {
       let title = it.title;
@@ -174,7 +185,7 @@ for (const s of SOURCES) {
         if (m) { title = m[1].trim(); source = m[2].trim(); }
         else if (it.src) source = it.src;
       }
-      const desc = s.news ? '' : it.desc;
+      const desc = s.news ? '' : text(it.desc);
       const score = passes(title, desc, s.news, source, s.min, s.must);
       if (!score) continue;
       const day = isoDay(it.date) || today;
@@ -184,25 +195,28 @@ for (const s of SOURCES) {
       if (byId.has(id) || seenTitles.has(tk) || isDup(title)) continue;
       const tag = s.tag || (TAGS.find(([, r]) => r.test(title + ' ' + desc + ' ' + s.name)) || ['Other'])[0];
       const summary = desc ? desc.slice(0, 240) + (desc.length > 240 ? '…' : '') : '';
-      byId.set(id, { id, title, link: it.link, source, sourceId, date: day, firstSeen: today, foundAt: now, tag, score, summary });
+      byId.set(id, { id, title, link: it.link, source, sourceId, date: day, firstSeen: today, foundAt: now, tag, topic:topicOf({topic:s.topic,title,tag,summary}), score, summary });
       seenTitles.add(tk);
       n++;
     }
-    report.push({ id: sourceId, name: sourceId, ok: true, added: n });
+    report.push({ id: sourceId, name: sourceId, ok: true, topic:s.topic, added: n });
   } catch (e) {
-    report.push({ id: s.label ? `${s.name}: ${s.label}` : s.name, name: s.label ? `${s.name}: ${s.label}` : s.name, ok: false, error: String(e.message || e).slice(0, 120) });
+    report.push({ id: s.label ? `${s.name}: ${s.label}` : s.name, name: s.label ? `${s.name}: ${s.label}` : s.name, ok: false, topic:s.topic, error: String(e.message || e).slice(0, 120) });
   }
 }
 
-const leads = [...byId.values()]
+const ranked = [...byId.values()]
   .filter(l => (l.firstSeen || l.date) >= cutoff)
   .sort((a, b) => (b.foundAt || b.firstSeen || '').localeCompare(a.foundAt || a.firstSeen || '') || (b.score || 0) - (a.score || 0))
-  .slice(0, MAX_LEADS);
+;
+const leads=balancedLeads(ranked,MAX_LEADS,12);
 
 const sourceLeadCounts = new Map(summarizeSources(report, leads).map(s => [s.name, s.leads]));
 const sources = report.map(source => ({ ...source, leads: sourceLeadCounts.get(source.name) || 0 }));
 
-await writeFile(OUT, JSON.stringify({ updated: now, lastMessage: old.lastMessage || '', sources, sourceHistory: appendSourceHistory(old.sourceHistory, now, sources), leads }, null, 1) + '\n');
+if(!dryRun)await writeFile(OUT, JSON.stringify({ updated: now, lastMessage: old.lastMessage || '', sources, sourceHistory: appendSourceHistory(old.sourceHistory, now, sources), leads }, null, 1) + '\n');
 const added = report.reduce((a, r) => a + (r.added || 0), 0);
 console.log(`leads.json: ${leads.length} leads (${added} new today)`);
 for (const r of report) console.log(`${r.ok ? 'ok ' : 'ERR'} ${r.name}${r.ok ? ` +${r.added}` : ' ' + r.error}`);
+
+if(dryRun)console.log(`Dry run: ${report.filter(s=>s.ok).length}/${report.length} sources responded; no files written.`);
