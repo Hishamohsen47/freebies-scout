@@ -27,6 +27,8 @@ jobs:
           node --check robot/lead-topics.mjs
           node --check robot/list-names.mjs
           node --check robot/telegram.mjs
+          node --check robot/notifications.mjs
+          node --check robot/scoring.mjs
 
       - name: Browser backup and offline smoke test
         run: node scripts/browser-smoke.mjs
