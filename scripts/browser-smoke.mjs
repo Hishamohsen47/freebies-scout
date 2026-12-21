@@ -59,9 +59,14 @@ try{
   await ev("location.hash='more'");await until("!!document.getElementById('analytics-dashboard')");
   assert.ok(await ev(saved+".analyticsActivity.some(x=>x.kind==='applied')"));
   await ev("(()=>{const c=document.getElementById('adaptive-on');c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}))})()");assert.equal(await ev(saved+'.ui.adaptive'),false);
-  await ev("(()=>{const x=S.items.find(x=>x.name==='Fixture Power BI supply chain analytics course');openItem(x.id);const f=document.getElementById('fi');f.savingEGP.value='125.50';f.skills.value='Power BI, SQL';f.requestSubmit()})()");
+  await ev("location.hash='freebies'");await until("!document.getElementById('v-freebies').hidden");
+  await ev("(()=>{const q=document.getElementById('q');q.value='Fixture Power BI supply chain analytics course';q.dispatchEvent(new Event('input',{bubbles:true}))})()");
+  const fixtureId=await ev(saved+".items.find(x=>x.name==='Fixture Power BI supply chain analytics course').id");
+  await ev("Array.from(document.querySelectorAll('[data-edit]')).find(x=>x.dataset.edit==="+JSON.stringify(fixtureId)+").click()");
+  await until("document.getElementById('dlg-item').open");await ev("(()=>{const f=document.getElementById('fi');f.savingEGP.value='125.50';f.skills.value='Power BI, SQL';f.requestSubmit()})()");
   assert.ok(await ev(saved+".items.some(x=>x.name==='Fixture Power BI supply chain analytics course'&&x.savingEGP===125.5&&x.skills==='Power BI, SQL')"));
-  await ev("(()=>{const x=S.items.find(x=>x.name==='Fixture Power BI supply chain analytics course');setStatus(x.id,'Claimed');const dialog=document.getElementById('dlg-proof');if(dialog.open)document.getElementById('fp-skip').click()})()");
+  await ev("(()=>{const x=Array.from(document.querySelectorAll('select.sts')).find(x=>x.dataset.sid==="+JSON.stringify(fixtureId)+");x.value='Claimed';x.dispatchEvent(new Event('change',{bubbles:true}));if(document.getElementById('dlg-proof').open)document.getElementById('fp-skip').click()})()");
+  await ev("location.hash='more'");await until("!document.getElementById('v-more').hidden");
   await until("document.getElementById('analytics-dashboard').textContent.includes('Power BI') && document.getElementById('analytics-dashboard').textContent.includes('125.5')");
   assert.ok(await ev(saved+".analyticsActivity.some(x=>x.kind==='completed')"));console.log('PASS: analytics activity, manual savings, skills and adaptive preference');
   for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden")}
