@@ -39,3 +39,7 @@ Next: test the export/import flow in a real browser, then measure source yield a
 - Added strict Egypt-eligible Canonical roles, MSMEDA and British Council Egypt watch searches, and three official free resources.
 - Added English/Arabic eligibility and duplicate fixtures. Automated checks pass; real-browser testing is still pending because the local app could not be reached from the available browser surfaces.
 
+
+## Baseline reconciliation (December 21)
+
+Restored the three documented resources in scout.json after checking organizer pages. Restored source attribution, rolling 14-run history, Egypt/worldwide job-location checks, Canonical and two watch searches. Added fixtures for location, duplicate titles and source history. Historical data is not backfilled. Real-browser backup/offline validation and live source monitoring remain pending. The next phase is backup, privacy and reliability; automatic verified Top Picks are planned for the subsequent scoring phase.

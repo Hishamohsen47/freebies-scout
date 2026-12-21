@@ -1,7 +1,7 @@
 {
  "_format": "Checked finds for the app. See CLAUDE.md. Each item: name, category, what, catch, fit (Top pick | Useful | Nice to have | Not for you), when, link, addedOn (YYYY-MM-DD). Each deadline: what, date, start, end (YYYY-MM-DD or null), when, todo, confidence (Confirmed | Expected | Recurring). Change 'updated' every time you edit, or the app won't pick the changes up.",
- "updated": "2026-12-03T23:14:13.944Z",
- "by": "Codex (checked scout)",
+ "updated": "2026-12-21T22:00:44.228Z",
+ "by": "Codex (baseline reconciliation)",
  "items": [
   {
    "name": "SQLBolt interactive SQL lessons",
@@ -68,6 +68,45 @@
    "catch": "See the organizer’s image and entry rules. The free limit is three images.",
    "closesOn": "2027-01-05",
    "link": "https://www.worldphoto.org/sony-world-photography-awards/single-image"
+  },
+  {
+   "addedOn": "2026-12-21",
+   "checkedOn": "2026-12-21",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "name": "Microsoft Power BI Supplier Quality Analysis sample",
+   "category": "Portfolio projects",
+   "what": "Analyze supplier defects and downtime using a downloadable Power BI sample; practice supplier and plant performance reporting.",
+   "catch": "Use the public desktop sample files. Do not represent sample data as your own employer's data.",
+   "link": "https://learn.microsoft.com/en-us/power-bi/create-reports/sample-datasets",
+   "cost": "Free sample download",
+   "eligibility": "Public download"
+  },
+  {
+   "addedOn": "2026-12-21",
+   "checkedOn": "2026-12-21",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "name": "Google Analytics demo account",
+   "category": "Onza / e-commerce",
+   "what": "Practice ecommerce analytics and funnel analysis using Google Merchandise Store and Flood-It! demo data.",
+   "catch": "Requires a Google account; demo access is added to your account and can be removed.",
+   "link": "https://support.google.com/analytics/answer/6367342",
+   "cost": "Free demo account",
+   "eligibility": "Any Google user"
+  },
+  {
+   "addedOn": "2026-12-21",
+   "checkedOn": "2026-12-21",
+   "fit": "Useful",
+   "when": "Self-paced",
+   "name": "Poly Haven CC0 asset library",
+   "category": "Photography",
+   "what": "Download textures, HDRIs and 3D models for product-photo composites and visual practice.",
+   "catch": "The website's listed assets use CC0; check licensing separately for assets acquired elsewhere.",
+   "link": "https://polyhaven.com/",
+   "cost": "Free CC0 assets",
+   "eligibility": "Public access"
   }
  ],
  "deadlines": [
