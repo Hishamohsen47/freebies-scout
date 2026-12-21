@@ -48,8 +48,7 @@
       "kind": "remotive",
       "tag": "Job",
       "min": 1,
-      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
-      "locations": "worldwide|anywhere|emea|africa|egypt|mena|middle east"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
     },
     {
       "name": "Remotive (remote supply chain jobs)",
@@ -57,8 +56,7 @@
       "kind": "remotive",
       "tag": "Job",
       "min": 1,
-      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer",
-      "locations": "worldwide|anywhere|emea|africa|egypt|mena|middle east"
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
     },
     {
       "name": "We Work Remotely",
@@ -66,6 +64,14 @@
       "tag": "Job",
       "min": 1,
       "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|demand planning|inventory|sap |sap$|data scien|data engineer|reporting|operations analyst|bi developer|bi engineer"
+    },
+    {
+      "name": "Canonical (Egypt-eligible jobs)",
+      "url": "https://boards-api.greenhouse.io/v1/boards/canonicaljobs/jobs?content=true",
+      "kind": "greenhouse",
+      "tag": "Job",
+      "min": 1,
+      "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|inventory|data engineer|data scien|reporting"
     }
   ],
   "searches": [
@@ -200,6 +206,15 @@
     {
       "q": "\"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
       "days": 14
+    },
+    {
+      "q": "site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
+      "lang": "ar",
+      "days": 30
+    },
+    {
+      "q": "site:britishcouncil.org.eg arts open call OR application OR opportunity",
+      "days": 30
     }
   ],
   "block": [
