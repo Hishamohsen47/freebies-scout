@@ -56,6 +56,19 @@ try{
   await ev("(()=>{const s=document.getElementById('ltopic');s.value='agriculture';s.dispatchEvent(new Event('change'))})()");await until("document.getElementById('leadlist').textContent.includes('Nothing here')");
   assert.equal(await ev(saved+'.ui.ltopic'),'agriculture');
   await ev("(()=>{const s=document.getElementById('ltopic');s.value='data';s.dispatchEvent(new Event('change'))})()");await until("document.getElementById('leadlist').textContent.includes('Fixture SQL free analytics course in Egypt')");assert.ok(await ev("document.getElementById('leadlist').textContent.includes('Reported deadline:')"));console.log('PASS: reported dates visibly marked unconfirmed');console.log('PASS: personalized topic filter and preference persistence');console.log('PASS: verified Top Pick auto-save, confirmed deadline, unverified priority queue and deduplication');
+  await ev("location.hash='more'");await until("!!document.getElementById('analytics-dashboard')");
+  assert.ok(await ev(saved+".analyticsActivity.some(x=>x.kind==='applied')"));
+  await ev("(()=>{const c=document.getElementById('adaptive-on');c.checked=false;c.dispatchEvent(new Event('change',{bubbles:true}))})()");assert.equal(await ev(saved+'.ui.adaptive'),false);
+  await ev("location.hash='freebies'");await until("!document.getElementById('v-freebies').hidden");
+  await ev("(()=>{const q=document.getElementById('q');q.value='Fixture Power BI supply chain analytics course';q.dispatchEvent(new Event('input',{bubbles:true}))})()");
+  const fixtureId=await ev(saved+".items.find(x=>x.name==='Fixture Power BI supply chain analytics course').id");
+  await ev("Array.from(document.querySelectorAll('[data-edit]')).find(x=>x.dataset.edit==="+JSON.stringify(fixtureId)+").click()");
+  await until("document.getElementById('dlg-item').open");await ev("(()=>{const f=document.getElementById('fi');f.savingEGP.value='125.50';f.skills.value='Power BI, SQL';f.requestSubmit()})()");
+  assert.ok(await ev(saved+".items.some(x=>x.name==='Fixture Power BI supply chain analytics course'&&x.savingEGP===125.5&&x.skills==='Power BI, SQL')"));
+  await ev("(()=>{const x=Array.from(document.querySelectorAll('select.sts')).find(x=>x.dataset.sid==="+JSON.stringify(fixtureId)+");x.value='Claimed';x.dispatchEvent(new Event('change',{bubbles:true}));if(document.getElementById('dlg-proof').open)document.getElementById('fp-skip').click()})()");
+  await ev("location.hash='more'");await until("!document.getElementById('v-more').hidden");
+  await until("document.getElementById('analytics-dashboard').textContent.includes('Power BI') && document.getElementById('analytics-dashboard').textContent.includes('125.5')");
+  assert.ok(await ev(saved+".analyticsActivity.some(x=>x.kind==='completed')"));console.log('PASS: analytics activity, manual savings, skills and adaptive preference');
   for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden")}
   await ev("(async()=>{window.fixturePrompts=[];window.confirm=x=>{window.fixturePrompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:JSON.parse(document.getElementById('seed').textContent).version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'},{name:'Fixture Power BI supply chain analytics course',id:'fixture-approved-custom',status:'To do',note:'My choice',edited:true,fit:'N',link:'https://official.example/approved'}],dismissed:['fixture-dismissed'],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};const transfer=new DataTransfer();transfer.items.add(new File([JSON.stringify(backup)],'fixture.json'));const input=document.getElementById('f-backup');input.files=transfer.files;input.dispatchEvent(new Event('change'));})()");
   await until(saved+".items.some(x=>x.id==='fixture-sql')");
@@ -66,7 +79,7 @@ try{
   let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
   assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
   assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').fit"),'N');assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').note"),'My choice');assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture dismissed engineering course')")));console.log('PASS: progress survives reload, edited fit and dismissed lead preserved');
-  await until("caches.open('freebies-scout-2026-12-22-p6').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
+  await until("caches.open('freebies-scout-2026-12-22-p7').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
   oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
