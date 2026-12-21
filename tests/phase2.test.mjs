@@ -4,10 +4,10 @@ import vm from 'node:vm';
 import {readFileSync} from 'node:fs';
 const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
 const read=p=>readFileSync(new URL('../'+p, import.meta.url),'utf8');
-const code=html.slice(html.indexOf('function valid('),html.indexOf('const saveUI='));
+const code=html.split('/* ANALYTICS START */')[1].split('/* ANALYTICS END */')[0]+html.slice(html.indexOf('function valid('),html.indexOf('const saveUI='));
 const backups=html.slice(html.indexOf('function backupEnvelope('),html.indexOf('function exportCSV('));
 const state={v:2,items:[{id:'a',name:'SQL',note:'preserve',status:'Doing'}],deadlines:[{id:'d',what:'Deadline'}],deleted:{items:['removed'],deadlines:[]}};
-const ctx=(extra={})=>({str:x=>typeof x==='string'?x:'',S:{...state},canSave:true,KEY:'freebies-scout',...extra});
+const ctx=(extra={})=>({str:x=>typeof x==='string'?x:'',S:{...state},canSave:true,KEY:'freebies-scout',TODAY:'2026-12-22',...extra});
 test('malformed item and deletion arrays are rejected',()=>{
   for(const s of [{items:[null],deadlines:[]},{items:[{name:'A'}],deadlines:[],deleted:{items:'broken'}},{items:[],deadlines:[{}]}]){
     assert.equal(vm.runInNewContext(code+'\nvalid(candidate)',ctx({candidate:s})),false);
@@ -47,7 +47,7 @@ test('failed restore preserves existing state and successful restore keeps notes
   context.localStorage.setItem=(k,v)=>{context.saved=JSON.parse(v)};
   assert.equal(vm.runInNewContext('restoreState(candidate)',context),true);
   assert.equal(context.saved.items[0].note,'preserve');assert.equal(context.saved.items[0].status,'Doing');
-  assert.deepEqual(context.saved.deleted.items,['removed']);
+  assert.deepEqual(context.saved.deleted.items,['removed']);assert.deepEqual(context.saved.analyticsActivity,[]);assert.deepEqual(context.saved.analyticsFeedback,[]);assert.equal(context.saved.analyticsSince,'2026-12-22');
 });
 test('offline navigation and feed fallback use canonical cached public URLs', async()=>{
   const handlers={};const cached=new Map();const requests=[];const base='https://example.test/freebies-scout/';
