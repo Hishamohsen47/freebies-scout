@@ -35,27 +35,30 @@ try{
   await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
   await send('Page.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
   await send('Page.navigate',{url});
-  await until("typeof S!=='undefined' && !!S && !!navigator.serviceWorker.controller");
-  const initial=await ev('S.items.length');
-  assert.ok(initial>=216);
-  for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until('ui.view==='+JSON.stringify(tab))}
-  const result=await ev("(async()=>{let prompts=[];window.confirm=x=>{prompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:DATA.version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'}],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};await importBackup(new File([JSON.stringify(backup)],'fixture.json'));return {prompts,record:JSON.parse(localStorage.getItem(KEY)).items.find(x=>x.id==='fixture-sql'),deleted:S.deleted}})()");
+  const saved="JSON.parse(localStorage.getItem('freebies-scout')||'null')";
+  await until("!!"+saved+" && !!navigator.serviceWorker.controller");
+  const initial=await ev(saved+'.items.length');assert.ok(initial>=216);
+  for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden")}
+  await ev("(async()=>{window.fixturePrompts=[];window.confirm=x=>{window.fixturePrompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:JSON.parse(document.getElementById('seed').textContent).version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'}],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};const transfer=new DataTransfer();transfer.items.add(new File([JSON.stringify(backup)],'fixture.json'));const input=document.getElementById('f-backup');input.files=transfer.files;input.dispatchEvent(new Event('change'));})()");
+  await until(saved+".items.some(x=>x.id==='fixture-sql')");
+  const result=await ev("({prompts:window.fixturePrompts,record:"+saved+".items.find(x=>x.id==='fixture-sql'),deleted:"+saved+".deleted})");
   assert.ok(result.prompts[0].includes('2026-12-21')&&result.prompts[0].includes('1 freebies, 1 deadlines'));assert.ok(result.prompts[1].includes('Download a backup'));assert.equal(result.record.note,'keep this note');assert.equal(result.record.status,'Claimed');assert.deepEqual(result.deleted.deadlines,['removed deadline']);
   let downloaded=false;for(let i=0;i<50;i++){if((await readdir(downloads)).some(n=>n.startsWith('freebies-scout-before-restore')&&n.endsWith('.json'))){downloaded=true;break}await pause(200)}assert.ok(downloaded,'Pre-restore backup file missing');
   console.log('PASS: real-browser backup date/count preview, pre-restore download, status and deletion markers');
-  let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && typeof S!=='undefined' && S.items.some(x=>x.id==='fixture-sql')");
-  assert.equal(await ev("S.items.find(x=>x.id==='fixture-sql').note"),'keep this note');
-  assert.ok(await ev("S.deleted.items.includes('sqlbolt interactive sql lessons')"));
-  console.log('PASS: progress survives reload');
+  let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
+  assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
+  assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));console.log('PASS: progress survives reload');
   await until("caches.open('freebies-scout-2026-12-22').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
-  oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && typeof S!=='undefined' && S.items.some(x=>x.id==='fixture-sql')");
-  assert.equal(await ev("S.items.find(x=>x.id==='fixture-sql').note"),'keep this note');
-  await until("leads.status==='ok' && scout.status==='ok'");
+  oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
+  assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
+  await until("document.getElementById('robot-status').textContent.includes('leads on file') && document.getElementById('scout-status').textContent.includes('Last update')");
   console.log('PASS: offline reopen and cached feeds with notes intact');
   offlineFixture=false;
   await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
-  const rollback=await ev("(async()=>{const original=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw Error('quota fixture')};try{return [restoreState({items:[{name:'Bad write'}],deadlines:[]}),S.items.some(x=>x.id==='fixture-sql')]}finally{Storage.prototype.setItem=original}})()");
-  assert.deepEqual(rollback,[false,true]);console.log('PASS: failed restore rolls back in-memory progress');
+  await ev("(()=>{window.fixtureOriginalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw Error('quota fixture')};let count=0;window.confirm=()=>++count===1;const data=new DataTransfer();data.items.add(new File([JSON.stringify({items:[{name:'Bad write'}],deadlines:[]})],'failed.json'));const input=document.getElementById('f-backup');input.files=data.files;input.dispatchEvent(new Event('change'))})()");
+  await until("document.getElementById('toast-t').textContent.includes('Current progress was kept')");
+  await ev("Storage.prototype.setItem=window.fixtureOriginalSet");
+  assert.ok(await ev(saved+".items.some(x=>x.id==='fixture-sql')"));console.log('PASS: failed restore keeps stored progress');
 }catch(e){console.error(e);process.exitCode=1}finally{ws?.close();chrome.kill();server.close()}
