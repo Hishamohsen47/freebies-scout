@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:52:43.567Z",
+ "updated": "2026-12-21T13:28:30.643Z",
  "lastMessage": "2026-12-21",
  "sources": [
   {
@@ -12,12 +12,12 @@
    "name": "Opportunities for Africans",
    "ok": true,
    "added": 2,
-   "leads": 16
+   "leads": 14
   },
   {
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 4,
+   "added": 0,
    "leads": 39
   },
   {
@@ -47,7 +47,7 @@
   {
    "name": "SharewareOnSale (free software)",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 10
   },
   {
@@ -72,7 +72,7 @@
    "name": "We Work Remotely",
    "ok": true,
    "added": 0,
-   "leads": 16
+   "leads": 14
   },
   {
    "name": "Google News: Egypt free training registration",
@@ -83,7 +83,7 @@
   {
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
-   "added": 0,
+   "added": 3,
    "leads": 0
   },
   {
@@ -137,13 +137,13 @@
   {
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
-   "added": 1,
+   "added": 2,
    "leads": 0
   },
   {
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
-   "added": 3,
+   "added": 1,
    "leads": 0
   },
   {
@@ -155,7 +155,7 @@
   {
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "leads": 0
   },
   {
@@ -173,7 +173,7 @@
   {
    "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   },
   {
@@ -245,11 +245,47 @@
   {
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "leads": 0
   }
  ],
  "leads": [
+  {
+   "id": "4fb33944d858",
+   "title": "جامعة القاهرة الجديدة التكنولوجية تتيح لطلابها التسجيل في مبادرة «الرواد الرقميون» بثلاثة مسارات تدريبية",
+   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxPOEdjYlo5TTZVMlBsMDRBajFYOHdDWnhVNXJMb1loS2VkUTAwSjVJUlNJeG5OMmxCM0s2MGdwX1NNYkw2aVFsOE5XdVFlRDFCdUZQZzlJQk1KRDNoaGZGT0kyYmdLdHNkRXM3M2ctRnlwVERVLTJtVUxkOTd6SEVjVVpmTDJhS0xQQ2txSjNYMks5b3laeWNzX1U0eUNfeHowNlVROWdwZlNxQWdVU2MzRDIyb1NNd0pOYzRPSEppRGlYaDZDTTY0bl82clFDYjlBVlRsaVd4aHFsa25LRDJTcjhOMnB4eGxJeGxEVnVyODFXaE1RejJLMWpPTThITThsQVpnQ1BKSHBZRDJwVWQ3dmJFUE5EQ0Vncl9MUnBfVUJabzRwNE5fa2pwbWU5c1FuZ05CNUd2TWpoeHlaSHVscDZB?oc=5",
+   "source": "موقع في الجامعة",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Course",
+   "score": 4,
+   "summary": ""
+  },
+  {
+   "id": "e96b320f182f",
+   "title": "AUC Graduate Fellowships 2027: Fully Funded & Partial Master’s Funding in Egypt",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1sMlJjVmtrWC1kZkFNLVF4Q2U1cG5qcm5uZjR1dmNwOV9VSmZMVnFpM0lDQXBLcXB6RzNJMlZKQWhOaGNQMmtteVRTa1NRdV81TjFqWGVUMi15V1lzeDFZY1NzLXlyN1hIZ2c?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Scholarship",
+   "score": 3,
+   "summary": ""
+  },
+  {
+   "id": "399a0caa6d8e",
+   "title": "فتح باب التسجيل لطلاب وخريجي جامعة الزقازيق للالتحاق بالمبادرة الرئاسية المجانية «الرواد الرقميون",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53VGs1ZjJhWnRVVHJwM1c0VkRMWHhhOVRJUnZlbk4teWxQVTdwdW84Tmcyd0lnajBsYlpJbWNlZWhmUzJ6OFUtODZyQkJxNTBlWWduVG5rQm96Wl9KdjVj?oc=5",
+   "source": "المصري اليوم",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Grant",
+   "score": 3,
+   "summary": ""
+  },
   {
    "id": "e98136729f11",
    "title": "The 2027 GCSP Prize for Transformative Futures in Peace and Security.",
@@ -257,7 +293,7 @@
    "source": "Opportunities for Africans",
    "date": "2026-12-14",
    "firstSeen": "2026-12-21",
-   "foundAt": "2026-12-21T10:52:43.567Z",
+   "foundAt": "2026-12-21T13:28:30.643Z",
    "tag": "Contest",
    "score": 2,
    "summary": "Application Deadline: Wednesday, 17 March 2027 at 23:59 UTC+1. Applications are now open for the 2027 GCSP Prize for Transformative Futures in Peace and Security. Under the leadership of Ambassador… The post The 2027 GCSP Prize for Transfor…"
@@ -269,10 +305,82 @@
    "source": "Opportunities for Africans",
    "date": "2026-12-14",
    "firstSeen": "2026-12-21",
-   "foundAt": "2026-12-21T10:52:43.567Z",
+   "foundAt": "2026-12-21T13:28:30.643Z",
    "tag": "Contest",
    "score": 2,
    "summary": "Application Deadline: 23:59 GMT on 31 January 2027. Applications are now open for the 2027 Commonwealth Youth Awards for Excellence in Development Work. Organised and delivered by the Commonwealth Youth… The post 2027 Commonwealth Youth Awa…"
+  },
+  {
+   "id": "8cbed80b7f06",
+   "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+   "link": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
+   "source": "Scholars4Dev",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …"
+  },
+  {
+   "id": "5b180ad20e6b",
+   "title": "W.M. Tapp Studentships in Law 2027 – Fully Funded Postgraduate Scholarships at the University of Cambridge",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yazdxdG50Yy02MG5tZ1RXdkFldU5UdGhWajBNMDFpX2UwRGJFNFlKTUthQ0ZQMzI0ZEZWU2o2ajI5U1dvZThiMlZHWVNtRG9IdmdFUm9BMzBxQngyeDQzblRRNU1JS3VOc1Fz?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "2a283b2b6f60",
+   "title": "Doha Institute Tamim Scholarship 2027–2028: Fully Funded Master’s Opportunity in Qatar",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1uUVNtWmlSWHZRS2tQaTJYZkJmRDd3d0h1YlpjSmRJdDFlRi1hd2pVSjh1TVU4ZGxOTkpiZmM5Yjl5dWdnTEtnb3dDYy1OVnI2blFsenRRZVo0NWhvWHVPOTBnUTBNT2hVVUw4?oc=5",
+   "source": "Global South Opportunities",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Scholarship",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "6949f420983f",
+   "title": "مجانًا.. كيف تستخدم كلود للمحادثة باللهجة المصرية صوتيًا؟",
+   "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQSUZPTDgtaEk1UC1YWUR4UUt4S1RYZHlZR2N5WENWTlFIcnBtZGsxWkZIMjB5VENfc1JpQjgwQVNqODhaQVp6ZVg4N1FFM05qZVZDRjd3WWVuYkJzVmxmWHg1ZGlUOUZwRWU3LTR3Q2dnTlhRR205WEE2UXM4QzVHT3JNckRUamN6bC1vZ1NLU1JvSVN6MFc0ekxEbVQ5VFRyU1pCeUF3ektORlZNLUFNaE9tM0h3cmJWZmNpcjlWUXloS0JYeGNhTE5LQlNpdVQ2OVlVelVKRzAybkVUaUduN0ZCTjZ3Qk5aX1Y2dHJHdUtHMEM1N1l2YnlLb05sUDhfbWQyMklkX05EODVIeE5lendpTC1hM3lESUFRS19XY0ZDRGRSbVRTUUhOdmRqNEh6RVRjR2ZMbXZfOWlqUVdkLUlIQUN3bTdjR25oRXRMRkdWRFJfRDRLbWprSU9TRE1jTmIyY0pYMlQ1R19KUlZaeEhFREZkVG41cUhpVHl5Si05ZnR3T1N6LVRuZi1mTnJmX3l6VVBB?oc=5",
+   "source": "جريدة المال",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Other",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "46826dfe3528",
+   "title": "حتى 31 ديسمبر.. جامعة الزقازيق تتيح لطلابها وخريجيها الالتحاق بمبادرة «الرواد الرقميون» مجانًا",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9sdS1RWUxuMWFGWUlQdDdnZmtPODRIdWVpZVNRckVOS0NjU2Z1YmVKTW0yX182MU9NaFloMXBtYW1nM01PZXZjcg?oc=5",
+   "source": "الأسبوع",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Grant",
+   "score": 2,
+   "summary": ""
+  },
+  {
+   "id": "963dbb6951cd",
+   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
+   "source": "Sada Elbalad English",
+   "date": "2026-12-18",
+   "firstSeen": "2026-12-21",
+   "foundAt": "2026-12-21T13:28:30.643Z",
+   "tag": "Language",
+   "score": 1,
+   "summary": ""
   },
   {
    "id": "8162bc93f47e",
@@ -321,18 +429,6 @@
    "tag": "Grant",
    "score": 2,
    "summary": "Are you a young graduate passionate about leadership, entrepreneurship, digital innovation, community development, and creating meaningful social change? The Youth Leadership Program 2027, an initiative under the Going Beyond Project, prese…"
-  },
-  {
-   "id": "8cbed80b7f06",
-   "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
-   "link": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
-   "source": "Scholars4Dev",
-   "date": "2026-12-21",
-   "firstSeen": "2026-12-21",
-   "foundAt": "2026-12-21T10:52:43.567Z",
-   "tag": "Scholarship",
-   "score": 2,
-   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …"
   },
   {
    "id": "04eec41a4748",
@@ -417,18 +513,6 @@
    "tag": "Software",
    "score": 1,
    "summary": "These fonts are suitable for Christmas cards, wedding invitations, branding, stationery, blog design, custom art, custom stamps, custom embossers, or any design purpose. You can use it for your personal use, or for a commercial project. The…"
-  },
-  {
-   "id": "963dbb6951cd",
-   "title": "Czech Centres Screen Václav Havel’s Final Play in Cairo",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWlNUMTNPVHd2TWo2OWJjQ2dObWhLZElaajB2NEgwdGFTNFFLY29UZlY4UWEtUHZaM2VJSHBWY09TMVE1emJrQmxvSzhBU3NaU0pVdlNRcDRYUms3LVdhNDk1WXhGVXRCTGViaEljdVByV1lNbXRwRzJ3?oc=5",
-   "source": "Sada Elbalad English",
-   "date": "2026-12-18",
-   "firstSeen": "2026-12-21",
-   "foundAt": "2026-12-21T10:52:43.567Z",
-   "tag": "Language",
-   "score": 1,
-   "summary": ""
   },
   {
    "id": "a2b5fe990995",
@@ -3765,90 +3849,6 @@
    "tag": "Contest",
    "score": 3,
    "summary": "Application Deadline: January 25th, 2027 Applications are now open for the 2027 Bayer Foundation Women Empowerment Award. The Bayer Foundation Women Entrepreneurs Award, powered by Impact Hub, is looking for… The post Bayer Foundation Women…"
-  },
-  {
-   "id": "08ad2f3e352b",
-   "title": "Netrix Global: Service Desk Analyst, I",
-   "link": "https://weworkremotely.com/remote-jobs/netrix-global-service-desk-analyst-i",
-   "source": "We Work Remotely",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Job",
-   "score": 3,
-   "summary": "Headquarters: Manila, PH About The Opportunity At Netrix Global, the Service Desk Analyst will provide timely and accurate tier one technical support to all clients generated from calls and emails, as well as ticket escalations and assignme…"
-  },
-  {
-   "id": "4608f419fe34",
-   "title": "6sense: Sr. Manager, Enterprise Analytics - G&A",
-   "link": "https://weworkremotely.com/remote-jobs/6sense-sr-manager-enterprise-analytics-g-a",
-   "source": "We Work Remotely",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Job",
-   "score": 3,
-   "summary": "Headquarters: India, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart an…"
-  },
-  {
-   "id": "d48b1082e2b5",
-   "title": "Google’s 1,000 Free Courses Just Landed in Australia. How Training Partners Turn Free Learners Into Certified Cohorts",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZjIyd09NQmZweFFQZnBKWG4wcVNlUWRGSmlmTE1DQzBCVjAzWHZ5cS15Q1BHRzdybVVocG1xT0lsMUQweGFkLVk0aWE5MXNTQS0yUWVLYkliTW5EVjUyclY1LWJpT1RxeDFGR2hPVDhiNzU2YUNUQ1FPc0pNcm1lWnZONnBDQUpSa1dyaHpPYUN5OC1TbUdyYnRhRVpyb1A2M1hkbmhQQWhKcTEyNHZmVXZwMHhQWFdDOU4wZ3h0ZnpVZ0lUay1saGMxc0N4Y1hwWkZTOEJhMnIzSkVQ?oc=5",
-   "source": "AICERTs",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Course",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "31e77019abe0",
-   "title": "تقديراً لجهوده في تعزيز العلاقات المصرية الروسية.. منح الشهادة الفخرية لمجلس الدوما الروسي \"وشارتها\" إلى وزير الكهرباء",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HYkI5UFNsdkFNakZSemVnQzJaUDFxU1JGRnFxdTF5VWE4OFViRi1jTVhza3J5WGZwOW1SMWtUQzEwRXBqaExPUkxpQzdRQW5IX21B?oc=5",
-   "source": "شبكة تواصل الإخبارية",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "112dcd299f64",
-   "title": "منح تدريب مجانية لتعلم الذكاء الاصطناعي.. فرص جديدة للشباب بشهادات دولية معتمدة",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kWE5JUXkweFdnbjRmNjBIbU1XRGFzTElkYXREOXFJdld6QVBUSVljYUFUZnR3UHQ4U3RMcnNtX3lKc3NDY0lILW9GQ2JERGM5bHh5bmZyZHY2cko3?oc=5",
-   "source": "الوطن",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Scholarship",
-   "score": 3,
-   "summary": ""
-  },
-  {
-   "id": "1f78cc406701",
-   "title": "The Qualcomm® Make in Africa Startup Mentorship Program 2027 for early-stage startups (Equity-Free Support plus $5,000 Stipend)",
-   "link": "https://www.opportunitiesforafricans.com/the-qualcomm-make-in-africa-startup-mentorship-program-2027/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Grant",
-   "score": 2,
-   "summary": "Application Deadline: January 24th 2027 Applications are now open for the 2027 Qualcomm® Make in Africa Startup Mentorship Program. Qualcomm Make in Africa Startup Mentorship Program is aimed for the… The post The Qualcomm® Make in Africa S…"
-  },
-  {
-   "id": "a15a26a25c59",
-   "title": "The Africa Finance Corporation (AFC) 2027 Summer Internship Programme for young Africans (Fully Funded)",
-   "link": "https://www.opportunitiesforafricans.com/the-africa-finance-corporation-afc-2027-summer-internship-programme/",
-   "source": "Opportunities for Africans",
-   "date": "2026-12-03",
-   "firstSeen": "2026-12-04",
-   "foundAt": "2026-12-04T04:33:24.636Z",
-   "tag": "Job",
-   "score": 2,
-   "summary": "Application Deadline: December 18, 2026 Applications are now open for the 2027 Africa Finance Corporation (AFC) Summer Internship Programme. AFC is a Multilateral Financial Institution, created in 2007 by sovereign… The post The Africa Fina…"
   }
  ]
 }
