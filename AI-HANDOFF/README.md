@@ -41,3 +41,7 @@ For a currently available offer, add the optional fields `cost`, `eligibility` a
 
 Use the optional top-level `watchlist` array for future calls with no confirmed opening, with `name`, `link` and `note` per entry. Keep the watchlist small. When the organizer confirms a date, move the entry into the regular scout items and deadlines. Update the scout timestamp when publishing either kind of change.
 
+
+## Scoring and Top Picks
+
+The app calculates an estimated match score locally. The unchecked robot feed is never treated as verified just from its score. Supply the verified scout entry with its official HTTPS link, explicit cost and eligibility, checkedOn, and closesOn if confirmed. Optional `leadId` or `leadIds` tie the checked result to collected headlines whose publisher URLs differ; keep them to respect previous dismissals and prevent duplicates. Do not change an existing entry name. High-scoring eligible free offers are promoted automatically, but user-edited or skipped items and deletion markers take precedence. Verification freshness is 30 days for evergreen offers and 14 days for deadline-based offers. The app does not perform AI verification of live official pages in Phase 3.

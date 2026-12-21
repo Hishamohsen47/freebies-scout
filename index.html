@@ -504,14 +504,14 @@ const plural=(n,w)=>n+' '+w+(n===1?'':'s');
 const firstUrl=s=>{const m=str(s).match(/\]\((https?:\/\/[^)\s]+)\)/);if(m)return m[1];return urlOK(str(s).trim())?str(s).trim():''};
 
 let S=null,canSave=true,rawRecovery='',flash='',lastClaim='',deferredInstall=null;
-const ui={view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',lshow:false,lq:'',lsort:'new',gws:'',theme:'auto'};
+const ui={view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
 const UIK=['cat','sort','fit','st','add','lv','hide','gws','theme','lsort'];
 
 /* ---------- storage ---------- */
 function seedItems(){return DATA.catalog.map(r=>({name:r[0],cat:r[1],what:r[2],catch:r[3],fit:r[4],when:r[5],status:ST[r[6]]||'To do',link:r[7],added:ADD[r[8]]||'Original',on:r[9]||BASE}))}
 function seedDls(){return DATA.deadlines.map(r=>({date:r[0],start:r[1],end:r[2],when:r[3],what:r[4],todo:r[5],conf:r[6]}))}
 function uid(base,taken){const s=slug(base);let id=s,i=2;while(taken.has(id))id=s+'-'+i++;taken.add(id);return id}
-function blank(){return{v:2,seed:'',items:[],deadlines:[],deleted:{items:[],deadlines:[]},dismissed:[],ui:{},lastBackup:'',leadsSeen:'',scoutApplied:'',scoutNew:[],lastVisit:'',focus:{start:'',ids:[]},focusLog:[]}}
+function blank(){return{v:2,seed:'',items:[],deadlines:[],deleted:{items:[],deadlines:[]},dismissed:[],ui:{},lastBackup:'',leadsSeen:'',scoutApplied:'',scoutScoringVersion:0,scoutNew:[],lastVisit:'',focus:{start:'',ids:[]},focusLog:[]}}
 function fresh(){S=blank();mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}
 function mergeItems(list){
   let add=0,upd=0;const ids=[];const by=new Map(S.items.map(x=>[norm(x.name),x])),del=new Set(S.deleted.items),taken=new Set(S.items.map(x=>x.id));
@@ -640,7 +640,7 @@ function renderVerified(data){
   const offers=verifiedOffers(data?.items).slice(0,6);
   const watch=(Array.isArray(data?.watchlist)?data.watchlist:[]).filter(x=>x&&str(x.name)&&urlOK(str(x.link)));
   if(!offers.length&&!watch.length)return '';
-  const cards=offers.map(x=>`<li><strong dir="auto">${esc(x.name)}</strong><p>${esc(x.what||'')}</p><p>${esc(x.cost)} · ${esc(x.eligibility)}</p><p>${x.closesOn?'Closes '+esc(fmtY(x.closesOn)):'Self-paced'} · Checked ${esc(fmtY(x.checkedOn))}</p><a href="${esc(x.link)}" target="_blank" rel="noopener">Official page ↗</a></li>`).join('');
+  const cards=offers.map(x=>`<li><strong dir="auto">${esc(x.name)}</strong><p>${esc(x.what||'')}</p><p>${esc(x.cost)} · ${esc(x.eligibility)}</p><p>Match ${scoreOpportunity(x,x,TODAY).score}/100${scoreOpportunity(x,x,TODAY).auto?' · Automatic Top Pick':''}</p><p>${x.closesOn?'Closes '+esc(fmtY(x.closesOn)):'Self-paced'} · Checked ${esc(fmtY(x.checkedOn))}</p><a href="${esc(x.link)}" target="_blank" rel="noopener">Official page ↗</a></li>`).join('');
   const watching=watch.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)}</a> · ${esc(x.note||'')}</li>`).join('');
   return `<section class="tc verified-panel"><h3>Verified and open</h3>${cards?'<ul class="verified-list">'+cards+'</ul>':'<p>No open offers to show.</p>'}${watching?'<h4>Watch for opening</h4><ul>'+watching+'</ul>':''}</section>`;
 }
@@ -702,7 +702,7 @@ function filtered(){const q=norm(ui.q);
   return S.items.filter(x=>(!ui.fit||x.fit===ui.fit)&&(!ui.st||x.status===ui.st)&&(!ui.cat||x.cat===ui.cat)&&addOK(x,ui.add)&&(!q||norm([x.name,x.cat,x.what,x.catch,x.when,x.note].join(' ')).includes(q)))}
 const pos=new Map();
 const SORTS={fit:(a,b)=>FITR[a.fit]-FITR[b.fit]||STR[a.status]-STR[b.status]||pos.get(a.id)-pos.get(b.id),new:(a,b)=>cmp(b.on,a.on)||pos.get(b.id)-pos.get(a.id),az:(a,b)=>a.name.localeCompare(b.name),cat:(a,b)=>a.cat.localeCompare(b.cat)||FITR[a.fit]-FITR[b.fit]||pos.get(a.id)-pos.get(b.id)};
-function tag(x){if(!(x.added!=='Original'&&x.on>=addDays(TODAY,-7))&&!S.scoutNew.includes(x.id))return'';const l=x.added==='Daily scout'?'Scout · '+fmt(x.on):x.added==='You'?'Added by you':x.added==='From leads'?'From leads':x.added==='Imported'?'Imported':'New';return`<span class="newtag">${esc(l)}</span>`}
+function tag(x){if(x.autoTopScore&&x.fit==='T')return `<span class="newtag">Auto Top Pick · ${esc(x.autoTopScore)}/100</span>`;if(!(x.added!=='Original'&&x.on>=addDays(TODAY,-7))&&!S.scoutNew.includes(x.id))return'';const l=x.added==='Daily scout'?'Scout · '+fmt(x.on):x.added==='You'?'Added by you':x.added==='From leads'?'From leads':x.added==='Imported'?'Imported':'New';return`<span class="newtag">${esc(l)}</span>`}
 function card(x){
   return`<article class="tk tick f-${esc(x.fit)}${x.status==='Skip'?' skip':''}" data-id="${esc(x.id)}">
 <div class="stub"><span class="fit">${esc(FIT[x.fit]||x.fit)}</span><span class="no">No. ${String(pos.get(x.id)+1).padStart(3,'0')}</span><span class="cat">${esc(x.cat)}</span>${tag(x)}${x.status==='Claimed'?`<span class="stamp${lastClaim===x.id?' fresh':''}">Claimed</span>`:''}</div>
@@ -901,13 +901,97 @@ function importCSVText(t){const rows=parseCSV(t);let hi=-1,type='',h=[];
 async function importCSVFiles(files){const msgs=[];for(const f of files){try{const r=importCSVText(await f.text());msgs.push(r?`${r.type}: ${r.add} new, ${r.upd} updated`:`${f.name}: not a Catalog or Deadlines CSV`)}catch(e){msgs.push(`${f.name}: couldn't read it`)}}
   save();renderAll();toast(msgs.join(' · '))}
 
+
+/* SCORING START */
+function opportunityName(s){return String(s||'').trim().toLowerCase().replace(/\s+/g,' ')}
+function canonicalOpportunityURL(value){
+  try{
+    const raw=String(value||'');const markdown=raw.match(/\]\((https?:\/\/[^)\s]+)\)/);
+    const u=new URL(markdown?markdown[1]:raw);
+    if(!['http:','https:'].includes(u.protocol))return '';
+    u.hash='';for(const k of [...u.searchParams.keys()])if(/^utm_|^(fbclid|gclid|mc_cid|mc_eid)$/i.test(k))u.searchParams.delete(k);
+    u.searchParams.sort();if(u.pathname!=='/')u.pathname=u.pathname.replace(/\/+$/,'');
+    return u.href;
+  }catch(e){return ''}
+}
+function opportunityDate(value){return /^\d{4}-\d{2}-\d{2}$/.test(String(value||''))&&Number.isFinite(Date.parse(value))&&new Date(value).toISOString().slice(0,10)===value}
+function opportunityAge(a,b){return Math.round((Date.parse(a)-Date.parse(b))/86400000)}
+function trustedEvidence(e,today){
+  if(!e||!String(e.name||'').trim()||!/^https:\/\//i.test(String(e.link||''))||!opportunityDate(e.checkedOn)||!opportunityDate(today))return {eligible:false,free:false,current:false,verified:false};
+  const age=opportunityAge(today,e.checkedOn);
+  const current=age>=0&&age<=(e.closesOn?14:30)&&(!e.closesOn||(opportunityDate(e.closesOn)&&e.closesOn>=today));
+  const official=canonicalOpportunityURL(e.link);
+  if(!official||/^(news\.google\.com|google\.[^/]+)$/i.test(new URL(official).hostname))return {eligible:false,free:false,current:false,verified:false};
+  const eligibility=String(e.eligibility||'');
+  const cost=String(e.cost||'');
+  const blocked=/\b(exclud\w*|except|ineligible|not eligible|not available|undergraduate|high school|under\s+\d+|aged?\s+\d+\s*[-–]\s*\d+|students? only|citizens only)\b|غير متاح|باستثناء|للطلاب فقط/i;
+  const eligible=!blocked.test(eligibility)&&(/egypt|worldwide|all countries|public (access|download)|any google user|مصر|المصريين|جميع الدول/i.test(eligibility)||e.eligibilityConfirmed===true);
+  const free=!/\b(trial|paid|fee|deposit|subscription|purchase|partial)\b|رسوم|مدفوع/i.test(cost)&&/\bfree\b|fully funded|cc0|مجان|ممولة بالكامل/i.test(cost);
+  return {eligible,free,current,verified:eligible&&free&&current};
+}
+function scoreOpportunity(item,evidence,today){
+  const title=String(item?.title||item?.name||'');
+  const category=String(item?.tag||item?.category||'');
+  const description=[title,category,item?.summary,item?.what,evidence?.what].filter(Boolean).join(' ');
+  const strong=/\b(ai|artificial intelligence|machine learning|analytics|data analysis|data analyst|data tools|power bi|tableau|sql|python|sap|supply chain|procurement|logistics|engineering|remote work|remote job|e-?commerce|marketing|portfolio|automation|certification exam|exam voucher|photograph\w*|filmmak\w*|video edit|creative assets|cc0|agricultur|small business)\b|تحليل البيانات|ذكاء اصطناعي|سلاسل الإمداد|تسويق|هندسة|عمل عن بعد|تصوير|تجارة إلكترونية/i.test(description);
+  const medium=/\b(course|training|certificate|workshop|scholarship|grant|competition|job|software|gaming|design|language|fellowship|event|startup|internship)\b|دورة|تدريب|منحة|مسابقة|وظيفة|شهادة|ورشة/i.test(description);
+  const raw=[title,item?.summary,item?.what].filter(Boolean).join(' ');
+  const verified=trustedEvidence(evidence,today);
+  const fitBlocked=/^(not for you|x)$/i.test(String(evidence?.fit||''));
+  const blocked=/\b(exclud\w* egypt|not (?:available|eligible) in egypt|paid only|free trial|undergraduate students only)\b|غير متاح في مصر|للطلاب فقط/i.test(raw);
+  const local=/egypt|egyptian|cairo|alexandria|worldwide|مصر|المصري|القاهرة|الإسكندرية/i.test(raw);
+  const freeText=/\bfree\b|fully funded|CC0|مجان|ممولة بالكامل/i.test(raw);
+  const urgency=opportunityDate(evidence?.closesOn)?opportunityAge(evidence.closesOn,today):null;
+  const points={
+    relevance:strong?30:medium?18:6,
+    eligibility:verified.eligible&&verified.current?20:local&&!blocked?15:0,
+    cost:verified.free&&verified.current?20:freeText&&!blocked?15:(category==='Job'?7:0),
+    credibility:verified.verified?10:canonicalOpportunityURL(item?.link)?5:3,
+    practical:strong?10:medium?6:2,
+    urgency:verified.current?(urgency===null?5:urgency>=0&&urgency<=14?10:6):/deadline|closes?|apply now|applications? open|التقديم|التسجيل|يغلق/i.test(raw)?5:2
+  };
+  const score=Object.values(points).reduce((a,b)=>a+b,0);
+  const auto=verified.verified&&score>=90&&!fitBlocked&&!blocked;
+  return {score,points,auto,verified:verified.verified,tier:auto?'top':score>=70&&!fitBlocked&&!blocked?'priority':score>=40&&!blocked?'regular':'low',
+    reasons:[strong?'Strong profile match':medium?'Related opportunity':'Limited profile match',verified.eligible&&verified.current?'Eligibility checked':local?'Egypt/worldwide mentioned; review required':'Eligibility unconfirmed',verified.free&&verified.current?'Free access checked':freeText?'Free access mentioned; review required':'Cost unconfirmed']};
+}
+function sameOpportunity(offer,lead){
+  if(!offer||!lead)return false;
+  if((offer.leadId&&offer.leadId===lead.id)||(Array.isArray(offer.leadIds)&&offer.leadIds.includes(lead.id)))return true;
+  const a=canonicalOpportunityURL(offer.link),b=canonicalOpportunityURL(lead.link);
+  return !!(a&&b&&a===b);
+}
+function scoutBlocked(offer,state,leads){
+  const name=opportunityName(offer.name);
+  if((state.deleted?.items||[]).includes(name))return true;
+  if((state.items||[]).some(x=>opportunityName(x.name)===name&&x.status==='Skip'))return true;
+  const dismissed=new Set(state.dismissed||[]);
+  if(dismissed.has('scout-review:'+encodeURIComponent(name)))return true;
+  if((offer.leadId&&dismissed.has(offer.leadId))||(Array.isArray(offer.leadIds)&&offer.leadIds.some(id=>dismissed.has(id))))return true;
+  return leads.some(l=>dismissed.has(l.id)&&sameOpportunity(offer,l));
+}
+/* SCORING END */
+
 /* ---------- hosted extras: robot leads + Claude's checked updates ---------- */
 const leads={status:'idle',data:null};let leadsSince='';
 function getJSON(u){return fetch(u+'?t='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
 function loadLeads(force){if(!ONLINE_APP)return;if(leads.status==='loading'||(leads.status==='ok'&&!force))return;leads.status='loading';
-  getJSON('leads.json').then(d=>{leads.data=d&&typeof d==='object'?d:{leads:[]};leads.status='ok'}).catch(()=>{leads.status='error'}).finally(()=>{renderBadges();if(['leads','today','more'].includes(ui.view))renderView()})}
-function leadList(){const L=leads.data&&Array.isArray(leads.data.leads)?leads.data.leads:[];const have=new Set(S.items.map(x=>firstUrl(x.link)).filter(Boolean)),dis=new Set(S.dismissed);
-  return L.filter(l=>l&&str(l.title)&&urlOK(str(l.link))&&!have.has(l.link)).map(l=>Object.assign({},l,{gone:dis.has(l.id)}))}
+  getJSON('leads.json').then(d=>{leads.data=d&&typeof d==='object'?d:{leads:[]};leads.status='ok';applyScout()}).catch(()=>{leads.status='error'}).finally(()=>{renderBadges();if(['leads','today','more'].includes(ui.view))renderView()})}
+function leadList(){
+  const L=leads.data&&Array.isArray(leads.data.leads)?leads.data.leads:[];
+  const have=new Set(S.items.map(x=>canonicalOpportunityURL(x.link)).filter(Boolean));
+  const names=new Set([...S.items.map(x=>opportunityName(x.name)),...(S.deleted.items||[])]);
+  const dis=new Set(S.dismissed);
+  const checked=Array.isArray(scout.data?.items)?scout.data.items:[];
+  const review=checked.filter(e=>e&&str(e.name)&&urlOK(str(e.link))&&!trustedEvidence(e,TODAY).verified&&!L.some(l=>sameOpportunity(e,l))).map(e=>({id:'scout-review:'+encodeURIComponent(opportunityName(e.name)),title:e.name,link:e.link,summary:e.what||'',source:'Scout (needs verification)',tag:e.category||'Other',date:e.addedOn,firstSeen:e.addedOn,scoutEvidence:e}));
+  return [...L,...review].filter(l=>l&&str(l.title)&&urlOK(str(l.link))&&!have.has(canonicalOpportunityURL(l.link))&&!names.has(opportunityName(l.title)))
+    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));return Object.assign({},l,{gone:dis.has(l.id),match:evidence?scoreOpportunity(evidence,evidence,TODAY):scoreOpportunity(l,null,TODAY)})});
+}
+function visibleLeads(all){
+  const q=norm(ui.lq);
+  return all.filter(l=>(ui.lshow?l.gone:!l.gone)&&(!ui.lpriority||l.match?.tier==='priority')&&(!ui.ltag||(l.tag||'Other')===ui.ltag)&&(!q||norm(l.title+' '+(l.summary||'')+' '+(l.source||'')).includes(q)))
+    .sort(ui.lsort==='best'?(a,b)=>(b.match?.score||0)-(a.match?.score||0)||cmp(str(b.firstSeen),str(a.firstSeen)):(a,b)=>cmp(str(b.foundAt||b.firstSeen),str(a.foundAt||a.firstSeen))||cmp(str(b.date),str(a.date)));
+}
 const newSince=(l,since)=>!since||str(l.foundAt||l.firstSeen)>since;
 const isNewLead=l=>newSince(l,str(S.leadsSeen));
 function markLeadsSeen(){if(leads.data&&leads.data.updated){S.leadsSeen=String(leads.data.updated);save();renderBadges()}}
@@ -918,28 +1002,59 @@ function renderLeads(){const el=$('#leads');
   const all=leadList(),up=leads.data.updated?ago(leads.data.updated):'';
   if(!all.length){el.innerHTML=`<div class="bar"><p>${up?`The robot last checked ${esc(up)} and found nothing new for you.`:'The robot hasn\'t run yet. In GitHub, open Actions → Daily leads → Run workflow.'}</p><button type="button" class="btn o" data-lreload>Check again</button></div>`;return}
   const live=all.filter(l=>!l.gone),tags=[...new Set(live.map(l=>l.tag||'Other'))].sort();if(ui.ltag&&!tags.includes(ui.ltag))ui.ltag='';
-  const q=norm(ui.lq),isNew=l=>newSince(l,leadsSince);
-  const vis=all.filter(l=>(ui.lshow?l.gone:!l.gone)&&(!ui.ltag||(l.tag||'Other')===ui.ltag)&&(!q||norm(l.title+' '+(l.summary||'')+' '+(l.source||'')).includes(q)))
-    .sort(ui.lsort==='best'?(a,b)=>(b.score||0)-(a.score||0)||cmp(str(b.firstSeen),str(a.firstSeen)):(a,b)=>cmp(str(b.foundAt||b.firstSeen),str(a.foundAt||a.firstSeen))||cmp(str(b.date),str(a.date)));
+  const isNew=l=>newSince(l,leadsSince),vis=visibleLeads(all);
   const nGone=all.length-live.length,nNew=live.filter(isNew).length;
-  el.innerHTML=`<div class="bar"><p>Unchecked headlines from your daily robot${up?` · updated ${esc(up)}`:''}${nNew?` · <b>${nNew} new</b>`:''}. Open one; if it's real and fits, save it.</p><button type="button" class="btn o" data-lreload>Check again</button></div>
+  el.innerHTML=`<div class="bar"><p>Daily opportunity review${up?` · updated ${esc(up)}`:''}${nNew?` · <b>${nNew} new</b>`:''}. Scores estimate personal fit. High-scoring unchecked leads need review. Verified Top Picks are saved automatically.</p><button type="button" class="btn o" data-lreload>Check again</button></div>
 <div class="controls" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)"><input type="search" id="lq" placeholder="Search ${live.length} leads" aria-label="Search leads" value="${esc(ui.lq)}"><select id="lsort" aria-label="Sort leads"><option value="new"${ui.lsort==='new'?' selected':''}>Newest first</option><option value="best"${ui.lsort==='best'?' selected':''}>Best match first</option></select></div>
-<div class="chips"><button type="button" class="chip" data-ltag="" aria-pressed="${!ui.ltag&&!ui.lshow}">All <span>${live.length}</span></button>${tags.map(t=>`<button type="button" class="chip" data-ltag="${esc(t)}" aria-pressed="${ui.ltag===t&&!ui.lshow}">${esc(t)} <span>${live.filter(l=>(l.tag||'Other')===t).length}</span></button>`).join('')}${nGone?`<button type="button" class="chip" data-lshow aria-pressed="${ui.lshow}">Dismissed <span>${nGone}</span></button>`:''}</div>
+<div class="chips"><button type="button" class="chip" data-ltag="" aria-pressed="${!ui.ltag&&!ui.lshow&&!ui.lpriority}">All <span>${live.length}</span></button><button type="button" class="chip" data-lpriority aria-pressed="${ui.lpriority&&!ui.lshow}">Priority review <span>${live.filter(l=>l.match?.tier==='priority').length}</span></button>${tags.map(t=>`<button type="button" class="chip" data-ltag="${esc(t)}" aria-pressed="${ui.ltag===t&&!ui.lshow&&!ui.lpriority}">${esc(t)} <span>${live.filter(l=>(l.tag||'Other')===t).length}</span></button>`).join('')}${nGone?`<button type="button" class="chip" data-lshow aria-pressed="${ui.lshow}">Dismissed <span>${nGone}</span></button>`:''}</div>
 <div class="leads" id="leadlist">${leadRows(vis,isNew)}</div>`;
-  $('#lq').addEventListener('input',e=>{ui.lq=e.target.value;const q2=norm(ui.lq);$('#leadlist').innerHTML=leadRows(all.filter(l=>(ui.lshow?l.gone:!l.gone)&&(!ui.ltag||(l.tag||'Other')===ui.ltag)&&(!q2||norm(l.title+' '+(l.summary||'')+' '+(l.source||'')).includes(q2))),isNew)});
+  $('#lq').addEventListener('input',e=>{ui.lq=e.target.value;$('#leadlist').innerHTML=leadRows(visibleLeads(all),isNew)});
   $('#lsort').addEventListener('change',e=>{ui.lsort=e.target.value;saveUI();renderLeads()})}
-function leadRows(vis,isNew){return vis.length?vis.map(l=>`<article class="ld"><div><h4 dir="auto">${esc(l.title)}</h4>${l.summary?`<p dir="auto">${esc(l.summary)}</p>`:''}<div class="meta">${isNew(l)&&!l.gone?'<span class="pill p-new">New</span>':''}<span class="pill">${esc(l.tag||'Other')}</span><span>${esc(l.source||'')}</span>${isDate(str(l.date).slice(0,10))?`<span>· ${esc(fmtY(str(l.date).slice(0,10)))}</span>`:''}</div></div>
+function leadRows(vis,isNew){return vis.length?vis.map(l=>`<article class="ld"><div><h4 dir="auto">${esc(l.title)}</h4><div class="meta"><span class="pill">${esc(l.match?.score||0)}/100 match</span>${l.match?.tier==='priority'?'<span class="pill p-new">Priority review</span>':l.match?.tier==='low'?'<span>Low priority</span>':''}<span>${l.match?.verified?'Scout checked':'Unverified'}</span></div><p>${esc((l.match?.reasons||[]).join(" · "))}</p>${l.summary?`<p dir="auto">${esc(l.summary)}</p>`:''}<div class="meta">${isNew(l)&&!l.gone?'<span class="pill p-new">New</span>':''}<span class="pill">${esc(l.tag||'Other')}</span><span>${esc(l.source||'')}</span>${isDate(str(l.date).slice(0,10))?`<span>· ${esc(fmtY(str(l.date).slice(0,10)))}</span>`:''}</div></div>
 <div class="ab"><a class="btn o" href="${esc(l.link)}" target="_blank" rel="noopener">Open ↗</a>${l.gone?`<button type="button" class="btn o" data-lundo="${esc(l.id)}">Bring back</button>`:`<button type="button" class="btn" data-lsave="${esc(l.id)}">Save</button><button type="button" class="btn o" data-ldis="${esc(l.id)}">Dismiss</button>`}</div></article>`).join(''):'<p class="empty">Nothing here.</p>'}
 function leadById(id){return leadList().find(l=>l.id===id)}
 const scout={status:'idle',data:null};
 function loadScout(){if(!ONLINE_APP)return;scout.status='loading';
-  getJSON('scout.json').then(d=>{scout.data=d&&typeof d==='object'?d:{};scout.status='ok';applyScout()}).catch(()=>{scout.status='error'}).finally(()=>{if(['today','more','freebies','deadlines'].includes(ui.view))renderAll()})}
-function applyScout(){const d=scout.data;if(!d||!d.updated||String(d.updated)===S.scoutApplied)return;
-  const items=(Array.isArray(d.items)?d.items:[]).filter(x=>x&&str(x.name)).map(x=>({name:x.name,cat:str(x.category),what:str(x.what),catch:str(x.catch),fit:FITK[norm(x.fit)]||(FIT[x.fit]?x.fit:undefined),when:str(x.when),link:normLink(str(x.link)),added:'Daily scout',on:isDate(x.addedOn)?x.addedOn:String(d.updated).slice(0,10)}));
-  for(const x of items)if(!x.fit)delete x.fit;
+  getJSON('scout.json').then(d=>{scout.data=d&&typeof d==='object'?d:{};scout.status='ok';applyScout()}).catch(()=>{scout.status='error'}).finally(()=>{if(['today','more','freebies','deadlines','leads'].includes(ui.view))renderAll()})}
+function applyScout(){
+  const d=scout.data;
+  if(!d||!d.updated||leads.status!=='ok'||(String(d.updated)===S.scoutApplied&&S.scoutScoringVersion===1))return;
+  const raw=Array.isArray(leads.data?.leads)?leads.data.leads:[];
+  const source=Array.isArray(d.items)?d.items:[];
+  const items=[],promotions=[],autoDls=[];
+  const byName=new Map(S.items.map(x=>[opportunityName(x.name),x]));
+  const byLink=new Map(S.items.map(x=>[canonicalOpportunityURL(x.link),x]).filter(([k])=>k));
+  const generated=new Set();
+  for(const x of source){
+    if(!x||!str(x.name)||scoutBlocked(x,S,raw))continue;
+    const k=opportunityName(x.name),link=canonicalOpportunityURL(x.link),current=byName.get(k);
+    if(!current&&((link&&byLink.has(link))||generated.has(k)||(link&&generated.has(link))))continue;
+    const match=scoreOpportunity(x,x,TODAY);
+    if(!current&&!match.verified)continue;
+    const declared=FITK[norm(x.fit)]||(FIT[x.fit]?x.fit:undefined);
+    if(!current&&declared==='X')continue;
+    const promote=match.auto&&(!current||(current.added==='Daily scout'&&!current.edited&&current.status==='To do'&&current.fit!=='X'));
+    const row={name:x.name,cat:str(x.category),what:str(x.what),catch:str(x.catch),when:str(x.when),link:normLink(str(x.link)),added:'Daily scout',on:isDate(x.addedOn)?x.addedOn:String(d.updated).slice(0,10)};
+    if(promote)row.fit='T';
+    else if(!current)row.fit=declared==='T'?'U':declared;
+    items.push(row);generated.add(k);if(link)generated.add(link);
+    if(promote){
+      promotions.push({name:k,score:match.score});
+      if(opportunityDate(x.closesOn)&&x.closesOn>=TODAY&&!S.deadlines.some(y=>y.date===x.closesOn&&opportunityName(y.what).includes(k))&&!(Array.isArray(d.deadlines)?d.deadlines:[]).some(y=>y.date===x.closesOn&&opportunityName(y.what).includes(k))){
+        autoDls.push({what:x.name+' — closes',date:x.closesOn,start:null,end:null,when:'Confirmed closing date',todo:'Review the official opportunity',conf:'Confirmed'});
+      }
+    }
+  }
   const dl=(Array.isArray(d.deadlines)?d.deadlines:[]).filter(x=>x&&str(x.what)).map(x=>{const o={what:x.what,date:isDate(x.date)?x.date:null,start:isDate(x.start)?x.start:null,end:isDate(x.end)?x.end:null,when:str(x.when),todo:str(x.todo)};if(CONFS.includes(x.confidence))o.conf=x.confidence;return o});
-  const a=mergeItems(items),b=mergeDls(dl);S.scoutApplied=String(d.updated);S.scoutNew=[...new Set([...S.scoutNew,...a.ids])].slice(-200);save();derive();
-  if(a.add+b.add+a.upd+b.upd)toast(`Scout: ${[a.add?plural(a.add,'new freebie'):'',b.add?plural(b.add,'new deadline'):'',a.upd+b.upd?(a.upd+b.upd)+' updated':''].filter(Boolean).join(', ')}.`)}
+  const a=mergeItems(items),b=mergeDls([...dl,...autoDls]);
+  let autoCount=0;
+  for(const p of promotions){
+    const x=S.items.find(y=>opportunityName(y.name)===p.name);
+    if(x&&x.fit==='T'&&!x.edited&&x.status==='To do'){if(!x.autoTopScore)autoCount++;x.autoTopScore=p.score}
+  }
+  S.scoutApplied=String(d.updated);S.scoutScoringVersion=1;S.scoutNew=[...new Set([...S.scoutNew,...a.ids])].slice(-200);save();derive();
+  if(a.add+b.add+a.upd+b.upd+autoCount)toast('Scout: '+[a.add?plural(a.add,'new freebie'):'',b.add?plural(b.add,'new deadline'):'',autoCount?plural(autoCount,'automatic Top Pick'):'',a.upd+b.upd?(a.upd+b.upd)+' updated':''].filter(Boolean).join(', ')+'.');
+}
 
 /* ---------- game giveaways (GamerPower) ---------- */
 const gw={status:'idle',list:[],at:0};
@@ -989,9 +1104,10 @@ document.querySelector('main').addEventListener('click',e=>{
   if((b=t.closest('[data-goto-fit]'))){Object.assign(ui,{fit:b.dataset.gotoFit,st:'',add:'',q:'',cat:''});$('#q').value='';saveUI();return}
   if(t.closest('[data-clear-new]')){S.scoutNew=[];save();renderAll();return}
   if(t.closest('[data-lreload]')){leads.status='idle';loadLeads(true);renderLeads();return}
-  if((b=t.closest('[data-ltag]'))){ui.ltag=b.dataset.ltag;ui.lshow=false;renderLeads();return}
-  if(t.closest('[data-lshow]')){ui.lshow=!ui.lshow;renderLeads();return}
-  if((b=t.closest('[data-lsave]'))){const l=leadById(b.dataset.lsave);if(l)openItem(null,{name:l.title,cat:TAGCAT[l.tag]||'Other',what:l.summary||'',link:l.link,when:'',note:'Found by the leads robot'+(l.source?' via '+l.source:'')+'. Check the details before acting.',lead:l.id});return}
+  if((b=t.closest('[data-ltag]'))){ui.ltag=b.dataset.ltag;ui.lshow=false;ui.lpriority=false;renderLeads();return}
+  if(t.closest('[data-lpriority]')){ui.lpriority=true;ui.lshow=false;ui.ltag='';ui.lsort='best';saveUI();renderLeads();return}
+  if(t.closest('[data-lshow]')){ui.lshow=!ui.lshow;ui.lpriority=false;ui.ltag='';renderLeads();return}
+  if((b=t.closest('[data-lsave]'))){const l=leadById(b.dataset.lsave);if(l)openItem(null,{name:l.title,cat:TAGCAT[l.tag]||'Other',what:l.summary||'',link:l.link,when:'',note:'Estimated match '+(l.match?.score||0)+'/100. '+(l.match?.reasons||[]).join('; ')+'. Found by the leads robot'+(l.source?' via '+l.source:'')+'. Check the details before acting.',lead:l.id});return}
   if((b=t.closest('[data-ldis]'))){const id=b.dataset.ldis;if(!S.dismissed.includes(id))S.dismissed.push(id);if(S.dismissed.length>3000)S.dismissed=S.dismissed.slice(-3000);save();renderLeads();renderBadges();toast('Dismissed.',()=>{S.dismissed=S.dismissed.filter(x=>x!==id);save();renderLeads();renderBadges()});return}
   if((b=t.closest('[data-lundo]'))){S.dismissed=S.dismissed.filter(x=>x!==b.dataset.lundo);save();renderLeads();renderBadges();return}
   if((b=t.closest('[data-gws]'))){ui.gws=b.dataset.gws;saveUI();renderGW();return}
