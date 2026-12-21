@@ -5,6 +5,11 @@ import { join, resolve, extname } from 'node:path';
 import { tmpdir } from 'node:os';
 import assert from 'node:assert/strict';
 const root=process.cwd();
+const fixtureUpdated=new Date().toISOString(),day=fixtureUpdated.slice(0,10),close=new Date(Date.now()+5*86400000).toISOString().slice(0,10);
+const approved={name:'Fixture Power BI supply chain analytics course',category:'Portfolio projects',what:'Practical data analysis training',link:'https://official.example/approved',cost:'Free course',eligibility:'Open to Egyptian residents',checkedOn:day,closesOn:close,fit:'Useful',addedOn:day,leadId:'fixture-approved'};
+const unverified={id:'fixture-raw',title:'Fixture SQL free analytics course in Egypt',tag:'Course',summary:'Free data analytics in Egypt; applications close soon',link:'https://publisher.example/raw',firstSeen:day};
+const dismissed={...approved,name:'Fixture dismissed engineering course',link:'https://official.example/dismissed',leadId:'fixture-dismissed'};
+const rawLeads=[{id:approved.leadId,title:approved.name,tag:'Course',summary:approved.what,link:approved.link+'?utm_source=fixture',firstSeen:day},unverified,{id:dismissed.leadId,title:dismissed.name,tag:'Course',summary:dismissed.what,link:dismissed.link,firstSeen:day}];
 const profile=await mkdtemp(join(tmpdir(),'scout-browser-'));
 const downloads=await mkdtemp(join(tmpdir(),'scout-download-'));
 let offlineFixture=false;
@@ -13,7 +18,7 @@ let server=createServer(async(req,res)=>{
   const p=new URL(req.url,'http://localhost').pathname;console.log('Fixture HTTP',p);
   const f=resolve(root,p==='/'?'index.html':p.slice(1));
   if(!f.startsWith(root)){res.writeHead(403);res.end();return}
-  try{const body=await readFile(f);res.setHeader('Content-Type',({'html':'text/html','js':'text/javascript','json':'application/json','webmanifest':'application/manifest+json','png':'image/png'})[extname(f).slice(1)]||'application/octet-stream');res.end(body)}catch{res.writeHead(404);res.end()}
+  try{let body=await readFile(f);if(p==='/scout.json'){const data=JSON.parse(body);body=JSON.stringify({...data,updated:fixtureUpdated,items:[...data.items,approved,dismissed]})}if(p==='/leads.json'){const data=JSON.parse(body);body=JSON.stringify({...data,leads:rawLeads})}res.setHeader('Content-Type',({'html':'text/html','js':'text/javascript','json':'application/json','webmanifest':'application/manifest+json','png':'image/png'})[extname(f).slice(1)]||'application/octet-stream');res.end(body)}catch{res.writeHead(404);res.end()}
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const url='http://127.0.0.1:'+server.address().port+'/';
@@ -38,16 +43,21 @@ try{
   const saved="JSON.parse(localStorage.getItem('freebies-scout')||'null')";
   await until("!!"+saved+" && !!navigator.serviceWorker.controller");
   const initial=await ev(saved+'.items.length');assert.ok(initial>=216);
+  await until(saved+".items.some(x=>x.name==='Fixture Power BI supply chain analytics course'&&x.fit==='T'&&x.autoTopScore>=90)");
+  assert.ok(await ev(saved+".deadlines.some(x=>x.what.includes('Fixture Power BI supply chain analytics course'))"));
+  assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture SQL free analytics course in Egypt')")));
+  await ev("location.hash='leads'");await until("!!document.querySelector('[data-lpriority]')");await ev("document.querySelector('[data-lpriority]').click()");await until("document.getElementById('leadlist').textContent.includes('Fixture SQL free analytics course in Egypt') && document.getElementById('leadlist').textContent.includes('Priority review')");
+  assert.ok(!(await ev("document.getElementById('leadlist').textContent.includes('Fixture Power BI supply chain analytics course')")));console.log('PASS: verified Top Pick auto-save, confirmed deadline, unverified priority queue and deduplication');
   for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden")}
-  await ev("(async()=>{window.fixturePrompts=[];window.confirm=x=>{window.fixturePrompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:JSON.parse(document.getElementById('seed').textContent).version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'}],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};const transfer=new DataTransfer();transfer.items.add(new File([JSON.stringify(backup)],'fixture.json'));const input=document.getElementById('f-backup');input.files=transfer.files;input.dispatchEvent(new Event('change'));})()");
+  await ev("(async()=>{window.fixturePrompts=[];window.confirm=x=>{window.fixturePrompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:JSON.parse(document.getElementById('seed').textContent).version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'},{name:'Fixture Power BI supply chain analytics course',id:'fixture-approved-custom',status:'To do',note:'My choice',edited:true,fit:'N',link:'https://official.example/approved'}],dismissed:['fixture-dismissed'],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};const transfer=new DataTransfer();transfer.items.add(new File([JSON.stringify(backup)],'fixture.json'));const input=document.getElementById('f-backup');input.files=transfer.files;input.dispatchEvent(new Event('change'));})()");
   await until(saved+".items.some(x=>x.id==='fixture-sql')");
   const result=await ev("({prompts:window.fixturePrompts,record:"+saved+".items.find(x=>x.id==='fixture-sql'),deleted:"+saved+".deleted})");
-  assert.ok(result.prompts[0].includes('2026-12-21')&&result.prompts[0].includes('1 freebies, 1 deadlines'));assert.ok(result.prompts[1].includes('Download a backup'));assert.equal(result.record.note,'keep this note');assert.equal(result.record.status,'Claimed');assert.deepEqual(result.deleted.deadlines,['removed deadline']);
+  assert.ok(result.prompts[0].includes('2026-12-21')&&result.prompts[0].includes('2 freebies, 1 deadlines'));assert.ok(result.prompts[1].includes('Download a backup'));assert.equal(result.record.note,'keep this note');assert.equal(result.record.status,'Claimed');assert.deepEqual(result.deleted.deadlines,['removed deadline']);
   let downloaded=false;for(let i=0;i<50;i++){if((await readdir(downloads)).some(n=>n.startsWith('freebies-scout-before-restore')&&n.endsWith('.json'))){downloaded=true;break}await pause(200)}assert.ok(downloaded,'Pre-restore backup file missing');
   console.log('PASS: real-browser backup date/count preview, pre-restore download, status and deletion markers');
   let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
   assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
-  assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));console.log('PASS: progress survives reload');
+  assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').fit"),'N');assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').note"),'My choice');assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture dismissed engineering course')")));console.log('PASS: progress survives reload, edited fit and dismissed lead preserved');
   await until("caches.open('freebies-scout-2026-12-22').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
