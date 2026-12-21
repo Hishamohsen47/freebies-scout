@@ -10,7 +10,7 @@ const downloads=await mkdtemp(join(tmpdir(),'scout-download-'));
 let offlineFixture=false;
 let server=createServer(async(req,res)=>{
   if(offlineFixture){res.writeHead(503);res.end();return}
-  const p=new URL(req.url,'http://localhost').pathname;
+  const p=new URL(req.url,'http://localhost').pathname;console.log('Fixture HTTP',p);
   const f=resolve(root,p==='/'?'index.html':p.slice(1));
   if(!f.startsWith(root)){res.writeHead(403);res.end();return}
   try{const body=await readFile(f);res.setHeader('Content-Type',({'html':'text/html','js':'text/javascript','json':'application/json','webmanifest':'application/manifest+json','png':'image/png'})[extname(f).slice(1)]||'application/octet-stream');res.end(body)}catch{res.writeHead(404);res.end()}
@@ -28,11 +28,11 @@ try{
   const tabs=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
   ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
   await new Promise((r,j)=>{ws.onopen=r;ws.onerror=j});
-  ws.onmessage=e=>{const x=JSON.parse(e.data);if(x.id&&pending.has(x.id)){const [r,j]=pending.get(x.id);pending.delete(x.id);x.error?j(Error(JSON.stringify(x.error))):r(x.result)}};
+  ws.onmessage=e=>{const x=JSON.parse(e.data);if(x.method==='Runtime.exceptionThrown')console.log('Browser exception:',x.params?.exceptionDetails?.exception?.description||x.params?.exceptionDetails?.text);if(x.id&&pending.has(x.id)){const [r,j]=pending.get(x.id);pending.delete(x.id);x.error?j(Error(JSON.stringify(x.error))):r(x.result)}};
   const send=(method,params={})=>new Promise((r,j)=>{const id=++seq;pending.set(id,[r,j]);ws.send(JSON.stringify({id,method,params}))});
   const ev=async expression=>{const x=await send('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(x.exceptionDetails)throw Error(x.exceptionDetails.exception?.description||x.exceptionDetails.text);return x.result.value};
-  const until=async(expression)=>{for(let i=0;i<100;i++){try{if(await ev(expression))return}catch{}await pause(200)}throw Error('timeout: '+expression)};
-  await send('Page.enable');await send('Network.enable');
+  const until=async(expression)=>{for(let i=0;i<100;i++){try{if(await ev(expression))return}catch{}await pause(200)}console.log('Browser diagnostic',await ev("(async()=>({url:location.href,ready:document.readyState,state:typeof S,controller:!!navigator.serviceWorker?.controller,registrations:navigator.serviceWorker?(await navigator.serviceWorker.getRegistrations()).map(x=>({scope:x.scope,active:x.active?.state,installing:x.installing?.state})):[]}))()").catch(x=>String(x)));throw Error('timeout: '+expression)};
+  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
   await send('Page.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
   await send('Page.navigate',{url});
   await until("typeof S!=='undefined' && !!S && !!navigator.serviceWorker.controller");
