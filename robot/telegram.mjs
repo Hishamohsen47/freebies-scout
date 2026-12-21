@@ -2,14 +2,13 @@
 // Runs right after the leads robot (see .github/workflows/leads.yml) and sends one short message:
 // deadlines this week, the best new leads, and free PC games. It needs two repository secrets:
 //   TELEGRAM_BOT_TOKEN  from @BotFather
-//   TELEGRAM_CHAT_ID    your chat id (if missing, the script finds it from your last message to the bot
-//                       and prints it in the log so you can save it)
+//   TELEGRAM_CHAT_ID    the private destination chat ID, stored as a repository secret
 // Without a token it does nothing. Your own deadlines and progress live on your devices, so the
 // message covers the built-in and scout deadlines only.
 import { readFile } from 'node:fs/promises';
 
 const TOKEN = (process.env.TELEGRAM_BOT_TOKEN || '').trim();
-let CHAT = (process.env.TELEGRAM_CHAT_ID || '').trim();
+const CHAT = (process.env.TELEGRAM_CHAT_ID || '').trim();
 const APP = (process.env.APP_URL || 'https://hishamohsen47.github.io/freebies-scout/').trim();
 if (!TOKEN) { console.log('No TELEGRAM_BOT_TOKEN secret set, so no morning message. See README → Morning message.'); process.exit(0); }
 
@@ -21,11 +20,8 @@ const api = async (method, body) => {
 };
 
 if (!CHAT) {
-  const ups = await api('getUpdates', { limit: 50 });
-  const last = [...ups].reverse().find(u => u.message && u.message.chat);
-  if (!last) { console.log('No chat found. Open your bot in Telegram, press Start (or send any message), then run the workflow again.'); process.exit(0); }
-  CHAT = String(last.message.chat.id);
-  console.log(`Found your chat id: ${CHAT}  →  save it as the TELEGRAM_CHAT_ID secret so this keeps working.`);
+  console.log('TELEGRAM_CHAT_ID must be configured privately before sending a digest.');
+  process.exit(0);
 }
 
 // ---- dates in Cairo

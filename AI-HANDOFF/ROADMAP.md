@@ -43,3 +43,9 @@ Next: test the export/import flow in a real browser, then measure source yield a
 ## Baseline reconciliation (December 21)
 
 Restored the three documented resources in scout.json after checking organizer pages. Restored source attribution, rolling 14-run history, Egypt/worldwide job-location checks, Canonical and two watch searches. Added fixtures for location, duplicate titles and source history. Historical data is not backfilled. Real-browser backup/offline validation and live source monitoring remain pending. The next phase is backup, privacy and reliability; automatic verified Top Picks are planned for the subsequent scoring phase.
+
+## Phase 2: backup, privacy and reliability (December 22)
+
+Backup import previews date/counts, optionally downloads current progress before writing, rejects malformed records and unsupported versions, and rolls back the in-memory restore if the browser write fails. Damaged browser data is preserved for download instead of overwritten. Offline caching is restricted to public runtime assets, caches feed snapshots, and bypasses private share-target URL queries. Pages deploys only runtime files; personal maintenance profile details are removed and Telegram requires a configured private destination. Repository history and the existing catalog are preserved. Browser validation uses synthetic data only.
+
+The real-browser fixture test runs in Checks on the GitHub-hosted runner. Local Chrome could not start its debugger in the managed workspace.

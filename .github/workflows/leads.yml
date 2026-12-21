@@ -9,12 +9,12 @@ on:
     branches: [main]       # republish the app whenever you change a file
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 jobs:
   leads:
+    permissions:
+      contents: write
     if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -47,6 +47,10 @@ jobs:
           git push
 
   deploy:
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     needs: leads
     if: always() && (needs.leads.result == 'success' || needs.leads.result == 'skipped')
     runs-on: ubuntu-latest
@@ -62,8 +66,12 @@ jobs:
         with:
           ref: main
       - uses: actions/configure-pages@v5
+      - name: Stage public application files
+        run: |
+          mkdir -p _site
+          cp index.html sw.js manifest.webmanifest leads.json scout.json icon-192.png icon-512.png icon-maskable-512.png .nojekyll _site/
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - id: deploy
         uses: actions/deploy-pages@v4

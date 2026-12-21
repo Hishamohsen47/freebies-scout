@@ -1,0 +1,64 @@
+import { spawn } from 'node:child_process';
+import { createServer } from 'node:http';
+import { readFile, mkdtemp, readdir } from 'node:fs/promises';
+import { join, resolve, extname } from 'node:path';
+import { tmpdir } from 'node:os';
+import assert from 'node:assert/strict';
+const root=process.cwd();
+const profile=await mkdtemp(join(tmpdir(),'scout-browser-'));
+const downloads=await mkdtemp(join(tmpdir(),'scout-download-'));
+let offlineFixture=false;
+let server=createServer(async(req,res)=>{
+  if(offlineFixture){res.writeHead(503);res.end();return}
+  const p=new URL(req.url,'http://localhost').pathname;console.log('Fixture HTTP',p);
+  const f=resolve(root,p==='/'?'index.html':p.slice(1));
+  if(!f.startsWith(root)){res.writeHead(403);res.end();return}
+  try{const body=await readFile(f);res.setHeader('Content-Type',({'html':'text/html','js':'text/javascript','json':'application/json','webmanifest':'application/manifest+json','png':'image/png'})[extname(f).slice(1)]||'application/octet-stream');res.end(body)}catch{res.writeHead(404);res.end()}
+});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));
+const url='http://127.0.0.1:'+server.address().port+'/';
+const chrome=spawn(process.env.CHROME_BIN || (process.platform==='win32'?'C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe':'google-chrome'),['--headless',...(process.platform==='linux'?['--no-sandbox','--disable-dev-shm-usage']:[]),'--disable-gpu','--no-first-run','--no-default-browser-check','--remote-debugging-port=0','--user-data-dir='+profile,'about:blank'],{stdio:['ignore','ignore','pipe'],windowsHide:true});
+let chromeError='';chrome.stderr.on('data',chunk=>{chromeError=(chromeError+String(chunk)).slice(-2500)});chrome.on('error',err=>{chromeError+=String(err)});
+const pause=ms=>new Promise(r=>setTimeout(r,ms));
+let ws, seq=0, pending=new Map();
+try{
+  let port;
+  for(let i=0;i<100;i++){try{port=(await readFile(join(profile,'DevToolsActivePort'),'utf8')).split('\n')[0];break}catch{}await pause(150)}
+  assert.ok(port,'Chrome debugger did not start: '+chromeError);
+  const tabs=await (await fetch('http://127.0.0.1:'+port+'/json/list')).json();
+  ws=new WebSocket(tabs.find(t=>t.type==='page').webSocketDebuggerUrl);
+  await new Promise((r,j)=>{ws.onopen=r;ws.onerror=j});
+  ws.onmessage=e=>{const x=JSON.parse(e.data);if(x.method==='Runtime.exceptionThrown')console.log('Browser exception:',x.params?.exceptionDetails?.exception?.description||x.params?.exceptionDetails?.text);if(x.id&&pending.has(x.id)){const [r,j]=pending.get(x.id);pending.delete(x.id);x.error?j(Error(JSON.stringify(x.error))):r(x.result)}};
+  const send=(method,params={})=>new Promise((r,j)=>{const id=++seq;pending.set(id,[r,j]);ws.send(JSON.stringify({id,method,params}))});
+  const ev=async expression=>{const x=await send('Runtime.evaluate',{expression,awaitPromise:true,returnByValue:true});if(x.exceptionDetails)throw Error(x.exceptionDetails.exception?.description||x.exceptionDetails.text);return x.result.value};
+  const until=async(expression)=>{for(let i=0;i<100;i++){try{if(await ev(expression))return}catch{}await pause(200)}console.log('Browser diagnostic',await ev("(async()=>({url:location.href,ready:document.readyState,state:typeof S,controller:!!navigator.serviceWorker?.controller,registrations:navigator.serviceWorker?(await navigator.serviceWorker.getRegistrations()).map(x=>({scope:x.scope,active:x.active?.state,installing:x.installing?.state})):[]}))()").catch(x=>String(x)));throw Error('timeout: '+expression)};
+  await send('Page.enable');await send('Runtime.enable');await send('Network.enable');
+  await send('Page.setDownloadBehavior',{behavior:'allow',downloadPath:downloads});
+  await send('Page.navigate',{url});
+  const saved="JSON.parse(localStorage.getItem('freebies-scout')||'null')";
+  await until("!!"+saved+" && !!navigator.serviceWorker.controller");
+  const initial=await ev(saved+'.items.length');assert.ok(initial>=216);
+  for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden")}
+  await ev("(async()=>{window.fixturePrompts=[];window.confirm=x=>{window.fixturePrompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:JSON.parse(document.getElementById('seed').textContent).version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'}],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};const transfer=new DataTransfer();transfer.items.add(new File([JSON.stringify(backup)],'fixture.json'));const input=document.getElementById('f-backup');input.files=transfer.files;input.dispatchEvent(new Event('change'));})()");
+  await until(saved+".items.some(x=>x.id==='fixture-sql')");
+  const result=await ev("({prompts:window.fixturePrompts,record:"+saved+".items.find(x=>x.id==='fixture-sql'),deleted:"+saved+".deleted})");
+  assert.ok(result.prompts[0].includes('2026-12-21')&&result.prompts[0].includes('1 freebies, 1 deadlines'));assert.ok(result.prompts[1].includes('Download a backup'));assert.equal(result.record.note,'keep this note');assert.equal(result.record.status,'Claimed');assert.deepEqual(result.deleted.deadlines,['removed deadline']);
+  let downloaded=false;for(let i=0;i<50;i++){if((await readdir(downloads)).some(n=>n.startsWith('freebies-scout-before-restore')&&n.endsWith('.json'))){downloaded=true;break}await pause(200)}assert.ok(downloaded,'Pre-restore backup file missing');
+  console.log('PASS: real-browser backup date/count preview, pre-restore download, status and deletion markers');
+  let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
+  assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
+  assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));console.log('PASS: progress survives reload');
+  await until("caches.open('freebies-scout-2026-12-22').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
+  offlineFixture=true;
+  await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
+  oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
+  assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
+  await until("document.getElementById('robot-status').textContent.includes('leads on file') && document.getElementById('scout-status').textContent.includes('Last update')");
+  console.log('PASS: offline reopen and cached feeds with notes intact');
+  offlineFixture=false;
+  await send('Network.emulateNetworkConditions',{offline:false,latency:0,downloadThroughput:-1,uploadThroughput:-1});
+  await ev("(()=>{window.fixtureOriginalSet=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw Error('quota fixture')};let count=0;window.confirm=()=>++count===1;const data=new DataTransfer();data.items.add(new File([JSON.stringify({items:[{name:'Bad write'}],deadlines:[]})],'failed.json'));const input=document.getElementById('f-backup');input.files=data.files;input.dispatchEvent(new Event('change'))})()");
+  await until("document.getElementById('toast-t').textContent.includes('Current progress was kept')");
+  await ev("Storage.prototype.setItem=window.fixtureOriginalSet");
+  assert.ok(await ev(saved+".items.some(x=>x.id==='fixture-sql')"));console.log('PASS: failed restore keeps stored progress');
+}catch(e){console.error(e);process.exitCode=1}finally{ws?.close();chrome.kill();server.close()}

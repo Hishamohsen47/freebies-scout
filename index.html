@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Freebies Scout</title>
-<meta name="description" content="Hisham's freebies, deadlines and daily leads — works offline, no account needed.">
+<meta name="description" content="Personal freebies, deadlines and daily leads — works offline, no account needed.">
 <meta name="theme-color" content="#d93a26">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23d93a26'/%3E%3Crect x='9' y='19' width='46' height='28' rx='5' fill='%23ffcc29' transform='rotate(-11 32 33)'/%3E%3Ctext x='35' y='39' font-family='Arial Narrow,Arial,sans-serif' font-weight='700' font-size='15' text-anchor='middle' fill='%2317181c' transform='rotate(-11 32 33)'%3EFREE%3C/text%3E%3C/svg%3E">
 <link rel="manifest" href="manifest.webmanifest">
@@ -350,7 +350,7 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
         <div class="panel">
           <h3>Back up your progress</h3>
           <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. Upload the downloaded file to a private Google Drive folder if you want an online copy. The same file moves your progress between your phone and PC. <span id="lastbk"></span></p>
-          <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Import backup</button></div>
+          <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Import backup</button><button type="button" class="btn o" id="bk-recover" hidden>Download damaged storage</button></div>
         </div>
         <div class="panel">
           <h3>Daily leads robot</h3>
@@ -503,7 +503,7 @@ const mdLink=u=>`[${host(u)}](${u})`;
 const plural=(n,w)=>n+' '+w+(n===1?'':'s');
 const firstUrl=s=>{const m=str(s).match(/\]\((https?:\/\/[^)\s]+)\)/);if(m)return m[1];return urlOK(str(s).trim())?str(s).trim():''};
 
-let S=null,canSave=true,flash='',lastClaim='',deferredInstall=null;
+let S=null,canSave=true,rawRecovery='',flash='',lastClaim='',deferredInstall=null;
 const ui={view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',lshow:false,lq:'',lsort:'new',gws:'',theme:'auto'};
 const UIK=['cat','sort','fit','st','add','lv','hide','gws','theme','lsort'];
 
@@ -531,7 +531,12 @@ function mergeDls(list){
       if(ch)upd++}
     else{const y={id:uid(n.what,taken),what:String(n.what).trim(),date:isDate(n.date)?n.date:null,start:isDate(n.start)?n.start:null,end:isDate(n.end)?n.end:null,when:str(n.when),todo:str(n.todo),conf:CONFS.includes(n.conf)?n.conf:'Expected',edited:false,custom:false};S.deadlines.push(y);by.set(k,y);add++}}
   return{add,upd}}
-function valid(s){return s&&typeof s==='object'&&Array.isArray(s.items)&&Array.isArray(s.deadlines)}
+function valid(s){
+  const records=(a,k)=>Array.isArray(a)&&a.every(x=>x&&typeof x==='object'&&!Array.isArray(x)&&typeof x[k]==='string'&&x[k].trim());
+  const deleted=s?.deleted;
+  return !!(s&&typeof s==='object'&&!Array.isArray(s)&&records(s.items,'name')&&records(s.deadlines,'what')&&
+    (deleted==null||(typeof deleted==='object'&&!Array.isArray(deleted)&&['items','deadlines'].every(k=>deleted[k]===undefined||(Array.isArray(deleted[k])&&deleted[k].every(x=>typeof x==='string'))))));
+}
 function adopt(s){const b=blank();S=Object.assign(b,s);S.deleted=Object.assign({items:[],deadlines:[]},s.deleted||{});
   for(const k of['dismissed','scoutNew','focusLog'])if(!Array.isArray(S[k]))S[k]=[];if(!S.focus||typeof S.focus!=='object'||!Array.isArray(S.focus.ids))S.focus={start:'',ids:[]};if(!S.ui||typeof S.ui!=='object')S.ui={};
   const ti=new Set(),td=new Set();
@@ -542,7 +547,7 @@ function adopt(s){const b=blank();S=Object.assign(b,s);S.deleted=Object.assign({
 let prevVisit='';
 function load(){
   let raw=null;try{raw=localStorage.getItem(KEY)}catch(e){canSave=false}
-  if(raw){try{const s=JSON.parse(raw);if(valid(s))adopt(s)}catch(e){}}
+  if(raw){try{const s=JSON.parse(raw);if(!valid(s))throw new Error('invalid state');adopt(s)}catch(e){rawRecovery=raw;canSave=false;S=null}}
   if(!S){fresh();}
   else if(str(S.seed)<DATA.version){const a=mergeItems(seedItems()),b=mergeDls(seedDls());S.seed=DATA.version;if(a.add+b.add)flash=`This version added ${a.add} freebies and ${b.add} deadlines to your list.`}
   for(const k of UIK)if(k in S.ui&&typeof S.ui[k]===typeof ui[k])ui[k]=S.ui[k];
@@ -660,7 +665,7 @@ function renderToday(){
   fh+=`</section>`;
   const touched=it.some(x=>x.status!=='To do'||x.note||x.custom),bkDays=S.lastBackup?days(S.lastBackup,TODAY):999;
   const bk=touched&&bkDays>=30?`<div class="bar" style="background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px"><p>${S.lastBackup?`Your last backup was ${bkDays} days ago.`:'You haven\'t backed up your progress yet.'} It lives only in this browser.</p><button type="button" class="btn s" data-backup>Back up now</button></div>`:'';
-  let h=renderVerified(scout.data)+bk+`<p class="hello">${greet()}, Hisham</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
+  let h=renderVerified(scout.data)+bk+`<p class="hello">${greet()}</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
   h+=`<section class="tc"><h3>Coming up <a href="#deadlines">All deadlines</a></h3>${wk.length?`<ul class="mini">${wk.slice(0,6).map(x=>`<li><div><b dir="auto">${esc(x.what)}</b><span><span class="r">${esc(x.conf==='Expected'?'Estimated · '+rel(x):rel(x))}</span>${x.todo?' · '+esc(x.todo):''}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`).join('')}</ul>`:'<p>Nothing due in the next 7 days.</p>'}</section>`;
   h+=`<section class="tc"><h3>Your progress</h3><div class="big"><div><b>${it.filter(x=>x.status==='Claimed').length}</b><span>claimed</span></div><div><b>${doing.length}</b><span>in progress</span></div><div><b>${done}/${top.length}</b><span>top picks done</span></div></div><div class="meter" role="img" aria-label="${done} of ${top.length} top picks claimed"><i style="width:${top.length?Math.max(2,Math.round(done/top.length*100)):0}%"></i></div><p>${achList().length?`<a href="#more" data-goto-ach>${plural(achList().length,'achievement')} ready for your CV</a>`:'Mark something Claimed and it gets its stamp.'}</p></section>`;
   h+=`<section class="tc"><h3>Keep going <a href="#freebies" data-goto-st="In progress">See all</a></h3>${doing.length?`<ul class="mini">${doing.slice(0,6).map(x=>miniItem(x)).join('')}</ul>`:'<p>Nothing in progress. Set one of the picks below to Doing.</p>'}</section>`;
@@ -742,6 +747,7 @@ function renderAch(){const L=achList(),withP=L.filter(x=>x.proof&&(x.proof.url||
 function renderMore(){
   applyTheme();renderAch();
   $('#seedv').textContent=fmtY(DATA.version);
+  $('#bk-recover').hidden=!rawRecovery;
   $('#lastbk').textContent=S.lastBackup?`Last backup: ${fmtY(S.lastBackup)}.`:'You haven\'t exported a backup yet.';
   const rs=$('#robot-status'),ul=$('#robot-src');ul.innerHTML='';
   if(!ONLINE_APP){rs.textContent='Leads come from a free robot that runs every morning on GitHub. They only reach the hosted version of this app, not this offline file.'}
@@ -834,13 +840,39 @@ function ics(list){const ev=list.flatMap(evsFor);if(!ev.length){toast('Nothing u
 function icsAll(){const t=ics(dls.filter(x=>x.state!=='Passed'));if(t){download('freebies-scout-deadlines.ics',t,'text/calendar');toast('Calendar file downloaded. Open it to add the events.')}}
 function icsOne(id){const x=dls.find(d=>d.id===id);if(!x)return;const t=ics([x]);if(t){download(slug(x.what)+'.ics',t,'text/calendar');toast('Calendar file downloaded. Open it to add the event.')}}
 function backupEnvelope(state,today){return{app:'Freebies Scout',backupVersion:1,exportedOn:today,state}}
-function readBackup(text){let parsed;try{parsed=JSON.parse(text)}catch(e){throw new Error('not a Freebies Scout backup')}
-  const state=parsed&&parsed.app==='Freebies Scout'&&parsed.backupVersion===1?parsed.state:parsed;
-  if(!valid(state))throw new Error('not a Freebies Scout backup');return state}
-function exportBackup(){S.lastBackup=TODAY;save();download(`freebies-scout-backup-${TODAY}.json`,JSON.stringify(backupEnvelope(S,TODAY),null,1),'application/json');renderMore();toast('Backup downloaded. Upload it to a private Google Drive folder.')}
-function importBackup(file){file.text().then(t=>{let s;try{s=readBackup(t)}catch(e){toast('That file isn\'t a Freebies Scout backup.');return}
-  if(!confirm(`Replace everything in the app with this backup (${s.items.length} freebies, ${s.deadlines.length} deadlines)?`))return;
-  adopt(s);if(str(S.seed)<DATA.version){mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}save();renderAll();toast('Backup restored.')})}
+function backupPreview(text){
+  let parsed;try{parsed=JSON.parse(text)}catch(e){throw new Error('not a Freebies Scout backup')}
+  const envelope=parsed&&('app' in Object(parsed)||'backupVersion' in Object(parsed)||'state' in Object(parsed));
+  if(envelope&&(parsed.app!=='Freebies Scout'||parsed.backupVersion!==1))throw new Error('not a Freebies Scout backup');
+  const state=envelope?parsed.state:parsed;
+  if(!valid(state))throw new Error('not a Freebies Scout backup');
+  return {state,exportedOn:envelope&&typeof parsed.exportedOn==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(parsed.exportedOn)?parsed.exportedOn:''};
+}
+function readBackup(text){return backupPreview(text).state}
+function downloadState(state,prefix='freebies-scout-backup'){download(prefix+'-'+TODAY+'.json',JSON.stringify(backupEnvelope(state,TODAY),null,1),'application/json')}
+function exportBackup(){const previous=S.lastBackup;S.lastBackup=TODAY;try{downloadState(S)}catch(e){S.lastBackup=previous;toast('Unable to download backup.');return}save();renderMore();toast('Backup downloaded. Keep the file in private storage.')}
+function restoreState(state){
+  const previous=S;
+  try{
+    adopt(state);
+    if(str(S.seed)<DATA.version){mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}
+    localStorage.setItem(KEY,JSON.stringify(S));
+  }catch(e){S=previous;return false}
+  canSave=true;rawRecovery='';
+  for(const k of UIK)if(k in S.ui&&typeof S.ui[k]===typeof ui[k])ui[k]=S.ui[k];
+  return true;
+}
+async function importBackup(file){
+  let preview;
+  try{if(file.size>20*1024*1024)throw new Error('Backup too large');preview=backupPreview(await file.text())}catch(e){toast('Unable to read a valid Freebies Scout backup.');return}
+  const s=preview.state;
+  if(!confirm('Restore backup from '+(preview.exportedOn||'unknown date')+' ('+s.items.length+' freebies, '+s.deadlines.length+' deadlines)? This replaces progress on this device.'))return;
+  if(confirm('Download a backup of current progress before restoring?')){
+    try{if(rawRecovery)download('freebies-scout-damaged-storage-'+TODAY+'.txt',rawRecovery,'text/plain');else downloadState(S,'freebies-scout-before-restore')}catch(e){toast('Backup download failed; restore cancelled.');return}
+  }
+  if(!restoreState(s)){toast('Restore could not be saved. Current progress was kept.');return}
+  note('Saved on this device.','ok');renderAll();toast('Backup restored.');
+}
 const csvCell=v=>{const s=String(v??'');return/[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
 function exportCSV(){const rows=[['Freebie','Category','What you get','Catch / limits','Fit for you','When / deadline','Status','Link','Added','Added on','Your note','Certificate link','Completed on']];
   for(const x of S.items)rows.push([x.name,x.cat,x.what,x.catch,FIT[x.fit],x.when,x.status,firstUrl(x.link)||x.link,x.added,x.on,x.note,(x.proof&&x.proof.url)||'',(x.proof&&x.proof.date)||'']);
@@ -980,6 +1012,7 @@ $('#fi-del').addEventListener('click',delItem);$('#fd-del').addEventListener('cl
 $('#fi-dl').addEventListener('click',()=>{const x=S.items.find(i=>i.id===edCtx.id);if(!x)return;$('#dlg-item').close();openDl(null,{what:x.name,todo:x.note||''})});
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 $('#bk-export').addEventListener('click',exportBackup);
+$('#bk-recover').addEventListener('click',()=>{if(rawRecovery)download('freebies-scout-damaged-storage-'+TODAY+'.txt',rawRecovery,'text/plain')});
 $('#bk-import').addEventListener('click',()=>$('#f-backup').click());
 $('#f-backup').addEventListener('change',e=>{const f=e.target.files[0];if(f)importBackup(f);e.target.value=''});
 $('#csv-import').addEventListener('click',()=>$('#f-csv').click());
@@ -1011,7 +1044,7 @@ function incoming(){const q=new URLSearchParams(location.search);if(![...q.keys(
 load();applyTheme();
 $('#foot2').textContent=FLAVOR==='site'?'Hosted version · installs as an app · works offline':'Offline file version · keep this file to keep the app';
 route();renderAll();
-if(!canSave)note('This browser won\'t let the app save here. Your changes last until you close it; use Export backup to keep them.','warn');
+if(!canSave)note(rawRecovery?'Stored progress could not be read. It has been preserved. Open More to download damaged storage or restore a backup.':'This browser won\'t let the app save here. Your changes last until you close it; use Export backup to keep them.','warn');
 else note(flash||'Saved on this device. No account, no Claude needed.','ok');
 if(ONLINE_APP){loadLeads();loadScout();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}
 incoming();
