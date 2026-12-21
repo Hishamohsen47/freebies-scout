@@ -61,7 +61,7 @@ try{
   let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
   assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
   assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').fit"),'N');assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').note"),'My choice');assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture dismissed engineering course')")));console.log('PASS: progress survives reload, edited fit and dismissed lead preserved');
-  await until("caches.open('freebies-scout-2026-12-22').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
+  await until("caches.open('freebies-scout-2026-12-22-p5').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
   oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");

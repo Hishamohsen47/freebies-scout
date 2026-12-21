@@ -28,7 +28,7 @@ export function assessLead({title='',summary='',link='',kind='',checkedOn='',pre
   const text=title+' '+summary;
   const deadline=extractDeadline(text);
   const risk=[];
-  if(/\b(?:processing fee|application fee|upfront fee|advance fee|pay to apply|refundable deposit|wire transfer|guaranteed income|guaranteed job|free trial|credit card required)\b|رسوم التقديم|رسوم التسجيل|ادفع مقدمًا/iu.test(text))risk.push('Payment or misleading-offer signal');
+  if(/\b(?:processing fee|application fee|upfront fee|advance fee|pay to apply|refundable deposit|wire transfer|guaranteed income|guaranteed job|free trial|credit card required)\b|رسوم التقديم|رسوم التسجيل|ادفع مقدمًا/iu.test(text.replace(/\b(?:no|zero|without)\s+(?:an?\s+)?(?:processing|application|upfront|advance)\s+fee\b/giu,'')))risk.push('Payment or misleading-offer signal');
   if(/\b(?:excluding Egypt|except Egypt|not (?:eligible|available) in Egypt|US citizens only|UK residents only|undergraduate students only)\b|غير متاح في مصر|باستثناء مصر/iu.test(text))risk.push('Eligibility restriction');
   if(!/^https:\/\//i.test(link))risk.push('Non-HTTPS link');
   const official=(kind==='ashby'&&/^https:\/\/jobs\.ashbyhq\.com\//i.test(link))||(kind==='greenhouse'&&/^https:\/\/(?:job-boards|boards)\.greenhouse\.io\//i.test(link));

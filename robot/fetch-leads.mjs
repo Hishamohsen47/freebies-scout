@@ -220,6 +220,7 @@ let checkedItems=[];try{checkedItems=JSON.parse(await readFile(new URL('../scout
 const linkResults=await orderedFetch(checkedItems.slice(0,30),4,x=>checkOfficialLink(x.link,today));
 const officialChecks=linkResults.filter(r=>r.ok&&r.value).map(r=>r.value);
 console.log('Official links: '+JSON.stringify(officialChecks.reduce((a,r)=>{a[r.state]=(a[r.state]||0)+1;return a},{})));
+for(const c of officialChecks.filter(c=>c.state==='missing'))console.log('Official link requires recheck: '+c.link+' (HTTP '+c.httpStatus+')');
 if(!dryRun)await writeFile(OUT, JSON.stringify({ updated: now, officialChecks, lastMessage: old.lastMessage || '', sources, sourceHistory: appendSourceHistory(old.sourceHistory, now, sources), leads }, null, 1) + '\n');
 console.log('Verification: '+JSON.stringify(leads.reduce((a,l)=>{const k=leadAvailability(l.verification,today);a[k]=(a[k]||0)+1;return a},{})));
 const added = report.reduce((a, r) => a + (r.added || 0), 0);

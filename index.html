@@ -1021,9 +1021,9 @@ function leadList(){
   const names=new Set([...S.items.map(x=>opportunityName(x.name)),...(S.deleted.items||[])]);
   const dis=new Set(S.dismissed);
   const checked=Array.isArray(scout.data?.items)?scout.data.items:[];
-  const review=checked.filter(e=>e&&str(e.name)&&urlOK(str(e.link))&&!trustedEvidence(e,TODAY).verified&&!L.some(l=>sameOpportunity(e,l))).map(e=>({id:'scout-review:'+encodeURIComponent(opportunityName(e.name)),title:e.name,link:e.link,summary:e.what||'',source:'Scout (needs verification)',tag:e.category||'Other',date:e.addedOn,firstSeen:e.addedOn,scoutEvidence:e}));
+  const review=checked.filter(e=>e&&str(e.name)&&urlOK(str(e.link))&&(!trustedEvidence(e,TODAY).verified||officialLinkCheck(e)?.state==='missing')&&!L.some(l=>sameOpportunity(e,l))).map(e=>({id:'scout-review:'+encodeURIComponent(opportunityName(e.name)),title:e.name,link:e.link,summary:e.what||'',source:'Scout (needs verification)',tag:e.category||'Other',date:e.addedOn,firstSeen:e.addedOn,scoutEvidence:e,verification:officialLinkCheck(e)?.state==='missing'?{risk:['Official page returned missing status; recheck manually']}:null}));
   return [...L,...review].filter(l=>l&&str(l.title)&&urlOK(str(l.link))&&!have.has(canonicalOpportunityURL(l.link))&&!names.has(opportunityName(l.title)))
-    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));return Object.assign({},l,{topic:topicOf(l),gone:dis.has(l.id),match:evidence?scoreOpportunity({...evidence,verification:l.verification},evidence,TODAY):scoreOpportunity(l,null,TODAY)})});
+    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));const v=evidence&&officialLinkCheck(evidence)?.state==='missing'?{...l.verification,risk:[...(l.verification?.risk||[]),'Official page returned missing status; recheck manually']}:l.verification;return Object.assign({},l,{verification:v,topic:topicOf(l),gone:dis.has(l.id),match:evidence?scoreOpportunity({...evidence,verification:v},evidence,TODAY):scoreOpportunity({...l,verification:v},null,TODAY)})});
 }
 function visibleLeads(all){
   const q=norm(ui.lq);
