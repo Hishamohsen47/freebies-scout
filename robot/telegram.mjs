@@ -6,6 +6,7 @@
 // Without a token it does nothing. Your own deadlines and progress live on your devices, so the
 // message covers the built-in and scout deadlines only.
 import { readFile } from 'node:fs/promises';
+import { leadAvailability } from './verification.mjs';
 
 const TOKEN = (process.env.TELEGRAM_BOT_TOKEN || '').trim();
 const CHAT = (process.env.TELEGRAM_CHAT_ID || '').trim();
@@ -66,8 +67,9 @@ week.sort((a, b) => a.n - b.n);
 
 // ---- new leads from today's robot run
 let leads = [];
-try { const L = JSON.parse(await readFile(new URL('../leads.json', import.meta.url), 'utf8')); const t = String(L.updated || '').slice(0, 10); leads = (L.leads || []).filter(l => l.firstSeen === t); } catch { /* none */ }
+try { const L = JSON.parse(await readFile(new URL('../leads.json', import.meta.url), 'utf8')); leads = (L.leads || []).filter(l => l.firstSeen === TODAY&&!['caution','reported-past'].includes(leadAvailability(l.verification,TODAY))); } catch { /* none */ }
 leads.sort((a, b) => (b.score || 0) - (a.score || 0));
+const reported=(leadsDoc.leads||[]).filter(l=>leadAvailability(l.verification,TODAY)==='unchecked'&&l.verification?.deadline?.confidence==='reported'&&days(TODAY,l.verification.deadline.date)>=0&&days(TODAY,l.verification.deadline.date)<=7).sort((a,b)=>a.verification.deadline.date.localeCompare(b.verification.deadline.date)).slice(0,3);
 const jobs = leads.filter(l => l.tag === 'Job'); leads = leads.filter(l => l.tag !== 'Job');
 
 // ---- free PC games
@@ -82,6 +84,7 @@ try {
 const dow = WD[new Date(utc(TODAY)).getUTCDay()];
 const parts = [`☀️ <b>Good morning, Hisham</b> — ${dow} ${fmt(TODAY)}`];
 parts.push(week.length ? `\n📅 <b>This week</b>\n${week.slice(0, 6).map(w => w.line).join('\n')}` : `\n📅 Nothing due in the next 7 days.`);
+if(reported.length)parts.push(`\n<b>Reported deadlines (confirm first)</b>\n${reported.map(l=>`<a href="${esc(l.link)}">${esc(l.title)}</a> - ${fmt(l.verification.deadline.date)}`).join('\n')}`);
 if (leads.length) parts.push(`\n⭐ <b>${leads.length} new lead${leads.length > 1 ? 's' : ''}</b> (unchecked)\n${leads.slice(0, 3).map(l => `• <a href="${esc(l.link)}">${esc(l.title)}</a> <i>(${esc(l.tag || 'Other')})</i>`).join('\n')}`);
 if (jobs.length) parts.push(`\n💼 <b>${jobs.length} remote job${jobs.length > 1 ? 's' : ''}</b>\n${jobs.slice(0, 3).map(l => `• <a href="${esc(l.link)}">${esc(l.title)}</a>`).join('\n')}`);
 if (games.length) parts.push(`\n🎮 <b>Free PC games</b>\n${games.slice(0, 3).map(g => `• <a href="${esc(g.open_giveaway_url || g.gamerpower_url)}">${esc(g.title)}</a>${isDate(String(g.end_date).slice(0, 10)) ? ` — until ${fmt(String(g.end_date).slice(0, 10))}` : ''}`).join('\n')}`);

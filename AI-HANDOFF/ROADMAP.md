@@ -57,3 +57,8 @@ The browser scores leads out of 100 using personal relevance (30), eligibility (
 ## Phase 4 — Source expansion and personalization
 
 Expanded the source configuration from 44 to 62 entries, introduced two Ashby job boards and official-domain watches aligned with career, AI, learning, e-commerce, creative, engineering and agriculture priorities. Topic tags are assigned by configuration or bilingual fallback, and the Leads topic selector persists locally. A bounded four-request fetch pool processes in deterministic order, and balanced retention protects smaller topics. Two verified evergreen learning resources were added. A read-only Source probe workflow measures the new sources without touching the catalog or sending Telegram. Current source performance is measured over consecutive scheduled runs.
+
+
+## Phase 5 — Verification and deadline automation
+
+Added explicit English/Arabic full-year deadline extraction, conflicting date and risk flags, current employer-board listing checks, and bounded curated HTTPS link checks (no redirects). Reported deadlines remain unconfirmed and do not become calendar events automatically. Checked closing dates are added automatically. A dated missing link or stale evidence blocks automatic Top Picks; saved data remains intact. Cairo-day reporting and Telegram's separate reported deadline reminders are supported. Link reachability cannot prove cost, eligibility, or offer validity.
