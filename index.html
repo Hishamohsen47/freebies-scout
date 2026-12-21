@@ -335,6 +335,7 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
     <section id="v-games" hidden><div id="gw"></div></section>
 
     <section id="v-more" hidden>
+      <div id="analytics-host"></div>
       <div class="panels">
         <div class="panel">
           <h3>Look</h3>
@@ -410,6 +411,8 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
     <label class="fld">Catch / limits<textarea name="catch" maxlength="2000"></textarea></label>
     <label class="fld">When / deadline<input name="when" maxlength="300"></label>
     <label class="fld">Link<input name="link" inputmode="url" maxlength="1000" placeholder="https://…"><small>A web address, or leave as it is.</small></label>
+    <label class="fld">Estimated savings (EGP, optional)<input name="savingEGP" type="number" min="0" max="1000000000" step="0.01" placeholder="Only enter a known estimate"></label>
+    <label class="fld">Skills gained (optional)<input name="skills" maxlength="240" placeholder="e.g. SQL, data visualization"></label>
     <label class="fld">Your note<textarea name="note" maxlength="2000" placeholder="Anything to remember: login, next step, results…"></textarea></label>
     <details class="proofbox" id="fi-proof"><summary>Achievement for your CV</summary>
       <label class="fld">Certificate or proof link<input name="purl" inputmode="url" maxlength="1000" placeholder="https://…"></label>
@@ -504,14 +507,14 @@ const plural=(n,w)=>n+' '+w+(n===1?'':'s');
 const firstUrl=s=>{const m=str(s).match(/\]\((https?:\/\/[^)\s]+)\)/);if(m)return m[1];return urlOK(str(s).trim())?str(s).trim():''};
 
 let S=null,canSave=true,rawRecovery='',flash='',lastClaim='',deferredInstall=null;
-const ui={acTopic:'',acMin:70,view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',ltopic:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
-const UIK=['acTopic','acMin','cat','sort','fit','st','add','lv','hide','gws','theme','lsort','ltopic'];
+const ui={adaptive:true,analyticsMonth:'',acTopic:'',acMin:70,view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',ltopic:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
+const UIK=['adaptive','analyticsMonth','acTopic','acMin','cat','sort','fit','st','add','lv','hide','gws','theme','lsort','ltopic'];
 
 /* ---------- storage ---------- */
 function seedItems(){return DATA.catalog.map(r=>({name:r[0],cat:r[1],what:r[2],catch:r[3],fit:r[4],when:r[5],status:ST[r[6]]||'To do',link:r[7],added:ADD[r[8]]||'Original',on:r[9]||BASE}))}
 function seedDls(){return DATA.deadlines.map(r=>({date:r[0],start:r[1],end:r[2],when:r[3],what:r[4],todo:r[5],conf:r[6]}))}
 function uid(base,taken){const s=slug(base);let id=s,i=2;while(taken.has(id))id=s+'-'+i++;taken.add(id);return id}
-function blank(){return{v:2,seed:'',items:[],deadlines:[],deleted:{items:[],deadlines:[]},dismissed:[],ui:{},lastBackup:'',leadsSeen:'',scoutApplied:'',scoutScoringVersion:0,scoutNew:[],lastVisit:'',focus:{start:'',ids:[]},focusLog:[]}}
+function blank(){return{v:2,seed:'',items:[],deadlines:[],deleted:{items:[],deadlines:[]},dismissed:[],ui:{},lastBackup:'',leadsSeen:'',scoutApplied:'',scoutScoringVersion:0,scoutNew:[],lastVisit:'',focus:{start:'',ids:[]},focusLog:[],analyticsSince:TODAY,analyticsActivity:[],analyticsFeedback:[]}}
 function fresh(){S=blank();mergeItems(seedItems());mergeDls(seedDls());S.seed=DATA.version}
 function mergeItems(list){
   let add=0,upd=0;const ids=[];const by=new Map(S.items.map(x=>[norm(x.name),x])),del=new Set(S.deleted.items),taken=new Set(S.items.map(x=>x.id));
@@ -537,7 +540,7 @@ function valid(s){
   return !!(s&&typeof s==='object'&&!Array.isArray(s)&&records(s.items,'name')&&records(s.deadlines,'what')&&
     (deleted==null||(typeof deleted==='object'&&!Array.isArray(deleted)&&['items','deadlines'].every(k=>deleted[k]===undefined||(Array.isArray(deleted[k])&&deleted[k].every(x=>typeof x==='string'))))));
 }
-function adopt(s){const b=blank();S=Object.assign(b,s);S.deleted=Object.assign({items:[],deadlines:[]},s.deleted||{});
+function adopt(s){const b=blank();S=Object.assign(b,s);S.analyticsSince=analyticsDate(S.analyticsSince)?S.analyticsSince:TODAY;S.analyticsActivity=safeActivity(S.analyticsActivity);S.analyticsFeedback=safeFeedback(S.analyticsFeedback);S.deleted=Object.assign({items:[],deadlines:[]},s.deleted||{});
   for(const k of['dismissed','scoutNew','focusLog'])if(!Array.isArray(S[k]))S[k]=[];if(!S.focus||typeof S.focus!=='object'||!Array.isArray(S.focus.ids))S.focus={start:'',ids:[]};if(!S.ui||typeof S.ui!=='object')S.ui={};
   const ti=new Set(),td=new Set();
   S.items=S.items.filter(x=>x&&str(x.name)).map(x=>Object.assign({cat:'Other',what:'',catch:'',fit:'U',when:'',link:'',added:'Imported',on:BASE,status:'To do',note:'',edited:false,custom:false},x));
@@ -646,11 +649,78 @@ function renderVerified(data){
   return `<section class="tc verified-panel"><h3>Verified and open</h3>${cards?'<ul class="verified-list">'+cards+'</ul>':'<p>No open offers to show.</p>'}${watching?'<h4>Watch for opening</h4><ul>'+watching+'</ul>':''}</section>`;
 }
 function actionStage(x){return x.status==='Claimed'?'Completed / claimed':x.status==='To do'?'Saved':x.status==='Skip'?'Skip':(['Applied','Registered'].includes(x.actionStage)?x.actionStage:'In progress')}
+/* ANALYTICS START */
+function analyticsDate(s){return typeof s==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s}
+function safeSaving(v){return typeof v==='number'&&Number.isFinite(v)&&v>=0&&v<=1e9?Math.round(v*100)/100:null}
+function skillNames(v){const seen=new Set();return String(v||'').split(/[,،;]/).map(x=>x.trim().slice(0,60)).filter(x=>{const k=x.toLowerCase();if(!k||seen.has(k))return false;seen.add(k);return true}).slice(0,12)}
+function safeActivity(list){
+ return (Array.isArray(list)?list:[]).filter(x=>x&&analyticsDate(x.day)&&typeof x.id==='string'&&x.id.length<=400&&['saved','applied','registered','completed','dismissed'].includes(x.kind)).slice(-3000).map(x=>({day:x.day,id:x.id,kind:x.kind}));
+}
+function safeFeedback(list){
+ return (Array.isArray(list)?list:[]).filter(x=>x&&typeof x.id==='string'&&x.id.length<=400&&typeof x.topic==='string'&&typeof x.sourceId==='string').slice(-3000).map(x=>({id:x.id,topic:x.topic.slice(0,40),sourceId:x.sourceId.slice(0,300)}));
+}
+function signalProfile(items,feedback,topicFor){
+ const topics=new Map(),sources=new Map(),seen=new Set();
+ const add=(map,k,w)=>{if(!k)return;const s=map.get(k)||{weight:0,count:0};s.weight+=w;s.count++;map.set(k,s)};
+ for(const x of items||[]){
+  if(!x||!x.id||(!analyticsDate(x.actionChangedOn)&&!['You','From leads'].includes(x.added)))continue;
+  const w=x.status==='Claimed'?3:x.status==='In progress'?2:x.status==='Skip'?-2:['You','From leads'].includes(x.added)?1:0;
+  if(!w)continue;
+  const key=x.originLeadId||x.id;if(seen.has(key))continue;seen.add(key);
+  add(topics,x.originTopic||topicFor(x),w);add(sources,x.originSourceId,w);
+ }
+ for(const x of safeFeedback(feedback)){
+  if(seen.has(x.id))continue;seen.add(x.id);add(topics,x.topic,-1);add(sources,x.sourceId,-1);
+ }
+ return {topics,sources};
+}
+function preferenceDelta(profile,topic,source){
+ const part=(s,cap)=>s?Math.max(-cap,Math.min(cap,Math.round(cap*s.weight/(s.count+5)))):0;
+ return part(profile.topics.get(topic),7)+part(profile.sources.get(source),3);
+}
+function adjustedRank(base,delta){return Math.max(0,Math.min(100,(Number(base)||0)+(Number(delta)||0)))}
+function analyticsSnapshot(items,activity,retained,month){
+ const all=Array.isArray(items)?items:[],completed=all.filter(x=>x.status==='Claimed'),saving=completed.map(x=>safeSaving(x.savingEGP)).filter(x=>x!==null);
+ const skills=new Map();
+ for(const x of completed)for(const s of skillNames(x.skills)){const k=s.toLowerCase(),old=skills.get(k)||{name:s,count:0};old.count++;skills.set(k,old)}
+ const events=safeActivity(activity).filter(x=>x.day.startsWith(month+'-'));
+ const count=k=>new Set(events.filter(x=>x.kind===k).map(x=>x.id)).size;
+ return {saved:all.length,claimed:completed.length,inProgress:all.filter(x=>x.status==='In progress').length,
+  savingEGP:Math.round(saving.reduce((a,b)=>a+b,0)*100)/100,valued:saving.length,
+  skills:[...skills.values()].sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name)),
+  monthly:{saved:count('saved'),applied:count('applied'),registered:count('registered'),completed:count('completed'),dismissed:count('dismissed'),retained:new Set((retained||[]).filter(x=>analyticsDate(x.firstSeen)&&x.firstSeen.startsWith(month+'-')&&x.id).map(x=>x.id)).size}};
+}
+function sourceAnalytics(history,items){
+ const sources=new Map(),get=id=>{if(!sources.has(id))sources.set(id,{id,runs:0,ok:0,added:0,saved:0,claimed:0});return sources.get(id)};
+ for(const h of (Array.isArray(history)?history:[]).slice(-14)){
+  const seen=new Set();
+  for(const s of Array.isArray(h?.sources)?h.sources:[]){const id=s.id||s.name;if(!id||seen.has(id))continue;seen.add(id);const a=get(id);a.runs++;if(s.ok)a.ok++;if(Number.isFinite(s.added)&&s.added>=0)a.added+=s.added}
+ }
+ for(const x of items||[])if(x.originSourceId){const a=get(x.originSourceId);a.saved++;if(x.status==='Claimed')a.claimed++}
+ return [...sources.values()].sort((a,b)=>b.claimed-a.claimed||b.saved-a.saved||b.added-a.added||b.ok-a.ok||String(a.id).localeCompare(String(b.id)));
+}
+/* ANALYTICS END */
+function recordActivity(kind,id){if(!id||!kind)return null;const e={day:TODAY,id:String(id).slice(0,400),kind};if(S.analyticsActivity.some(x=>x.day===e.day&&x.id===e.id&&x.kind===e.kind))return null;S.analyticsActivity.push(e);S.analyticsActivity=S.analyticsActivity.slice(-3000);return e}
+function undoActivity(e){if(e)S.analyticsActivity=S.analyticsActivity.filter(x=>x.day!==e.day||x.id!==e.id||x.kind!==e.kind)}
+function itemTopic(x){return topicOf({...x,category:x.cat})}
+function analyticsProfile(){return signalProfile(S.items,S.analyticsFeedback,itemTopic)}
+function leadRank(l){return adjustedRank(l.match?.score,l.adaptiveDelta)}
+function rememberDismissal(l){if(!l)return null;S.analyticsFeedback=S.analyticsFeedback.filter(x=>x.id!==l.id);S.analyticsFeedback.push({id:String(l.id).slice(0,400),topic:topicOf(l),sourceId:String(l.sourceId||l.source||'').slice(0,300)});S.analyticsFeedback=S.analyticsFeedback.slice(-3000);return recordActivity('dismissed',l.id)}
+function forgetDismissal(id){S.analyticsFeedback=S.analyticsFeedback.filter(x=>x.id!==id)}
+function renderAnalytics(){
+ const month=/^\d{4}-\d{2}$/.test(ui.analyticsMonth)?ui.analyticsMonth:TODAY.slice(0,7);
+ const snap=analyticsSnapshot(S.items,S.analyticsActivity,leads.data?.leads||[],month),profile=analyticsProfile(),sources=sourceAnalytics(leads.data?.sourceHistory,S.items);
+ const money=new Intl.NumberFormat('en-EG',{style:'currency',currency:'EGP',maximumFractionDigits:2}).format(snap.savingEGP);
+ const stat=(name,value)=>`<div><b>${esc(value)}</b><span>${esc(name)}</span></div>`;
+ const topicRows=Object.entries(TOPIC_LABELS).map(([k,label])=>({label,delta:preferenceDelta(profile,k,''),n:profile.topics.get(k)?.count||0})).filter(x=>x.n).sort((a,b)=>b.delta-a.delta||b.n-a.n);
+ const sourceRows=sources.slice(0,10).map(s=>`<li><b dir="auto">${esc(s.id)}</b><br>${s.runs?`${s.ok}/${s.runs} responding runs · ${s.added} collected`:'No measured run history'} · ${s.saved} saved here · ${s.claimed} claimed here</li>`).join('');
+ return `<section id="analytics-dashboard" class="panel" style="margin-bottom:16px"><h2>Analytics &amp; adaptive intelligence</h2><p>Private device statistics. Activity history begins ${esc(S.analyticsSince||TODAY)}; current catalog counts include older records.</p><div class="big">${stat('Catalog items',snap.saved)}${stat('Claimed',snap.claimed)}${stat('In progress',snap.inProgress)}${stat('Estimated savings',snap.valued?money:'Not recorded')}</div><p>${snap.valued} claimed items have a manually entered savings estimate. No value is assumed for other items.</p><div class="tgrid"><section class="tc"><h3>Monthly activity</h3><label class="fld">Month<input type="month" id="analytics-month" value="${esc(month)}" max="${esc(TODAY.slice(0,7))}"></label><div class="big">${stat('Saved',snap.monthly.saved)}${stat('Applied',snap.monthly.applied)}${stat('Registered',snap.monthly.registered)}${stat('Completed',snap.monthly.completed)}${stat('Dismissed',snap.monthly.dismissed)}${stat('Retained leads',snap.monthly.retained)}</div><p>Counts distinct recorded actions, not all historical discoveries. Retained leads are the current feed snapshot.</p></section><section class="tc"><h3>Skills from claimed items</h3>${snap.skills.length?`<ul>${snap.skills.map(s=>`<li>${esc(s.name)} (${s.count})</li>`).join('')}</ul>`:'<p>Add skills in freebie details and mark the item claimed to track them here.</p>'}</section><section class="tc"><h3>Adaptive ranking</h3><label><input type="checkbox" id="adaptive-on"${ui.adaptive?' checked':''}> Learn from my actions</label><p>Adjusts ordering by at most ±10 points, never verification, automatic saves, or the original match score.</p>${topicRows.length?`<ul>${topicRows.map(x=>`<li>${esc(x.label)}: ${x.delta>0?'+':''}${x.delta} topic ranking points · ${x.n} signals</li>`).join('')}</ul>`:'<p>Not enough recorded preferences yet. Save, use, or dismiss leads to personalize ordering.</p>'}</section><section class="tc"><h3>Source performance</h3>${sourceRows?`<ul>${sourceRows}</ul><p>Latest available 14 runs; local saves and claims are not a conversion rate. Top 10 sources by outcomes and contributions; all source status is shown below.</p>`:'<p>No source run history yet.</p>'}</section></div></section>`;
+}
 function renderActionCenter(){
   const allows=x=>!ui.acTopic||topicOf({...x,category:x.category||x.cat})===ui.acTopic;
   const min=Math.max(70,Math.min(100,Number(ui.acMin)||70));
   const top=S.items.filter(x=>allows(x)&&x.fit==='T'&&x.status==='To do'&&x.autoTopScore>=Math.max(90,min)&&autoTopCurrent(x)).sort((a,b)=>b.autoTopScore-a.autoTopScore||String(b.autoTopCheckedOn||'').localeCompare(String(a.autoTopCheckedOn||'')));
-  const review=leadList().filter(l=>allows(l)&&!l.gone&&l.match?.tier==='priority'&&l.match.score>=min).sort((a,b)=>b.match.score-a.match.score);
+  const review=leadList().filter(l=>allows(l)&&!l.gone&&l.match?.tier==='priority'&&l.match.score>=min).sort((a,b)=>leadRank(b)-leadRank(a)||b.match.score-a.match.score);
   const active=S.items.filter(x=>allows(x)&&x.status==='In progress');
   const due=weekList().filter(x=>x.conf==='Confirmed'&&days(TODAY,dueKey(x))<=7);
   const recent=x=>isDate(x.actionChangedOn)&&days(x.actionChangedOn,TODAY)>=0&&days(x.actionChangedOn,TODAY)<7;
@@ -658,7 +728,7 @@ function renderActionCenter(){
   const passed=dls.filter(x=>x.conf==='Confirmed'&&x.state==='Passed'&&isDate(x.end||x.date)&&days(x.end||x.date,TODAY)<=7&&days(x.end||x.date,TODAY)>=0).length;
   const section=(title,list,rows,link='')=>`<section class="tc"><h3>${title} <span class="muted">${list.length}</span>${link}</h3>${list.length?`<ul class="mini">${list.slice(0,4).map(rows).join('')}</ul>`:'<p>Nothing to action.</p>'}</section>`;
   const item=x=>miniItem(x,` · ${esc(actionStage(x))}${firstUrl(x.link)?` · <a href="${esc(firstUrl(x.link))}" target="_blank" rel="noopener">Open ↗</a>`:''}`);
-  return `<section id="action-center" class="panel"><h2>Action Center</h2><div class="controls"><label>Topic <select id="ac-topic"><option value="">All topics</option>${Object.entries(TOPIC_LABELS).map(([k,label])=>`<option value="${esc(k)}"${ui.acTopic===k?' selected':''}>${esc(label)}</option>`).join('')}</select></label><label>Minimum match <select id="ac-min">${[70,80,90,95,100].map(n=>`<option value="${n}"${min===n?' selected':''}>${n}+</option>`).join('')}</select></label></div><p class="muted">These preferences are private to this device. Confirmed deadlines are always shown. Telegram digest preferences are managed separately in the repository.</p><div class="tgrid">${section('Verified auto Top Picks',top,item)}${section('Confirmed deadlines',due,x=>`<li><div><b dir="auto">${esc(x.what)}</b><span>${esc(rel(x))}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`,' <a href="#deadlines">All</a>')}${section('Priority review',review,l=>`<li><div><b dir="auto">${esc(l.title)}</b><span>${l.match.score}/100 · Review required</span></div><button type="button" class="btn o s" data-lsave="${esc(l.id)}">Save</button></li>`,' <a href="#leads">All</a>')}${section('In progress',active,item)}</div><p><b>Last 7 days:</b> ${completed} completed / claimed here · ${passed} confirmed deadline dates passed (not necessarily missed).</p></section>`;
+  return `<section id="action-center" class="panel"><h2>Action Center</h2><p><a href="#more">Analytics &amp; monthly progress ↗</a></p><div class="controls"><label>Topic <select id="ac-topic"><option value="">All topics</option>${Object.entries(TOPIC_LABELS).map(([k,label])=>`<option value="${esc(k)}"${ui.acTopic===k?' selected':''}>${esc(label)}</option>`).join('')}</select></label><label>Minimum match <select id="ac-min">${[70,80,90,95,100].map(n=>`<option value="${n}"${min===n?' selected':''}>${n}+</option>`).join('')}</select></label></div><p class="muted">These preferences are private to this device. Confirmed deadlines are always shown. Telegram digest preferences are managed separately in the repository.</p><div class="tgrid">${section('Verified auto Top Picks',top,item)}${section('Confirmed deadlines',due,x=>`<li><div><b dir="auto">${esc(x.what)}</b><span>${esc(rel(x))}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`,' <a href="#deadlines">All</a>')}${section('Priority review',review,l=>`<li><div><b dir="auto">${esc(l.title)}</b><span>${l.match.score}/100 · Review required</span></div><button type="button" class="btn o s" data-lsave="${esc(l.id)}">Save</button></li>`,' <a href="#leads">All</a>')}${section('In progress',active,item)}</div><p><b>Last 7 days:</b> ${completed} completed / claimed here · ${passed} confirmed deadline dates passed (not necessarily missed).</p></section>`;
 }
 function renderToday(){
   const it=S.items,top=it.filter(x=>x.fit==='T'&&x.status!=='Skip'),done=top.filter(x=>x.status==='Claimed').length;
@@ -762,7 +832,7 @@ function renderAch(){const L=achList(),withP=L.filter(x=>x.proof&&(x.proof.url||
   $('#ach-list').innerHTML=L.map(x=>{const p=x.proof||{};return`<li><div><b dir="auto">${esc(p.note||x.name)}</b><span>${p.date?esc(monY(p.date)):'No date'}${p.url?` · <a href="${esc(p.url)}" target="_blank" rel="noopener">certificate ↗</a>`:''}</span></div><button type="button" class="btn o s" data-proof="${esc(x.id)}">${p.url||p.note?'Edit':'Add details'}</button></li>`}).join('');
   $('#ach-copy').disabled=$('#ach-csv').disabled=!L.length}
 function renderMore(){
-  applyTheme();renderAch();
+  applyTheme();renderAch();$('#analytics-host').innerHTML=renderAnalytics();
   $('#seedv').textContent=fmtY(DATA.version);
   $('#bk-recover').hidden=!rawRecovery;
   $('#lastbk').textContent=S.lastBackup?`Last backup: ${fmtY(S.lastBackup)}.`:'You haven\'t exported a backup yet.';
@@ -795,15 +865,15 @@ function route(){let h=location.hash.slice(1);h=ALIAS[h]||h;const prev=ui.view;u
   renderView();renderBadges();if(prev!==ui.view)window.scrollTo(0,0)}
 
 /* ---------- status + editing ---------- */
-function setStatus(id,s){const x=S.items.find(i=>i.id===id),stage=['Applied','Registered'].includes(s)?s:null;if(stage)s='In progress';if(!x||!STS.includes(s)||(x.status===s&&(x.actionStage||null)===stage))return;const old=x.status,oldStage=x.actionStage,oldDate=x.actionChangedOn;if(s==='Claimed')lastClaim=id;x.status=s;if(stage)x.actionStage=stage;else delete x.actionStage;x.actionChangedOn=TODAY;save();renderFigs();renderView();renderBadges();
-  if(s==='Claimed'){if(isLearn(x)&&!x.proof){openProof(x,old);proofActionOld={stage:oldStage,date:oldDate}}else toast(`Claimed: ${x.name}`,()=>{x.status=old;x.actionStage=oldStage;x.actionChangedOn=oldDate;save();renderAll()})}}
+function setStatus(id,s){const x=S.items.find(i=>i.id===id),stage=['Applied','Registered'].includes(s)?s:null;if(stage)s='In progress';if(!x||!STS.includes(s)||(x.status===s&&(x.actionStage||null)===stage))return;const old=x.status,oldStage=x.actionStage,oldDate=x.actionChangedOn;const ev=recordActivity(s==='Claimed'?'completed':stage==='Applied'?'applied':stage==='Registered'?'registered':'',id);if(s==='Claimed')lastClaim=id;x.status=s;if(stage)x.actionStage=stage;else delete x.actionStage;x.actionChangedOn=TODAY;save();renderFigs();renderView();renderBadges();
+  if(s==='Claimed'){if(isLearn(x)&&!x.proof){openProof(x,old);proofActionOld={stage:oldStage,date:oldDate,event:ev}}else toast(`Claimed: ${x.name}`,()=>{x.status=old;x.actionStage=oldStage;x.actionChangedOn=oldDate;undoActivity(ev);save();renderAll()})}}
 let edCtx=null;
 function openItem(id,preset){
   const f=$('#fi'),x=id?S.items.find(i=>i.id===id):null;edCtx={id:x?x.id:null,lead:preset&&preset.lead||null,link0:''};
   const v=x||Object.assign({name:'',cat:'',fit:'U',what:'',catch:'',when:'',link:'',note:''},preset||{});
   $('#di-title').textContent=x?'Freebie details':'Add a freebie';
   f.name.value=v.name||'';f.cat.value=v.cat||'';f.fit.value=FIT[v.fit]?v.fit:'U';f.what.value=v.what||'';f.catch.value=v.catch&&v.catch!=='—'?v.catch:'';f.when.value=v.when&&v.when!=='—'?v.when:'';
-  const u=firstUrl(v.link);edCtx.link0=u||(str(v.link)==='—'?'':str(v.link));f.link.value=edCtx.link0;f.note.value=v.note||'';
+  const u=firstUrl(v.link);edCtx.link0=u||(str(v.link)==='—'?'':str(v.link));f.link.value=edCtx.link0;f.note.value=v.note||'';f.savingEGP.value=safeSaving(v.savingEGP)??'';f.skills.value=skillNames(v.skills).join(', ');
   const pr=(x&&x.proof)||{};f.purl.value=pr.url||'';f.pdate.value=pr.date||'';f.pnote.value=pr.note||'';$('#fi-proof').open=!!(x&&(x.proof||x.status==='Claimed'));
   $('#fi-del').hidden=!x;$('#fi-dl').hidden=!x;$('#fi-err').hidden=true;$('#dlg-item').showModal();if(!x)f.name.focus();
 }
@@ -814,13 +884,14 @@ function saveItem(e){
   const lk=f.link.value.trim();
   if(lk&&!urlOK(lk)&&lk!==edCtx.link0){err.textContent='The link should start with https://';err.hidden=false;f.link.focus();return}
   const proof=readProof(f,err);if(proof===undefined){f.purl.focus();return}
-  const vals={name,cat:f.cat.value.trim()||'Other',fit:f.fit.value,what:f.what.value.trim(),catch:f.catch.value.trim(),when:f.when.value.trim(),note:f.note.value.trim()};
+  const rawSaving=f.savingEGP.value.trim(),savingEGP=rawSaving===''?null:safeSaving(Number(rawSaving));if(f.savingEGP.validity.badInput||rawSaving!==''&&savingEGP===null){err.textContent='Enter a valid nonnegative EGP estimate, or leave blank.';err.hidden=false;return}
+  const vals={savingEGP,skills:skillNames(f.skills.value).join(', '),name,cat:f.cat.value.trim()||'Other',fit:f.fit.value,what:f.what.value.trim(),catch:f.catch.value.trim(),when:f.when.value.trim(),note:f.note.value.trim()};
   if(edCtx.id){const x=S.items.find(i=>i.id===edCtx.id);if(!x)return;
     if(lk!==edCtx.link0)vals.link=lk?mdLink(lk):'';
     const ed=IF.some(k=>k in vals&&vals[k]!==x[k])||vals.name!==x.name;
     if(norm(vals.name)!==norm(x.name)&&!x.custom)S.deleted.items.push(norm(x.name));
     Object.assign(x,vals);if(proof)x.proof=proof;else delete x.proof;if(ed)x.edited=true;toast('Saved.')}
-  else{const taken=new Set(S.items.map(i=>i.id));S.items.push(Object.assign(vals,{id:uid(name,taken),link:lk?(urlOK(lk)?mdLink(lk):lk):'',added:edCtx.lead?'From leads':'You',on:TODAY,status:'To do',edited:true,custom:true},proof?{proof}:{}));
+  else{const taken=new Set(S.items.map(i=>i.id)),newId=uid(name,taken),origin=edCtx.lead?leadById(edCtx.lead):null;recordActivity('saved',newId);if(origin){vals.originLeadId=origin.id;vals.originTopic=topicOf(origin);vals.originSourceId=origin.sourceId||origin.source||'';forgetDismissal(origin.id)}S.items.push(Object.assign(vals,{id:newId,link:lk?(urlOK(lk)?mdLink(lk):lk):'',added:edCtx.lead?'From leads':'You',on:TODAY,status:'To do',edited:true,custom:true},proof?{proof}:{}));
     if(edCtx.lead&&!S.dismissed.includes(edCtx.lead))S.dismissed.push(edCtx.lead);toast('Added to your freebies.')}
   save();$('#dlg-item').close();renderAll()}
 function delItem(){const x=S.items.find(i=>i.id===edCtx.id);if(!x)return;const at=S.items.indexOf(x);
@@ -1036,14 +1107,15 @@ function leadList(){
   const names=new Set([...S.items.map(x=>opportunityName(x.name)),...(S.deleted.items||[])]);
   const dis=new Set(S.dismissed);
   const checked=Array.isArray(scout.data?.items)?scout.data.items:[];
+  const profile=analyticsProfile();
   const review=checked.filter(e=>e&&str(e.name)&&urlOK(str(e.link))&&(!trustedEvidence(e,TODAY).verified||officialLinkCheck(e)?.state==='missing')&&!L.some(l=>sameOpportunity(e,l))).map(e=>({id:'scout-review:'+encodeURIComponent(opportunityName(e.name)),title:e.name,link:e.link,summary:e.what||'',source:'Scout (needs verification)',tag:e.category||'Other',date:e.addedOn,firstSeen:e.addedOn,scoutEvidence:e,verification:officialLinkCheck(e)?.state==='missing'?{risk:['Official page returned missing status; recheck manually']}:null}));
   return [...L,...review].filter(l=>l&&str(l.title)&&urlOK(str(l.link))&&!have.has(canonicalOpportunityURL(l.link))&&!names.has(opportunityName(l.title)))
-    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));const v=evidence&&officialLinkCheck(evidence)?.state==='missing'?{...l.verification,risk:[...(l.verification?.risk||[]),'Official page returned missing status; recheck manually']}:l.verification;return Object.assign({},l,{verification:v,topic:topicOf(l),gone:dis.has(l.id),match:evidence?scoreOpportunity({...evidence,verification:v},evidence,TODAY):scoreOpportunity({...l,verification:v},null,TODAY)})});
+    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));const v=evidence&&officialLinkCheck(evidence)?.state==='missing'?{...l.verification,risk:[...(l.verification?.risk||[]),'Official page returned missing status; recheck manually']}:l.verification;return Object.assign({},l,{verification:v,topic:topicOf(l),adaptiveDelta:ui.adaptive&&!['caution','reported-past','ambiguous'].includes(verificationState(v,TODAY))?preferenceDelta(profile,topicOf(l),l.sourceId||l.source||''):0,gone:dis.has(l.id),match:evidence?scoreOpportunity({...evidence,verification:v},evidence,TODAY):scoreOpportunity({...l,verification:v},null,TODAY)})});
 }
 function visibleLeads(all){
   const q=norm(ui.lq);
   return all.filter(l=>(ui.lshow?l.gone:!l.gone)&&(!ui.lpriority||l.match?.tier==='priority')&&(!ui.ltopic||topicOf(l)===ui.ltopic)&&(!ui.ltag||(l.tag||'Other')===ui.ltag)&&(!q||norm(l.title+' '+(l.summary||'')+' '+(l.source||'')).includes(q)))
-    .sort(ui.lsort==='best'?(a,b)=>(b.match?.score||0)-(a.match?.score||0)||cmp(str(b.firstSeen),str(a.firstSeen)):(a,b)=>cmp(str(b.foundAt||b.firstSeen),str(a.foundAt||a.firstSeen))||cmp(str(b.date),str(a.date)));
+    .sort(ui.lsort==='best'?(a,b)=>leadRank(b)-leadRank(a)||(b.match?.score||0)-(a.match?.score||0)||cmp(str(b.firstSeen),str(a.firstSeen)):(a,b)=>cmp(str(b.foundAt||b.firstSeen),str(a.foundAt||a.firstSeen))||cmp(str(b.date),str(a.date)));
 }
 const newSince=(l,since)=>!since||str(l.foundAt||l.firstSeen)>since;
 const isNewLead=l=>newSince(l,str(S.leadsSeen));
@@ -1065,7 +1137,7 @@ function renderLeads(){const el=$('#leads');
   $('#lq').addEventListener('input',e=>{ui.lq=e.target.value;$('#leadlist').innerHTML=leadRows(visibleLeads(all),isNew)});
   $('#lsort').addEventListener('change',e=>{ui.lsort=e.target.value;saveUI();renderLeads()});
   $('#ltopic').addEventListener('change',e=>{ui.ltopic=e.target.value;ui.ltag='';saveUI();renderLeads()})}
-function leadRows(vis,isNew){return vis.length?vis.map(l=>`<article class="ld"><div><h4 dir="auto">${esc(l.title)}</h4><div class="meta"><span class="pill">${esc(l.match?.score||0)}/100 match</span>${l.match?.tier==='priority'?'<span class="pill p-new">Priority review</span>':l.match?.tier==='low'?'<span>Low priority</span>':''}<span>${l.match?.verified&&!['caution','reported-past','ambiguous'].includes(verificationState(l.verification,TODAY))?'Scout checked':esc(verificationLabel(l.verification,TODAY))}</span></div><p>${esc((l.match?.reasons||[]).join(" · "))}</p>${l.verification?.deadline?.date?`<p>Reported deadline: ${esc(fmtY(l.verification.deadline.date))}. Confirm before relying on it.</p>`:''}${l.verification?.risk?.length?`<p>${esc(l.verification.risk.join('; '))}</p>`:''}${l.summary?`<p dir="auto">${esc(l.summary)}</p>`:''}<div class="meta">${isNew(l)&&!l.gone?'<span class="pill p-new">New</span>':''}<span class="pill">${esc(l.tag||'Other')}</span><span>${esc(TOPIC_LABELS[topicOf(l)])}</span><span>${esc(l.source||'')}</span>${isDate(str(l.date).slice(0,10))?`<span>· ${esc(fmtY(str(l.date).slice(0,10)))}</span>`:''}</div></div>
+function leadRows(vis,isNew){return vis.length?vis.map(l=>`<article class="ld"><div><h4 dir="auto">${esc(l.title)}</h4><div class="meta"><span class="pill">${esc(l.match?.score||0)}/100 match</span>${l.adaptiveDelta?`<span class="pill">Ranking ${l.adaptiveDelta>0?'+':''}${l.adaptiveDelta}</span>`:''}${l.match?.tier==='priority'?'<span class="pill p-new">Priority review</span>':l.match?.tier==='low'?'<span>Low priority</span>':''}<span>${l.match?.verified&&!['caution','reported-past','ambiguous'].includes(verificationState(l.verification,TODAY))?'Scout checked':esc(verificationLabel(l.verification,TODAY))}</span></div><p>${esc((l.match?.reasons||[]).join(" · "))}</p>${l.verification?.deadline?.date?`<p>Reported deadline: ${esc(fmtY(l.verification.deadline.date))}. Confirm before relying on it.</p>`:''}${l.verification?.risk?.length?`<p>${esc(l.verification.risk.join('; '))}</p>`:''}${l.summary?`<p dir="auto">${esc(l.summary)}</p>`:''}<div class="meta">${isNew(l)&&!l.gone?'<span class="pill p-new">New</span>':''}<span class="pill">${esc(l.tag||'Other')}</span><span>${esc(TOPIC_LABELS[topicOf(l)])}</span><span>${esc(l.source||'')}</span>${isDate(str(l.date).slice(0,10))?`<span>· ${esc(fmtY(str(l.date).slice(0,10)))}</span>`:''}</div></div>
 <div class="ab"><a class="btn o" href="${esc(l.link)}" target="_blank" rel="noopener">Open ↗</a>${l.gone?`<button type="button" class="btn o" data-lundo="${esc(l.id)}">Bring back</button>`:`<button type="button" class="btn" data-lsave="${esc(l.id)}">Save</button><button type="button" class="btn o" data-ldis="${esc(l.id)}">Dismiss</button>`}</div></article>`).join(''):'<p class="empty">Nothing here.</p>'}
 function leadById(id){return leadList().find(l=>l.id===id)}
 const scout={status:'idle',data:null};
@@ -1143,7 +1215,7 @@ $('#hide').addEventListener('change',e=>{ui.hide=e.target.checked;saveUI();rende
 $('#add-item').addEventListener('click',()=>openItem(null));
 $('#add-dl').addEventListener('click',()=>openDl(null));
 $('#ics-all').addEventListener('click',icsAll);$('#ics-all2').addEventListener('click',icsAll);
-document.addEventListener('change',e=>{const s=e.target.closest('select.sts');if(s)setStatus(s.dataset.sid,s.value);else if(e.target.id==='ac-topic'||e.target.id==='ac-min'){if(e.target.id==='ac-topic')ui.acTopic=Object.hasOwn(TOPIC_LABELS,e.target.value)?e.target.value:'';else ui.acMin=Number(e.target.value);saveUI();renderToday()}});
+document.addEventListener('change',e=>{const s=e.target.closest('select.sts');if(s)setStatus(s.dataset.sid,s.value);else if(e.target.id==='adaptive-on'||e.target.id==='analytics-month'){if(e.target.id==='adaptive-on')ui.adaptive=e.target.checked;else ui.analyticsMonth=e.target.value;saveUI();renderMore()}else if(e.target.id==='ac-topic'||e.target.id==='ac-min'){if(e.target.id==='ac-topic')ui.acTopic=Object.hasOwn(TOPIC_LABELS,e.target.value)?e.target.value:'';else ui.acMin=Number(e.target.value);saveUI();renderToday()}});
 document.querySelector('main').addEventListener('click',e=>{
   const t=e.target;let b;
   if((b=t.closest('#v-freebies .chip'))){ui[b.dataset.k]=b.dataset.v;saveUI();renderControls();renderWall();return}
@@ -1166,8 +1238,8 @@ document.querySelector('main').addEventListener('click',e=>{
   if(t.closest('[data-lpriority]')){ui.lpriority=true;ui.lshow=false;ui.ltag='';ui.lsort='best';saveUI();renderLeads();return}
   if(t.closest('[data-lshow]')){ui.lshow=!ui.lshow;ui.lpriority=false;ui.ltag='';renderLeads();return}
   if((b=t.closest('[data-lsave]'))){const l=leadById(b.dataset.lsave);if(l)openItem(null,{name:l.title,cat:TAGCAT[l.tag]||'Other',what:l.summary||'',link:l.link,when:l.verification?.deadline?.date?'Reported deadline '+l.verification.deadline.date+' (unconfirmed)':'',note:'Estimated match '+(l.match?.score||0)+'/100. '+(l.match?.reasons||[]).join('; ')+'. Found by the leads robot'+(l.source?' via '+l.source:'')+'. Check the details before acting.',lead:l.id});return}
-  if((b=t.closest('[data-ldis]'))){const id=b.dataset.ldis;if(!S.dismissed.includes(id))S.dismissed.push(id);if(S.dismissed.length>3000)S.dismissed=S.dismissed.slice(-3000);save();renderLeads();renderBadges();toast('Dismissed.',()=>{S.dismissed=S.dismissed.filter(x=>x!==id);save();renderLeads();renderBadges()});return}
-  if((b=t.closest('[data-lundo]'))){S.dismissed=S.dismissed.filter(x=>x!==b.dataset.lundo);save();renderLeads();renderBadges();return}
+  if((b=t.closest('[data-ldis]'))){const id=b.dataset.ldis,ev=rememberDismissal(leadById(id));if(!S.dismissed.includes(id))S.dismissed.push(id);if(S.dismissed.length>3000)S.dismissed=S.dismissed.slice(-3000);save();renderLeads();renderBadges();toast('Dismissed.',()=>{S.dismissed=S.dismissed.filter(x=>x!==id);forgetDismissal(id);undoActivity(ev);save();renderLeads();renderBadges()});return}
+  if((b=t.closest('[data-lundo]'))){S.dismissed=S.dismissed.filter(x=>x!==b.dataset.lundo);forgetDismissal(b.dataset.lundo);save();renderLeads();renderBadges();return}
   if((b=t.closest('[data-gws]'))){ui.gws=b.dataset.gws;saveUI();renderGW();return}
   if(t.closest('#gw-go')){fetchGW();return}
   if((b=t.closest('[data-theme-set]'))){ui.theme=b.dataset.themeSet;saveUI();applyTheme();return}
@@ -1177,7 +1249,7 @@ $('#toast-u').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('#toast
 $('#fi').addEventListener('submit',saveItem);
 $('#fp').addEventListener('submit',e=>{e.preventDefault();const x=S.items.find(i=>i.id===proofId);if(!x)return;const p=readProof($('#fp'),$('#fp-err'));if(p===undefined)return;if(p)x.proof=p;save();$('#dlg-proof').close();renderAll();toast(p?'Saved to your achievements.':'Claimed.')});
 $('#fp-skip').addEventListener('click',()=>{$('#dlg-proof').close();toast('Claimed. You can add the certificate later in More → Achievements.')});
-$('#fp-undo').addEventListener('click',()=>{const x=S.items.find(i=>i.id===proofId);$('#dlg-proof').close();if(x&&proofOld){x.status=proofOld;if(proofActionOld){x.actionStage=proofActionOld.stage;x.actionChangedOn=proofActionOld.date}save();renderAll();toast('Claim undone.')}});
+$('#fp-undo').addEventListener('click',()=>{const x=S.items.find(i=>i.id===proofId);$('#dlg-proof').close();if(x&&proofOld){x.status=proofOld;if(proofActionOld){x.actionStage=proofActionOld.stage;x.actionChangedOn=proofActionOld.date;undoActivity(proofActionOld.event)}save();renderAll();toast('Claim undone.')}});
 $('#ach-copy').addEventListener('click',()=>{const t=achText();if(!t)return;const fb=()=>{download('achievements.txt',t,'text/plain');toast('Saved as a text file you can paste from.')};
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>toast('Copied. Paste it into LinkedIn or your CV.'),fb);else fb()});
 $('#ach-csv').addEventListener('click',()=>{const L=achList();if(!L.length)return;const rows=[['Achievement','Freebie','Category','Completed on','Certificate link']];for(const x of L){const p=x.proof||{};rows.push([p.note||x.name,x.name,x.cat,p.date||'',p.url||''])}

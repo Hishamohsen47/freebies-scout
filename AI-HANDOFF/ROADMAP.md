@@ -67,3 +67,8 @@ Added explicit English/Arabic full-year deadline extraction, conflicting date an
 ## Phase 6 — Smart notifications and Action Center
 
 A private Today action queue groups verified auto picks, confirmed deadlines, priority review and tracked work. Application and registration stages map to the existing In progress status; old backups remain compatible. Topic and minimum match preferences are local. Telegram uses the same scoring rules, separate repository-level preferences, confirmed deadline milestone reminders, a weekly discovery summary, and a bounded delivery ledger carried forward by the collector. No personal progress sync.
+
+
+## Phase 7 — Analytics and adaptive intelligence
+
+Private dashboard in More with monthly distinct recorded actions, retained lead counts, manually recorded savings and skill labels, current status counts, source contribution and local outcomes. Local signal profile learns from explicit actions and dismissals; the ranking adjustment is bounded at ±10 and can be disabled. Base confidence and auto-save rules remain unchanged. New metadata is compatible with old backup envelopes. No historical activity is invented and no device analytics are sent to GitHub or Telegram.
