@@ -504,8 +504,8 @@ const plural=(n,w)=>n+' '+w+(n===1?'':'s');
 const firstUrl=s=>{const m=str(s).match(/\]\((https?:\/\/[^)\s]+)\)/);if(m)return m[1];return urlOK(str(s).trim())?str(s).trim():''};
 
 let S=null,canSave=true,rawRecovery='',flash='',lastClaim='',deferredInstall=null;
-const ui={view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',ltopic:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
-const UIK=['cat','sort','fit','st','add','lv','hide','gws','theme','lsort','ltopic'];
+const ui={acTopic:'',acMin:70,view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',ltopic:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
+const UIK=['acTopic','acMin','cat','sort','fit','st','add','lv','hide','gws','theme','lsort','ltopic'];
 
 /* ---------- storage ---------- */
 function seedItems(){return DATA.catalog.map(r=>({name:r[0],cat:r[1],what:r[2],catch:r[3],fit:r[4],when:r[5],status:ST[r[6]]||'To do',link:r[7],added:ADD[r[8]]||'Original',on:r[9]||BASE}))}
@@ -577,7 +577,7 @@ function rel(x){const d=dueKey(x);if(!d||x.state==='Passed')return'';const n=day
   if(x.date&&x.date<TODAY)return`Watch until ${fmt(d)}`;
   return n===0?'Today':n===1?'Tomorrow':`In ${n} days`}
 function weekList(){return dls.filter(x=>{if(x.state==='Passed')return false;const k=dueKey(x);if(!k)return false;const n=days(TODAY,k);return n>=0&&(x.state==='Open now'?n<=14:n<=7)}).sort((a,b)=>cmp(dueKey(a),dueKey(b)))}
-const stSel=x=>`<select class="sts s-${x.status.split(' ')[0]}" data-sid="${esc(x.id)}" aria-label="Status of ${esc(x.name)}">${STS.map(s=>`<option value="${s}"${x.status===s?' selected':''}>${STL[s]}</option>`).join('')}</select>`;
+const stSel=x=>`<select class="sts s-${x.status.split(' ')[0]}" data-sid="${esc(x.id)}" aria-label="Status of ${esc(x.name)}">${['To do','In progress','Applied','Registered','Claimed','Skip'].map(s=>`<option value="${s}"${(x.status==='In progress'&&['Applied','Registered'].includes(x.actionStage)?x.actionStage:x.status)===s?' selected':''}>${({'To do':'Saved','Claimed':'Completed / claimed','In progress':'In progress'})[s]||s}</option>`).join('')}</select>`;
 
 /* ---------- weekly focus (week runs Sunday to Saturday) ---------- */
 const FOCUS_MAX=3;
@@ -606,8 +606,8 @@ const achList=()=>S.items.filter(x=>x.status==='Claimed'&&(x.proof||isLearn(x)))
 const monY=d=>isDate(d)?MON[+d.slice(5,7)-1]+' '+d.slice(0,4):'';
 function achText(){const L=achList();if(!L.length)return'';
   return'Certifications & training\n'+L.map(x=>{const p=x.proof||{};return'• '+(p.note||x.name)+(p.date?' — '+monY(p.date):'')+(p.url?' — '+p.url:'')}).join('\n')}
-let proofId=null,proofOld='';
-function openProof(x,old){proofId=x.id;proofOld=old;const f=$('#fp'),p=x.proof||{};$('#dp-name').textContent=x.name;f.purl.value=p.url||'';f.pdate.value=p.date||TODAY;f.pnote.value=p.note||x.name;$('#fp-err').hidden=true;$('#dlg-proof').showModal()}
+let proofId=null,proofOld='',proofActionOld=null;
+function openProof(x,old){proofId=x.id;proofOld=old;proofActionOld=null;const f=$('#fp'),p=x.proof||{};$('#dp-name').textContent=x.name;f.purl.value=p.url||'';f.pdate.value=p.date||TODAY;f.pnote.value=p.note||x.name;$('#fp-err').hidden=true;$('#dlg-proof').showModal()}
 function readProof(f,errEl){const url=f.purl.value.trim(),date=f.pdate.value||'',note=f.pnote.value.trim();
   if(url&&!urlOK(url)){errEl.textContent='The link should start with https://';errEl.hidden=false;return undefined}
   return url||note||date?{url,date,note}:null}
@@ -645,6 +645,21 @@ function renderVerified(data){
   const watching=watch.map(x=>`<li><a href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.name)}</a> · ${esc(x.note||'')}</li>`).join('');
   return `<section class="tc verified-panel"><h3>Verified and open</h3>${cards?'<ul class="verified-list">'+cards+'</ul>':'<p>No open offers to show.</p>'}${watching?'<h4>Watch for opening</h4><ul>'+watching+'</ul>':''}</section>`;
 }
+function actionStage(x){return x.status==='Claimed'?'Completed / claimed':x.status==='To do'?'Saved':x.status==='Skip'?'Skip':(['Applied','Registered'].includes(x.actionStage)?x.actionStage:'In progress')}
+function renderActionCenter(){
+  const allows=x=>!ui.acTopic||topicOf({...x,category:x.category||x.cat})===ui.acTopic;
+  const min=Math.max(70,Math.min(100,Number(ui.acMin)||70));
+  const top=S.items.filter(x=>allows(x)&&x.fit==='T'&&x.status==='To do'&&x.autoTopScore>=Math.max(90,min)&&autoTopCurrent(x)).sort((a,b)=>b.autoTopScore-a.autoTopScore||String(b.autoTopCheckedOn||'').localeCompare(String(a.autoTopCheckedOn||'')));
+  const review=leadList().filter(l=>allows(l)&&!l.gone&&l.match?.tier==='priority'&&l.match.score>=min).sort((a,b)=>b.match.score-a.match.score);
+  const active=S.items.filter(x=>allows(x)&&x.status==='In progress');
+  const due=weekList().filter(x=>x.conf==='Confirmed'&&days(TODAY,dueKey(x))<=7);
+  const recent=x=>isDate(x.actionChangedOn)&&days(x.actionChangedOn,TODAY)>=0&&days(x.actionChangedOn,TODAY)<7;
+  const completed=S.items.filter(x=>allows(x)&&x.status==='Claimed'&&recent(x)).length;
+  const passed=dls.filter(x=>x.conf==='Confirmed'&&x.state==='Passed'&&isDate(x.end||x.date)&&days(x.end||x.date,TODAY)<=7&&days(x.end||x.date,TODAY)>=0).length;
+  const section=(title,list,rows,link='')=>`<section class="tc"><h3>${title} <span class="muted">${list.length}</span>${link}</h3>${list.length?`<ul class="mini">${list.slice(0,4).map(rows).join('')}</ul>`:'<p>Nothing to action.</p>'}</section>`;
+  const item=x=>miniItem(x,` · ${esc(actionStage(x))}${firstUrl(x.link)?` · <a href="${esc(firstUrl(x.link))}" target="_blank" rel="noopener">Open ↗</a>`:''}`);
+  return `<section id="action-center" class="panel"><h2>Action Center</h2><div class="controls"><label>Topic <select id="ac-topic"><option value="">All topics</option>${Object.entries(TOPIC_LABELS).map(([k,label])=>`<option value="${esc(k)}"${ui.acTopic===k?' selected':''}>${esc(label)}</option>`).join('')}</select></label><label>Minimum match <select id="ac-min">${[70,80,90,95,100].map(n=>`<option value="${n}"${min===n?' selected':''}>${n}+</option>`).join('')}</select></label></div><p class="muted">These preferences are private to this device. Confirmed deadlines are always shown. Telegram digest preferences are managed separately in the repository.</p><div class="tgrid">${section('Verified auto Top Picks',top,item)}${section('Confirmed deadlines',due,x=>`<li><div><b dir="auto">${esc(x.what)}</b><span>${esc(rel(x))}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`,' <a href="#deadlines">All</a>')}${section('Priority review',review,l=>`<li><div><b dir="auto">${esc(l.title)}</b><span>${l.match.score}/100 · Review required</span></div><button type="button" class="btn o s" data-lsave="${esc(l.id)}">Save</button></li>`,' <a href="#leads">All</a>')}${section('In progress',active,item)}</div><p><b>Last 7 days:</b> ${completed} completed / claimed here · ${passed} confirmed deadline dates passed (not necessarily missed).</p></section>`;
+}
 function renderToday(){
   const it=S.items,top=it.filter(x=>x.fit==='T'&&x.status!=='Skip'),done=top.filter(x=>x.status==='Claimed').length;
   const doing=it.filter(x=>x.status==='In progress');
@@ -666,7 +681,7 @@ function renderToday(){
   fh+=`</section>`;
   const touched=it.some(x=>x.status!=='To do'||x.note||x.custom),bkDays=S.lastBackup?days(S.lastBackup,TODAY):999;
   const bk=touched&&bkDays>=30?`<div class="bar" style="background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 14px"><p>${S.lastBackup?`Your last backup was ${bkDays} days ago.`:'You haven\'t backed up your progress yet.'} It lives only in this browser.</p><button type="button" class="btn s" data-backup>Back up now</button></div>`:'';
-  let h=renderVerified(scout.data)+bk+`<p class="hello">${greet()}</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
+  let h=renderActionCenter()+renderVerified(scout.data)+bk+`<p class="hello">${greet()}</p><p>${WDL[d.getDay()]} ${dnum(TODAY)} ${MONL[d.getMonth()]}${prevVisit?` · last opened ${esc(ago(prevVisit))}`:''}</p><div class="tgrid">`+fh;
   h+=`<section class="tc"><h3>Coming up <a href="#deadlines">All deadlines</a></h3>${wk.length?`<ul class="mini">${wk.slice(0,6).map(x=>`<li><div><b dir="auto">${esc(x.what)}</b><span><span class="r">${esc(x.conf==='Expected'?'Estimated · '+rel(x):rel(x))}</span>${x.todo?' · '+esc(x.todo):''}</span></div><button type="button" class="btn o s" data-ics="${esc(x.id)}">Calendar</button></li>`).join('')}</ul>`:'<p>Nothing due in the next 7 days.</p>'}</section>`;
   h+=`<section class="tc"><h3>Your progress</h3><div class="big"><div><b>${it.filter(x=>x.status==='Claimed').length}</b><span>claimed</span></div><div><b>${doing.length}</b><span>in progress</span></div><div><b>${done}/${top.length}</b><span>top picks done</span></div></div><div class="meter" role="img" aria-label="${done} of ${top.length} top picks claimed"><i style="width:${top.length?Math.max(2,Math.round(done/top.length*100)):0}%"></i></div><p>${achList().length?`<a href="#more" data-goto-ach>${plural(achList().length,'achievement')} ready for your CV</a>`:'Mark something Claimed and it gets its stamp.'}</p></section>`;
   h+=`<section class="tc"><h3>Keep going <a href="#freebies" data-goto-st="In progress">See all</a></h3>${doing.length?`<ul class="mini">${doing.slice(0,6).map(x=>miniItem(x)).join('')}</ul>`:'<p>Nothing in progress. Set one of the picks below to Doing.</p>'}</section>`;
@@ -780,8 +795,8 @@ function route(){let h=location.hash.slice(1);h=ALIAS[h]||h;const prev=ui.view;u
   renderView();renderBadges();if(prev!==ui.view)window.scrollTo(0,0)}
 
 /* ---------- status + editing ---------- */
-function setStatus(id,s){const x=S.items.find(i=>i.id===id);if(!x||!STS.includes(s)||x.status===s)return;const old=x.status;if(s==='Claimed')lastClaim=id;x.status=s;save();renderFigs();renderView();renderBadges();
-  if(s==='Claimed'){if(isLearn(x)&&!x.proof)openProof(x,old);else toast(`Claimed: ${x.name}`,()=>{x.status=old;save();renderAll()})}}
+function setStatus(id,s){const x=S.items.find(i=>i.id===id),stage=['Applied','Registered'].includes(s)?s:null;if(stage)s='In progress';if(!x||!STS.includes(s)||(x.status===s&&(x.actionStage||null)===stage))return;const old=x.status,oldStage=x.actionStage,oldDate=x.actionChangedOn;if(s==='Claimed')lastClaim=id;x.status=s;if(stage)x.actionStage=stage;else delete x.actionStage;x.actionChangedOn=TODAY;save();renderFigs();renderView();renderBadges();
+  if(s==='Claimed'){if(isLearn(x)&&!x.proof){openProof(x,old);proofActionOld={stage:oldStage,date:oldDate}}else toast(`Claimed: ${x.name}`,()=>{x.status=old;x.actionStage=oldStage;x.actionChangedOn=oldDate;save();renderAll()})}}
 let edCtx=null;
 function openItem(id,preset){
   const f=$('#fi'),x=id?S.items.find(i=>i.id===id):null;edCtx={id:x?x.id:null,lead:preset&&preset.lead||null,link0:''};
@@ -1128,7 +1143,7 @@ $('#hide').addEventListener('change',e=>{ui.hide=e.target.checked;saveUI();rende
 $('#add-item').addEventListener('click',()=>openItem(null));
 $('#add-dl').addEventListener('click',()=>openDl(null));
 $('#ics-all').addEventListener('click',icsAll);$('#ics-all2').addEventListener('click',icsAll);
-document.addEventListener('change',e=>{const s=e.target.closest('select.sts');if(s)setStatus(s.dataset.sid,s.value)});
+document.addEventListener('change',e=>{const s=e.target.closest('select.sts');if(s)setStatus(s.dataset.sid,s.value);else if(e.target.id==='ac-topic'||e.target.id==='ac-min'){if(e.target.id==='ac-topic')ui.acTopic=Object.hasOwn(TOPIC_LABELS,e.target.value)?e.target.value:'';else ui.acMin=Number(e.target.value);saveUI();renderToday()}});
 document.querySelector('main').addEventListener('click',e=>{
   const t=e.target;let b;
   if((b=t.closest('#v-freebies .chip'))){ui[b.dataset.k]=b.dataset.v;saveUI();renderControls();renderWall();return}
@@ -1162,7 +1177,7 @@ $('#toast-u').addEventListener('click',()=>{const f=undoFn;undoFn=null;$('#toast
 $('#fi').addEventListener('submit',saveItem);
 $('#fp').addEventListener('submit',e=>{e.preventDefault();const x=S.items.find(i=>i.id===proofId);if(!x)return;const p=readProof($('#fp'),$('#fp-err'));if(p===undefined)return;if(p)x.proof=p;save();$('#dlg-proof').close();renderAll();toast(p?'Saved to your achievements.':'Claimed.')});
 $('#fp-skip').addEventListener('click',()=>{$('#dlg-proof').close();toast('Claimed. You can add the certificate later in More → Achievements.')});
-$('#fp-undo').addEventListener('click',()=>{const x=S.items.find(i=>i.id===proofId);$('#dlg-proof').close();if(x&&proofOld){x.status=proofOld;save();renderAll();toast('Claim undone.')}});
+$('#fp-undo').addEventListener('click',()=>{const x=S.items.find(i=>i.id===proofId);$('#dlg-proof').close();if(x&&proofOld){x.status=proofOld;if(proofActionOld){x.actionStage=proofActionOld.stage;x.actionChangedOn=proofActionOld.date}save();renderAll();toast('Claim undone.')}});
 $('#ach-copy').addEventListener('click',()=>{const t=achText();if(!t)return;const fb=()=>{download('achievements.txt',t,'text/plain');toast('Saved as a text file you can paste from.')};
   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(t).then(()=>toast('Copied. Paste it into LinkedIn or your CV.'),fb);else fb()});
 $('#ach-csv').addEventListener('click',()=>{const L=achList();if(!L.length)return;const rows=[['Achievement','Freebie','Category','Completed on','Certificate link']];for(const x of L){const p=x.proof||{};rows.push([p.note||x.name,x.name,x.cat,p.date||'',p.url||''])}

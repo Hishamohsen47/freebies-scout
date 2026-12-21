@@ -1,0 +1,8 @@
+{
+  "frequency": "daily",
+  "minimumScore": 70,
+  "topics": [],
+  "deadlineReminders": true,
+  "weeklySummary": true,
+  "games": true
+}

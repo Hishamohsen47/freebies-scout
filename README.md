@@ -98,3 +98,9 @@ The robot extracts explicit full-year closing dates from English and Arabic feed
 ## Maintaining the project
 
 Start with [AI-HANDOFF](AI-HANDOFF/README.md). Run `node --test` with Node.js 24. The **Checks** workflow runs the same tests on pull requests and pushes to main.
+
+## Smart notifications and Action Center
+
+Today includes a private Action Center. Saved, Applied, Registered, In progress and Completed/claimed are compatible with earlier backups; tracking changes stay on your device. Filter Action Center by topic and minimum match. Confirmed deadline dates are always visible. The weekly private summary counts only newly tracked completions, not inferred missed actions.
+
+Telegram preferences are in `robot/notifications.json`: frequency (`daily`, `weekly`, `off`), minimumScore (70–100), topics (empty means all), deadlineReminders, weeklySummary and games. Weekly digests run Sunday; confirmed 7/3/1/0-day alerts still run daily if enabled. The Friday summary reports public discoveries, not private progress. Alerts are marked delivered only after Telegram confirms delivery, and duplicate same-day sends are suppressed, including manual runs. No device notes or progress are uploaded.

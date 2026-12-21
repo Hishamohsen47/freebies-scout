@@ -62,3 +62,8 @@ Expanded the source configuration from 44 to 62 entries, introduced two Ashby jo
 ## Phase 5 — Verification and deadline automation
 
 Added explicit English/Arabic full-year deadline extraction, conflicting date and risk flags, current employer-board listing checks, and bounded curated HTTPS link checks (no redirects). Reported deadlines remain unconfirmed and do not become calendar events automatically. Checked closing dates are added automatically. A dated missing link or stale evidence blocks automatic Top Picks; saved data remains intact. Cairo-day reporting and Telegram's separate reported deadline reminders are supported. Link reachability cannot prove cost, eligibility, or offer validity.
+
+
+## Phase 6 — Smart notifications and Action Center
+
+A private Today action queue groups verified auto picks, confirmed deadlines, priority review and tracked work. Application and registration stages map to the existing In progress status; old backups remain compatible. Topic and minimum match preferences are local. Telegram uses the same scoring rules, separate repository-level preferences, confirmed deadline milestone reminders, a weekly discovery summary, and a bounded delivery ledger carried forward by the collector. No personal progress sync.
