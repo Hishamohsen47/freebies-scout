@@ -504,8 +504,8 @@ const plural=(n,w)=>n+' '+w+(n===1?'':'s');
 const firstUrl=s=>{const m=str(s).match(/\]\((https?:\/\/[^)\s]+)\)/);if(m)return m[1];return urlOK(str(s).trim())?str(s).trim():''};
 
 let S=null,canSave=true,rawRecovery='',flash='',lastClaim='',deferredInstall=null;
-const ui={view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
-const UIK=['cat','sort','fit','st','add','lv','hide','gws','theme','lsort'];
+const ui={view:'today',q:'',cat:'',sort:'fit',fit:'',st:'',add:'',lv:'cards',hide:true,ltag:'',ltopic:'',lshow:false,lpriority:false,lq:'',lsort:'best',gws:'',theme:'auto'};
+const UIK=['cat','sort','fit','st','add','lv','hide','gws','theme','lsort','ltopic'];
 
 /* ---------- storage ---------- */
 function seedItems(){return DATA.catalog.map(r=>({name:r[0],cat:r[1],what:r[2],catch:r[3],fit:r[4],when:r[5],status:ST[r[6]]||'To do',link:r[7],added:ADD[r[8]]||'Original',on:r[9]||BASE}))}
@@ -752,7 +752,8 @@ function renderMore(){
   const rs=$('#robot-status'),ul=$('#robot-src');ul.innerHTML='';
   if(!ONLINE_APP){rs.textContent='Leads come from a free robot that runs every morning on GitHub. They only reach the hosted version of this app, not this offline file.'}
   else if(leads.status==='ok'&&leads.data&&leads.data.updated){const src=Array.isArray(leads.data.sources)?leads.data.sources:[];const bad=src.filter(s=>!s.ok).length;const useful=src.filter(s=>s.added>0).length;const quiet=src.length-bad-useful;
-    rs.textContent=`Last run ${ago(leads.data.updated)} (${fmtY(String(leads.data.updated).slice(0,10))}): ${(leads.data.leads||[]).length} leads on file. ${useful} sources contributed, ${quiet} were quiet, ${bad} failed.`;
+    const coverage=Object.entries(TOPIC_LABELS).map(([k,label])=>[label,src.filter(x=>x.topic===k&&x.ok).length,src.filter(x=>x.topic===k).length]).filter(x=>x[2]);
+    rs.textContent=`Last run ${ago(leads.data.updated)} (${fmtY(String(leads.data.updated).slice(0,10))}): ${(leads.data.leads||[]).length} leads on file. ${useful} sources contributed, ${quiet} were quiet, ${bad} failed.${coverage.length?' Coverage: '+coverage.map(([label,ok,total])=>label+' '+ok+'/'+total).join(' · ')+'.':''}`;
     const history=Array.isArray(leads.data.sourceHistory)?leads.data.sourceHistory:[];
     const trend=s=>{const runs=history.flatMap(r=>Array.isArray(r.sources)?r.sources.filter(x=>(x.id||x.name)===(s.id||s.name)):[]);return runs.length?` · ${runs.filter(x=>x.ok&&x.added>0).length}/${runs.length} contributing, ${runs.filter(x=>!x.ok).length}/${runs.length} failed`: ''};
     ul.innerHTML=src.map(s=>`<li><span>${esc(s.name)}${esc(trend(s))}</span>${s.ok?`<span class="ok">${s.added>0?`+${esc(s.added)} new${s.leads?`, ${esc(s.leads)} kept`:''}`:'quiet'}</span>`:`<span class="bad" title="${esc(s.error||'')}">failed</span>`}</li>`).join('')}
@@ -902,6 +903,31 @@ async function importCSVFiles(files){const msgs=[];for(const f of files){try{con
   save();renderAll();toast(msgs.join(' · '))}
 
 
+/* TOPICS START */
+const TOPIC_LABELS = Object.freeze({
+  career:'Career & remote jobs', ai:'AI & cloud', data:'Data & certifications',
+  business:'Business & e-commerce', creative:'Creative & design', engineering:'Engineering & materials',
+  agriculture:'Agriculture', local:'Egypt & personal development', travel:'Travel & scholarships',
+  gaming:'Gaming & software', other:'Other'
+});
+function topicOf(lead){
+  if(lead?.topic&&Object.prototype.hasOwnProperty.call(TOPIC_LABELS,lead.topic))return lead.topic;
+  const tag=String(lead?.tag||lead?.category||'');
+  const text=[lead?.title,lead?.name,tag,lead?.summary,lead?.what].filter(Boolean).join(' ');
+  if(/^(job|remote work)$/i.test(tag)||/\b(remote jobs?|remote roles?|career openings?|hiring|vacanc\w*)\b|وظائف|فرص عمل/i.test(text))return 'career';
+  if(/agricultur\w*|potato\w*|farmers?|farming|irrigation|crop\w*|agri-food|زراعة|بطاطس|مزارع|ري المحاصيل/i.test(text))return 'agriculture';
+  if(/\b(solidworks|ansys|cad|cae|simulation|materials engineering|manufactur\w*|engineering)\b|هندسة|تصنيع|محاكاة/i.test(text))return 'engineering';
+  if(/\b(ai|artificial intelligence|machine learning|cloud|gemini|llm|agents?|hugging face|openai|aws|azure)\b|ذكاء اصطناعي|حوسبة سحابية/i.test(text))return 'ai';
+  if(/\b(power bi|tableau|sql|sap|data analytics|data analysis|data tools|data analyst|supply chain|logistics|procurement|certific\w*|exam voucher)\b|تحليل البيانات|سلاسل الإمداد|شهادة/i.test(text))return 'data';
+  if(/e-?commerce|shopify|small business|merchant|entrepreneur|marketing|startup|accelerat\w*|ad credit|مشروعات صغيرة|تجارة إلكترونية|تسويق|ريادة الأعمال/i.test(text))return 'business';
+  if(/photograph\w*|filmmak\w*|lightroom|premiere|photoshop|davinci|blender|creative|design|presets?|plugins?|تصوير|أفلام|تصميم/i.test(text))return 'creative';
+  if(/gaming|game giveaway|free game|dlc|software giveaway|shareware|software|ألعاب/i.test(text))return 'gaming';
+  if(/scholarship|fully funded|fellowship|travel grant|exchange program|منحة|سفر/i.test(text))return 'travel';
+  if(/egypt|cairo|alexandria|language|fitness|culture|workshop|event|مصر|القاهرة|لغة|ورشة|مهرجان/i.test(text))return 'local';
+  return 'other';
+}
+/* TOPICS END */
+
 /* SCORING START */
 function opportunityName(s){return String(s||'').trim().toLowerCase().replace(/\s+/g,' ')}
 function canonicalOpportunityURL(value){
@@ -985,11 +1011,11 @@ function leadList(){
   const checked=Array.isArray(scout.data?.items)?scout.data.items:[];
   const review=checked.filter(e=>e&&str(e.name)&&urlOK(str(e.link))&&!trustedEvidence(e,TODAY).verified&&!L.some(l=>sameOpportunity(e,l))).map(e=>({id:'scout-review:'+encodeURIComponent(opportunityName(e.name)),title:e.name,link:e.link,summary:e.what||'',source:'Scout (needs verification)',tag:e.category||'Other',date:e.addedOn,firstSeen:e.addedOn,scoutEvidence:e}));
   return [...L,...review].filter(l=>l&&str(l.title)&&urlOK(str(l.link))&&!have.has(canonicalOpportunityURL(l.link))&&!names.has(opportunityName(l.title)))
-    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));return Object.assign({},l,{gone:dis.has(l.id),match:evidence?scoreOpportunity(evidence,evidence,TODAY):scoreOpportunity(l,null,TODAY)})});
+    .map(l=>{const evidence=l.scoutEvidence||checked.find(e=>sameOpportunity(e,l));return Object.assign({},l,{topic:topicOf(l),gone:dis.has(l.id),match:evidence?scoreOpportunity(evidence,evidence,TODAY):scoreOpportunity(l,null,TODAY)})});
 }
 function visibleLeads(all){
   const q=norm(ui.lq);
-  return all.filter(l=>(ui.lshow?l.gone:!l.gone)&&(!ui.lpriority||l.match?.tier==='priority')&&(!ui.ltag||(l.tag||'Other')===ui.ltag)&&(!q||norm(l.title+' '+(l.summary||'')+' '+(l.source||'')).includes(q)))
+  return all.filter(l=>(ui.lshow?l.gone:!l.gone)&&(!ui.lpriority||l.match?.tier==='priority')&&(!ui.ltopic||topicOf(l)===ui.ltopic)&&(!ui.ltag||(l.tag||'Other')===ui.ltag)&&(!q||norm(l.title+' '+(l.summary||'')+' '+(l.source||'')).includes(q)))
     .sort(ui.lsort==='best'?(a,b)=>(b.match?.score||0)-(a.match?.score||0)||cmp(str(b.firstSeen),str(a.firstSeen)):(a,b)=>cmp(str(b.foundAt||b.firstSeen),str(a.foundAt||a.firstSeen))||cmp(str(b.date),str(a.date)));
 }
 const newSince=(l,since)=>!since||str(l.foundAt||l.firstSeen)>since;
@@ -1006,11 +1032,13 @@ function renderLeads(){const el=$('#leads');
   const nGone=all.length-live.length,nNew=live.filter(isNew).length;
   el.innerHTML=`<div class="bar"><p>Daily opportunity review${up?` · updated ${esc(up)}`:''}${nNew?` · <b>${nNew} new</b>`:''}. Scores estimate personal fit. High-scoring unchecked leads need review. Verified Top Picks are saved automatically.</p><button type="button" class="btn o" data-lreload>Check again</button></div>
 <div class="controls" style="grid-template-columns:minmax(0,2fr) minmax(0,1fr)"><input type="search" id="lq" placeholder="Search ${live.length} leads" aria-label="Search leads" value="${esc(ui.lq)}"><select id="lsort" aria-label="Sort leads"><option value="new"${ui.lsort==='new'?' selected':''}>Newest first</option><option value="best"${ui.lsort==='best'?' selected':''}>Best match first</option></select></div>
+<div class="controls" style="grid-template-columns:1fr"><select id="ltopic" aria-label="Filter opportunity topics"><option value="">All topics</option>${Object.entries(TOPIC_LABELS).map(([k,label])=>`<option value="${esc(k)}"${ui.ltopic===k?' selected':''}>${esc(label)} (${all.filter(l=>!l.gone&&topicOf(l)===k).length})</option>`).join('')}</select></div>
 <div class="chips"><button type="button" class="chip" data-ltag="" aria-pressed="${!ui.ltag&&!ui.lshow&&!ui.lpriority}">All <span>${live.length}</span></button><button type="button" class="chip" data-lpriority aria-pressed="${ui.lpriority&&!ui.lshow}">Priority review <span>${live.filter(l=>l.match?.tier==='priority').length}</span></button>${tags.map(t=>`<button type="button" class="chip" data-ltag="${esc(t)}" aria-pressed="${ui.ltag===t&&!ui.lshow&&!ui.lpriority}">${esc(t)} <span>${live.filter(l=>(l.tag||'Other')===t).length}</span></button>`).join('')}${nGone?`<button type="button" class="chip" data-lshow aria-pressed="${ui.lshow}">Dismissed <span>${nGone}</span></button>`:''}</div>
 <div class="leads" id="leadlist">${leadRows(vis,isNew)}</div>`;
   $('#lq').addEventListener('input',e=>{ui.lq=e.target.value;$('#leadlist').innerHTML=leadRows(visibleLeads(all),isNew)});
-  $('#lsort').addEventListener('change',e=>{ui.lsort=e.target.value;saveUI();renderLeads()})}
-function leadRows(vis,isNew){return vis.length?vis.map(l=>`<article class="ld"><div><h4 dir="auto">${esc(l.title)}</h4><div class="meta"><span class="pill">${esc(l.match?.score||0)}/100 match</span>${l.match?.tier==='priority'?'<span class="pill p-new">Priority review</span>':l.match?.tier==='low'?'<span>Low priority</span>':''}<span>${l.match?.verified?'Scout checked':'Unverified'}</span></div><p>${esc((l.match?.reasons||[]).join(" · "))}</p>${l.summary?`<p dir="auto">${esc(l.summary)}</p>`:''}<div class="meta">${isNew(l)&&!l.gone?'<span class="pill p-new">New</span>':''}<span class="pill">${esc(l.tag||'Other')}</span><span>${esc(l.source||'')}</span>${isDate(str(l.date).slice(0,10))?`<span>· ${esc(fmtY(str(l.date).slice(0,10)))}</span>`:''}</div></div>
+  $('#lsort').addEventListener('change',e=>{ui.lsort=e.target.value;saveUI();renderLeads()});
+  $('#ltopic').addEventListener('change',e=>{ui.ltopic=e.target.value;ui.ltag='';saveUI();renderLeads()})}
+function leadRows(vis,isNew){return vis.length?vis.map(l=>`<article class="ld"><div><h4 dir="auto">${esc(l.title)}</h4><div class="meta"><span class="pill">${esc(l.match?.score||0)}/100 match</span>${l.match?.tier==='priority'?'<span class="pill p-new">Priority review</span>':l.match?.tier==='low'?'<span>Low priority</span>':''}<span>${l.match?.verified?'Scout checked':'Unverified'}</span></div><p>${esc((l.match?.reasons||[]).join(" · "))}</p>${l.summary?`<p dir="auto">${esc(l.summary)}</p>`:''}<div class="meta">${isNew(l)&&!l.gone?'<span class="pill p-new">New</span>':''}<span class="pill">${esc(l.tag||'Other')}</span><span>${esc(TOPIC_LABELS[topicOf(l)])}</span><span>${esc(l.source||'')}</span>${isDate(str(l.date).slice(0,10))?`<span>· ${esc(fmtY(str(l.date).slice(0,10)))}</span>`:''}</div></div>
 <div class="ab"><a class="btn o" href="${esc(l.link)}" target="_blank" rel="noopener">Open ↗</a>${l.gone?`<button type="button" class="btn o" data-lundo="${esc(l.id)}">Bring back</button>`:`<button type="button" class="btn" data-lsave="${esc(l.id)}">Save</button><button type="button" class="btn o" data-ldis="${esc(l.id)}">Dismiss</button>`}</div></article>`).join(''):'<p class="empty">Nothing here.</p>'}
 function leadById(id){return leadList().find(l=>l.id===id)}
 const scout={status:'idle',data:null};

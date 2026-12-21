@@ -23,6 +23,7 @@ jobs:
           node --check robot/fetch-leads.mjs
           node --check robot/source-health.mjs
           node --check robot/lead-rules.mjs
+          node --check robot/lead-topics.mjs
           node --check robot/list-names.mjs
           node --check robot/telegram.mjs
 

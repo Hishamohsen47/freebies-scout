@@ -1,0 +1,24 @@
+name: Source probe
+on:
+  pull_request:
+    paths:
+      - 'robot/sources.json'
+      - 'robot/fetch-leads.mjs'
+      - 'robot/lead-topics.mjs'
+      - '.github/workflows/source-probe.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Probe expanded sources without writing
+        run: |
+          node robot/fetch-leads.mjs --dry-run --expanded-only
+          git diff --exit-code -- leads.json
