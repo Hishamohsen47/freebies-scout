@@ -108,3 +108,7 @@ Telegram preferences are in `robot/notifications.json`: frequency (`daily`, `wee
 ## Analytics and adaptive ranking
 
 More opens the private analytics dashboard; Today links to it. Track monthly distinct actions from this version onward, current catalog counts, retained leads, manually entered estimated EGP savings on claimed items, and skills you enter on completed items. Source performance uses the last 14 real source runs and saved/claimed outcomes with known originating source. Adaptive ranking is optional, bounded at ±10, and only changes the ordering of leads and the priority review queue. Base match score, verified Top Pick eligibility and server Telegram ranking are unchanged. Undo/reversal removes the current preference signal; prior actual recorded actions can remain in monthly history. Analytics and preferences are included in private browser backups; nothing is uploaded.
+
+## Phase 8 navigation
+
+Today includes a deadline view. Explore includes leads and PC games. Saved keeps the existing catalog and statuses. Analytics has its own tab, while More retains themes, backups, achievements and source health. Press / to search across sections and select a result to review it. Explore filters combine score, eligibility evidence, topic, category and closing window. Reported dates remain unconfirmed. Marking Applied tracks a submission you made yourself.
