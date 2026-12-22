@@ -1,5 +1,5 @@
 // Freebies Scout service worker. Only public runtime assets enter Cache Storage.
-const V = 'freebies-scout-2026-12-22-p10';
+const V = 'freebies-scout-2026-12-22-p11';
 const scope = self.registration.scope;
 const index = new URL('index.html', scope).href;
 const coreNames = ['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png'];

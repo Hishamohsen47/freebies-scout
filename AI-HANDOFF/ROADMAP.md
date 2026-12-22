@@ -76,3 +76,8 @@ Private dashboard in More with monthly distinct recorded actions, retained lead 
 ## Phase 10 — Cross-device continuity
 
 Local backup merge with per-record conflict choices, deletion protection, collision-safe incoming IDs, mapped activity history, and a pre-merge safety export. File checks and backup age, manual private Drive transfer, filtered/progress CSV exports, confirmed calendar export and advisory catalog review. Existing full restore retained; automatic cloud sync remains out of scope.
+
+
+## Phase 11 — Final optimization and maintenance
+
+Restored the original red header, gold Top Picks and deadline tickets, blue useful items and ticket launcher icon, while preserving all recent features and mobile navigation. Added offline/reconnect feedback and overlap guards for feed requests. Updated the regression tests, maintenance handoff and release notes. Final source snapshot: 59/62 sources responded, six contributed and two historical runs were retained; do not remove feeds based on insufficient evidence. Future work is maintenance driven by real source history and user feedback.
