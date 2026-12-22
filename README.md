@@ -112,3 +112,7 @@ More opens the private analytics dashboard; Today links to it. Track monthly dis
 ## Phase 8 navigation
 
 Today includes a deadline view. Explore includes leads and PC games. Saved keeps the existing catalog and statuses. Analytics has its own tab, while More retains themes, backups, achievements and source health. Press / to search across sections and select a result to review it. Explore filters combine score, eligibility evidence, topic, category and closing window. Reported dates remain unconfirmed. Marking Applied tracks a submission you made yourself.
+
+## Phase 9 appearance
+
+Red is the primary action color, paired with charcoal, warm white and neutral graphite. Green denotes completion or a successful check; amber denotes time-sensitive information. More → Appearance offers Auto, Light and Dark themes and Comfortable or Compact display density. Both preferences stay in the private browser UI state and backup. The updated compass icon is included in the offline install assets.
