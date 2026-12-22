@@ -88,7 +88,9 @@ try{
   await ev("(()=>{const s=document.getElementById('min-lead');s.value='90';s.dispatchEvent(new Event('change'))})()");
   assert.ok(!(await ev("document.getElementById('leadlist').textContent.includes('Fixture SQL')")));
   await ev("document.getElementById('reset-leads').click()");await until("document.getElementById('leadlist').textContent.includes('Fixture SQL')");
-  console.log('PASS: cross-section search, score filter and reset');
+  await ev("document.querySelector('#leadlist [data-quick]').click()");
+  await until(saved+".items.some(x=>x.originLeadId==='fixture-raw'&&x.added==='From leads')");
+  console.log('PASS: cross-section search, score filter, reset and quick save');
   for(const tab of ['today','leads','games','deadlines','more']){await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden")}
   await ev("(async()=>{window.fixturePrompts=[];window.confirm=x=>{window.fixturePrompts.push(x);return true};const backup={app:'Freebies Scout',backupVersion:1,exportedOn:'2026-12-21',state:{v:2,seed:JSON.parse(document.getElementById('seed').textContent).version,items:[{name:'Fixture SQL',id:'fixture-sql',status:'Claimed',note:'keep this note',edited:true,fit:'T'},{name:'Fixture Power BI supply chain analytics course',id:'fixture-approved-custom',status:'To do',note:'My choice',edited:true,fit:'N',link:'https://official.example/approved'}],dismissed:['fixture-dismissed'],deadlines:[{what:'Fixture deadline',id:'fixture-due',date:'2027-01-01'}],deleted:{items:['sqlbolt interactive sql lessons'],deadlines:['removed deadline']}}};const transfer=new DataTransfer();transfer.items.add(new File([JSON.stringify(backup)],'fixture.json'));const input=document.getElementById('f-backup');input.files=transfer.files;input.dispatchEvent(new Event('change'));})()");
   await until(saved+".items.some(x=>x.id==='fixture-sql')");
