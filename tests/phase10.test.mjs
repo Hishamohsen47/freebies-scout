@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 const html=readFileSync('index.html','utf8');
-const get=()=>{const b=html.split('/* PORTABILITY START */')[1]?.split('/* PORTABILITY END */')[0];assert.ok(b,'portability functions unavailable');return new Function(b+';return {planBackupMerge,applyBackupMerge,spreadsheetCell,reviewCatalog};')()};
+const get=()=>{const b=html.split('/* PORTABILITY START */')[1]?.split('/* PORTABILITY END */')[0];assert.ok(b,'portability functions unavailable');const csv=html.slice(html.indexOf('const csvCell='),html.indexOf('function exportCSV('));return new Function(b+csv+';return {planBackupMerge,applyBackupMerge,spreadsheetCell:csvCell,reviewCatalog};')()};
 const state=(items=[],deadlines=[],deleted={items:[],deadlines:[]})=>({items,deadlines,deleted,dismissed:[],analyticsActivity:[],analyticsFeedback:[],ui:{theme:'dark'}});
 test('merge previews notes, status and deletions; default keeps local records',()=>{
  const {planBackupMerge,applyBackupMerge}=get();

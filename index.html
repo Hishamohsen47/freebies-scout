@@ -1039,9 +1039,6 @@ function applyBackupMerge(local,incoming,plan,choices){
   const ids=new Set(out.items.map(x=>x.id));if(out.focus?.ids)out.focus.ids=out.focus.ids.filter(x=>ids.has(x));
   return out;
 }
-function spreadsheetCell(v){
- const s=String(v??'');const safe=/^[\s]*[=+\-@]|^[\t\r\n]/.test(s)?"'"+s:s;return /[",\n\r]/.test(safe)?'"'+safe.replace(/"/g,'""')+'"':safe;
-}
 function reviewCatalog(items,deadlines,checks,today){
  const issues=[],counts=new Map(),names=new Map();
  const link=x=>{const raw=String(x.link||''),m=raw.match(/\]\((https?:\/\/[^)\s]+)\)/);try{const u=new URL(m?m[1]:raw);if(!['http:','https:'].includes(u.protocol))return '';u.hash='';return u.href}catch{return ''}};
@@ -1091,7 +1088,9 @@ async function importBackup(file){
   if(!restoreState(s)){toast('Restore could not be saved. Current progress was kept.');return}
   note('Saved on this device.','ok');renderAll();toast('Backup restored.');
 }
-const csvCell=spreadsheetCell;
+const csvCell=v=>{
+ const s=String(v??'');const safe=/^[\s]*[=+\-@]|^[\t\r\n]/.test(s)?"'"+s:s;return /[",\n\r]/.test(safe)?'"'+safe.replace(/"/g,'""')+'"':safe;
+};
 function exportCSV(items=S.items,scope='catalog'){const rows=[['Freebie','Category','What you get','Catch / limits','Fit for you','When / deadline','Status','Link','Added','Added on','Your note','Certificate link','Completed on','Action stage','Estimated savings (EGP)','Skills']];
   for(const x of items)rows.push([x.name,x.cat,x.what,x.catch,FIT[x.fit],x.when,x.status,firstUrl(x.link)||x.link,x.added,x.on,x.note,(x.proof&&x.proof.url)||'',(x.proof&&x.proof.date)||'',x.actionStage,x.savingEGP,x.skills]);
   download(`freebies-scout-${scope}-${TODAY}.csv`,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv');toast('Spreadsheet downloaded.')}
