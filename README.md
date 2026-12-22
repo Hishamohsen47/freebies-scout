@@ -116,3 +116,9 @@ Today includes a deadline view. Explore includes leads and PC games. Saved keeps
 ## Phase 9 appearance
 
 Red is the primary action color, paired with charcoal, warm white and neutral graphite. Green denotes completion or a successful check; amber denotes time-sensitive information. More → Appearance offers Auto, Light and Dark themes and Comfortable or Compact display density. Both preferences stay in the private browser UI state and backup. The updated compass icon is included in the offline install assets.
+
+## Phase 10 — Cross-device portability
+
+In More, **Merge backup** adds new records from a private backup and previews conflicting records or deletion markers. Keep this device's version by default or explicitly choose the backup version for each conflict. A safety download is made before saving. Records match by normalized name or deadline description; ambiguous duplicate names must be reviewed first. Local appearance, filters and weekly focus stay on this device. Dismissals and compatible activity history merge; earlier backups remain readable. Restore backup still replaces progress. Check backup file validates the structure without importing. Transfer the file manually through a private Google Drive folder; there is no automatic upload or synchronization.
+
+Export the visible Saved results, tracked application progress or the complete catalog as CSV, including application stages and manually entered savings/skills. Confirmed-only calendar export retains stable event IDs and filters repeated IDs; each calendar app decides how repeated imports are handled. Data review flags likely duplicates, past deadlines and official links reported missing by the latest available checks; it does not automatically delete or contact private URLs.

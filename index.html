@@ -359,7 +359,7 @@ h2,h3,h4{letter-spacing:-.025em}
           <div class="seg2" role="group" aria-label="Layout"><button type="button" data-lv="cards">Cards</button><button type="button" data-lv="list">List</button></div>
         </div>
       </div>
-      <div id="wall"><p class="empty">Loading your catalog…</p></div>
+      <div class="row" style="margin-bottom:10px"><button type="button" class="btn o" id="csv-filtered">Export visible results (.csv)</button></div><div id="wall"><p class="empty">Loading your catalog…</p></div>
     </section>
 
     <section id="v-deadlines" hidden><div id="duewrap">
@@ -393,8 +393,8 @@ h2,h3,h4{letter-spacing:-.025em}
         </div>
         <div class="panel">
           <h3>Back up your progress</h3>
-          <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. Upload the downloaded file to a private Google Drive folder if you want an online copy. The same file moves your progress between your phone and PC. <span id="lastbk"></span></p>
-          <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Import backup</button><button type="button" class="btn o" id="bk-recover" hidden>Download damaged storage</button></div>
+          <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. Upload the downloaded file to a private Google Drive folder if you want an online copy. To combine progress, export on one device, transfer the file through a private Google Drive folder, then choose Merge backup on the other. <a href="https://drive.google.com/" target="_blank" rel="noopener">Open Google Drive ↗</a>. <span id="lastbk"></span></p>
+          <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Restore backup</button><button type="button" class="btn o" id="bk-merge">Merge backup</button><button type="button" class="btn o" id="bk-check">Check backup file</button><button type="button" class="btn o" id="bk-recover" hidden>Download damaged storage</button></div>
         </div>
         <div class="panel">
           <h3>Daily leads robot</h3>
@@ -416,10 +416,10 @@ h2,h3,h4{letter-spacing:-.025em}
         <div class="panel">
           <h3>Calendar and spreadsheet</h3>
           <p>Calendar export makes events with a reminder the day before (most calendar apps keep it). The spreadsheet export opens in Excel or Google Sheets.</p>
-          <div class="row"><button type="button" class="btn o" id="ics-all2">Export calendar (.ics)</button><button type="button" class="btn o" id="csv-export">Export catalog (.csv)</button></div>
+          <div class="row"><button type="button" class="btn o" id="ics-all2">Export calendar (.ics)</button><button type="button" class="btn o" id="csv-export">Export catalog (.csv)</button><button type="button" class="btn o" id="csv-progress">Export application progress (.csv)</button><button type="button" class="btn o" id="ics-confirmed">Confirmed deadlines only (.ics)</button></div>
         </div>
         <div class="panel">
-          <h3>Start over</h3>
+          <h3>Data review</h3><p id="quality-summary"></p><details><summary>Review flagged records</summary><div id="quality-list"></div></details></div><div class="panel"><h3>Start over</h3>
           <p>Reset progress sets every freebie back to To do and clears your notes. Reset everything also removes your own items and edits and restores the built-in list.</p>
           <div class="row"><button type="button" class="btn d" id="reset-progress">Reset progress</button><button type="button" class="btn d" id="reset-all">Reset everything</button></div>
         </div>
@@ -439,6 +439,8 @@ h2,h3,h4{letter-spacing:-.025em}
   </div>
 </main>
 <div id="toast" role="status" aria-live="polite" hidden><span id="toast-t"></span><button type="button" id="toast-u" hidden>Undo</button></div>
+<input type="file" id="f-merge" accept=".json,application/json" hidden><input type="file" id="f-check" accept=".json,application/json" hidden>
+<dialog id="dlg-merge" aria-labelledby="merge-title"><form id="merge-form"><h2 id="merge-title">Review backup merge</h2><p id="merge-summary"></p><p>Keep this device’s version unless you explicitly choose the backup version. Preferences and weekly focus stay on this device. A safety backup will download before changes are saved.</p><div id="merge-conflicts" style="max-height:48vh;overflow:auto;display:grid;gap:12px"></div><div class="dact"><button type="button" class="btn o" data-close>Cancel</button><button type="submit" class="btn">Merge and save</button></div></form></dialog>
 <input type="file" id="f-backup" accept=".json,application/json" hidden>
 <input type="file" id="f-csv" accept=".csv,text/csv" multiple hidden>
 
@@ -880,7 +882,8 @@ function renderMore(){
   applyTheme();renderAch();
   $('#seedv').textContent=fmtY(DATA.version);
   $('#bk-recover').hidden=!rawRecovery;
-  $('#lastbk').textContent=S.lastBackup?`Last backup: ${fmtY(S.lastBackup)}.`:'You haven\'t exported a backup yet.';
+  const age=isDate(S.lastBackup)?days(S.lastBackup,TODAY):null;$('#lastbk').textContent=age===null?'No backup recorded. Export a private copy.':`Last backup: ${fmtY(S.lastBackup)} (${age} days ago).${age>=14?' Backup due.':''}`;
+  const issues=reviewCatalog(S.items,dls,leads.data?.officialChecks||[],TODAY);$('#quality-summary').textContent=issues.length?`${issues.length} records to review; nothing is removed automatically.`:'No flagged records in the available data.';$('#quality-list').innerHTML=issues.length?issues.map(x=>`<p><b>${esc(x.label)}</b> · ${esc(x.reason)} <button type="button" class="lnk" ${x.kind==='items'?'data-edit':'data-edd'}="${esc(x.id)}">Review</button></p>`).join(''):'<p>No flags.</p>';
   const rs=$('#robot-status'),ul=$('#robot-src');ul.innerHTML='';
   if(!ONLINE_APP){rs.textContent='Leads come from a free robot that runs every morning on GitHub. They only reach the hosted version of this app, not this offline file.'}
   else if(leads.status==='ok'&&leads.data&&leads.data.updated){const src=Array.isArray(leads.data.sources)?leads.data.sources:[];const bad=src.filter(s=>!s.ok).length;const useful=src.filter(s=>s.added>0).length;const quiet=src.length-bad-useful;
@@ -974,10 +977,86 @@ function vevent(id,date,summary,desc){const d=date.replace(/-/g,''),e=addDays(da
 function evsFor(x){const out=[],desc=[x.when,x.todo,'From Freebies Scout'].filter(Boolean).join('\n');
   if(x.start&&x.end&&x.start!==x.end){if(x.start>=TODAY)out.push(vevent(x.id+'-opens-'+x.start,x.start,'Opens: '+x.what,desc));if(x.end>=TODAY)out.push(vevent(x.id+'-closes-'+x.end,x.end,'Last day: '+x.what,desc))}
   else{const d=x.date||x.end;if(d&&d>=TODAY)out.push(vevent(x.id+'-'+d,d,x.what,desc))}return out}
-function ics(list){const ev=list.flatMap(evsFor);if(!ev.length){toast('Nothing upcoming to add.');return null}
+function ics(list){const ev=[...new Map(list.flatMap(evsFor).map(e=>[e[1],e])).values()];if(!ev.length){toast('Nothing upcoming to add.');return null}
   return['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Freebies Scout//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','X-WR-CALNAME:Freebies Scout',...ev.flat(),'END:VCALENDAR'].map(fold).join('\r\n')+'\r\n'}
-function icsAll(){const t=ics(dls.filter(x=>x.state!=='Passed'));if(t){download('freebies-scout-deadlines.ics',t,'text/calendar');toast('Calendar file downloaded. Open it to add the events.')}}
+function icsAll(){const t=ics(dls.filter(x=>x.state!=='Passed'));if(t){download('freebies-scout-deadlines.ics',t,'text/calendar');toast('Calendar file downloaded. Import into the same calendar; duplicate handling depends on your calendar app.')}}
 function icsOne(id){const x=dls.find(d=>d.id===id);if(!x)return;const t=ics([x]);if(t){download(slug(x.what)+'.ics',t,'text/calendar');toast('Calendar file downloaded. Open it to add the event.')}}
+/* PORTABILITY START */
+function planBackupMerge(local,incoming){
+  const normalize=v=>String(v??'').trim().toLowerCase().replace(/\s+/g,' ');
+  const canonical=v=>v&&typeof v==='object'?(Array.isArray(v)?v.map(canonical):Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])]))):v;
+  const same=(a,b)=>JSON.stringify(canonical(a))===JSON.stringify(canonical(b));
+  const plans=[],conflicts=[];let added=0;
+  for(const [kind,label] of [['items','name'],['deadlines','what']]){
+    const map=rows=>{const m=new Map();for(const x of rows){const k=normalize(x[label]);if(m.has(k))throw Error('Duplicate names in '+kind+'. Review duplicates before merging.');m.set(k,x)}return m};
+    const a=map(local[kind]),b=map(incoming[kind]);
+    const da=new Set((local.deleted?.[kind]||[]).map(normalize)),db=new Set((incoming.deleted?.[kind]||[]).map(normalize));
+    const keys=new Set([...a.keys(),...b.keys(),...da,...db]);
+    for(const key of keys){
+      const current=a.get(key),other=b.get(key);
+      const currentDeleted=da.has(key)&&!current,otherDeleted=db.has(key)&&!other;
+      let conflict=false,details=[];
+      if(current&&other){
+        details=[...new Set([...Object.keys(current),...Object.keys(other)])].filter(k=>k!=='id'&&k!==label&&Object.hasOwn(other,k)&&!same(current[k],other[k]));
+        conflict=details.length>0;
+      }else if((current&&otherDeleted)||(other&&currentDeleted)){conflict=true;details=['deletion']}
+      const row={id:kind+':'+key,kind,key,label:current?.[label]||other?.[label]||key,current,other,currentDeleted,otherDeleted,details};
+      if(conflict)conflicts.push(row);
+      else if(other&&!current&&!currentDeleted)added++;
+      plans.push({...row,conflict});
+    }
+  }
+  return {plans,conflicts,added};
+}
+function applyBackupMerge(local,incoming,plan,choices){
+  const clone=v=>JSON.parse(JSON.stringify(v));
+  const out=clone(local),selected=new Set(choices),remap=new Map();
+  out.deleted=out.deleted||{items:[],deadlines:[]};
+  for(const kind of ['items','deadlines']){
+    const rows=plan.plans.filter(x=>x.kind===kind),used=new Set(local[kind].map(x=>x.id).filter(Boolean));
+    const allocate=base=>{let id=String(base||'merged').replace(/[^a-z0-9-]/gi,'-')||'merged',n=2,k=id;while(used.has(k))k=id+'-'+n++;used.add(k);return k};
+    out[kind]=[];out.deleted[kind]=[];
+    for(const row of rows){
+      const takeOther=row.conflict?selected.has(row.id):!row.current&&!row.currentDeleted;
+      const chosen=takeOther?row.other:row.current;
+      const deleted=takeOther?row.otherDeleted:row.currentDeleted;
+      if(chosen){
+        const x=clone(takeOther&&row.current?{...row.current,...chosen}:chosen);
+        x.id=row.current?.id||allocate(chosen.id||row.label);
+        if(kind==='items'&&takeOther&&row.current&&Object.hasOwn(chosen,'status')&&chosen.status!==row.current.status&&!Object.hasOwn(chosen,'actionStage'))delete x.actionStage;
+        out[kind].push(x);
+        if(kind==='items'&&row.other?.id)remap.set(row.other.id,x.id);
+      }else if(deleted||row.currentDeleted||row.otherDeleted)out.deleted[kind].push(row.key);
+    }
+  }
+  const uniq=(rows,key)=>[...new Map(rows.map(x=>[key(x),x])).values()];
+  out.dismissed=[...new Set([...(local.dismissed||[]),...(Array.isArray(incoming.dismissed)?incoming.dismissed.filter(x=>typeof x==='string'):[])])];
+  const activity=(Array.isArray(incoming.analyticsActivity)?incoming.analyticsActivity:[]).filter(x=>x&&typeof x.id==='string'&&(x.kind==='dismissed'||remap.has(x.id))).map(x=>({...x,id:x.kind==='dismissed'?x.id:remap.get(x.id)}));
+  out.analyticsActivity=uniq([...(local.analyticsActivity||[]),...activity],x=>JSON.stringify([x.day,x.id,x.kind])).sort((a,b)=>String(a.day).localeCompare(String(b.day))).slice(-3000);
+  const feedback=(Array.isArray(incoming.analyticsFeedback)?incoming.analyticsFeedback:[]).filter(x=>x&&typeof x.id==='string');
+  out.analyticsFeedback=uniq([...feedback,...(local.analyticsFeedback||[])],x=>x.id).slice(-3000);
+  if(typeof incoming.analyticsSince==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(incoming.analyticsSince)&&(!out.analyticsSince||incoming.analyticsSince<out.analyticsSince))out.analyticsSince=incoming.analyticsSince;
+  const ids=new Set(out.items.map(x=>x.id));if(out.focus?.ids)out.focus.ids=out.focus.ids.filter(x=>ids.has(x));
+  return out;
+}
+function spreadsheetCell(v){
+ const s=String(v??'');const safe=/^[\s]*[=+\-@]|^[\t\r\n]/.test(s)?"'"+s:s;return /[",\n\r]/.test(safe)?'"'+safe.replace(/"/g,'""')+'"':safe;
+}
+function reviewCatalog(items,deadlines,checks,today){
+ const issues=[],counts=new Map(),names=new Map();
+ const link=x=>{const raw=String(x.link||''),m=raw.match(/\]\((https?:\/\/[^)\s]+)\)/);try{const u=new URL(m?m[1]:raw);if(!['http:','https:'].includes(u.protocol))return '';u.hash='';return u.href}catch{return ''}};
+ const name=x=>String(x.name||'').trim().toLowerCase().replace(/\s+/g,' ');
+ for(const x of items){const u=link(x),k=name(x);if(u)counts.set(u,(counts.get(u)||0)+1);names.set(k,(names.get(k)||0)+1)}
+ for(const x of items){const u=link(x),reasons=[];if((counts.get(u)||0)>1||(names.get(name(x))||0)>1)reasons.push('possible duplicate');
+   if(x.autoTopClosesOn&&x.autoTopClosesOn<today)reasons.push('verified deadline expired');
+   if(checks.some(c=>c.checkedOn===today&&c.state==='missing'&&link(c)===u&&u))reasons.push('official link reported missing');
+   if(x.link&&!u)reasons.push('link needs review');
+   if(reasons.length)issues.push({kind:'items',id:x.id,label:x.name,reason:reasons.join('; ')});
+ }
+ for(const x of deadlines){if(x.state==='Passed')issues.push({kind:'deadlines',id:x.id,label:x.what,reason:'deadline passed'})}
+ return issues;
+}
+/* PORTABILITY END */
 function backupEnvelope(state,today){return{app:'Freebies Scout',backupVersion:1,exportedOn:today,state}}
 function backupPreview(text){
   let parsed;try{parsed=JSON.parse(text)}catch(e){throw new Error('not a Freebies Scout backup')}
@@ -1012,10 +1091,10 @@ async function importBackup(file){
   if(!restoreState(s)){toast('Restore could not be saved. Current progress was kept.');return}
   note('Saved on this device.','ok');renderAll();toast('Backup restored.');
 }
-const csvCell=v=>{const s=String(v??'');return/[",\n\r]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s};
-function exportCSV(){const rows=[['Freebie','Category','What you get','Catch / limits','Fit for you','When / deadline','Status','Link','Added','Added on','Your note','Certificate link','Completed on']];
-  for(const x of S.items)rows.push([x.name,x.cat,x.what,x.catch,FIT[x.fit],x.when,x.status,firstUrl(x.link)||x.link,x.added,x.on,x.note,(x.proof&&x.proof.url)||'',(x.proof&&x.proof.date)||'']);
-  download(`freebies-scout-${TODAY}.csv`,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv');toast('Spreadsheet downloaded.')}
+const csvCell=spreadsheetCell;
+function exportCSV(items=S.items,scope='catalog'){const rows=[['Freebie','Category','What you get','Catch / limits','Fit for you','When / deadline','Status','Link','Added','Added on','Your note','Certificate link','Completed on','Action stage','Estimated savings (EGP)','Skills']];
+  for(const x of items)rows.push([x.name,x.cat,x.what,x.catch,FIT[x.fit],x.when,x.status,firstUrl(x.link)||x.link,x.added,x.on,x.note,(x.proof&&x.proof.url)||'',(x.proof&&x.proof.date)||'',x.actionStage,x.savingEGP,x.skills]);
+  download(`freebies-scout-${scope}-${TODAY}.csv`,'\ufeff'+rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv');toast('Spreadsheet downloaded.')}
 function parseCSV(t){t=t.replace(/^\ufeff/,'');const rows=[];let row=[],f='',q=false;
   for(let i=0;i<t.length;i++){const c=t[i];if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
     else if(c==='"')q=true;else if(c===','){row.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;row.push(f);rows.push(row);row=[];f=''}else f+=c}
@@ -1340,11 +1419,46 @@ $('#fi-dl').addEventListener('click',()=>{const x=S.items.find(i=>i.id===edCtx.i
 document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 $('#bk-export').addEventListener('click',exportBackup);
 $('#bk-recover').addEventListener('click',()=>{if(rawRecovery)download('freebies-scout-damaged-storage-'+TODAY+'.txt',rawRecovery,'text/plain')});
+
+let pendingMerge=null;
+async function readPortabilityFile(file){
+  if(file.size>20*1024*1024)throw Error('Backup too large');
+  return backupPreview(await file.text());
+}
+async function previewMerge(file){
+  if(rawRecovery||!canSave){toast('Resolve the storage issue before merging.');return}
+  try{
+    const preview=await readPortabilityFile(file),plan=planBackupMerge(S,preview.state);
+    pendingMerge={preview,plan,original:JSON.stringify(S)};
+    $('#merge-summary').textContent='Backup '+(preview.exportedOn||'date unknown')+': '+plan.added+' new records, '+plan.conflicts.length+' conflicts.';
+    const field=(r,k)=>k==='deletion'?(r?'Present':'Deleted'):r&&Object.hasOwn(r,k)?JSON.stringify(r[k]):'Not supplied';
+    $('#merge-conflicts').innerHTML=plan.conflicts.map((r,i)=>'<fieldset class="panel"><legend>'+esc(r.label)+'</legend>'+r.details.map(k=>'<p style="overflow-wrap:anywhere"><b>'+esc(k)+'</b><br>This device: '+esc(field(r.current,k))+'<br>Backup: '+esc(field(r.other,k))+'</p>').join('')+'<label class="tog"><input type="checkbox" data-merge-choice="'+i+'"> Use backup version</label></fieldset>').join('')||'<p>No conflicts.</p>';
+    $('#dlg-merge').showModal();
+  }catch(e){toast('Merge unavailable: '+e.message)}
+}
+function commitMerge(e){
+  e.preventDefault();const p=pendingMerge;if(!p)return;
+  if(JSON.stringify(S)!==p.original){$('#dlg-merge').close();toast('Progress changed during review. Open the backup again.');return}
+  const chosen=[...$('#merge-conflicts').querySelectorAll('[data-merge-choice]:checked')].map(x=>p.plan.conflicts[Number(x.dataset.mergeChoice)].id);
+  try{const merged=applyBackupMerge(S,p.preview.state,p.plan,chosen);downloadState(S,'freebies-scout-before-merge');if(!restoreState(merged)){toast('Merge could not be saved. Current progress was kept.');return}
+    $('#dlg-merge').close();pendingMerge=null;note('Saved on this device.','ok');renderAll();toast('Backup merged. Your safety copy was downloaded.');
+  }catch(e){toast('Merge failed. Current progress was kept.')}
+}
+
+$('#merge-form').addEventListener('submit',commitMerge);
+$('#dlg-merge').addEventListener('close',()=>{pendingMerge=null});
+$('#bk-merge').addEventListener('click',()=>$('#f-merge').click());
+$('#f-merge').addEventListener('change',e=>{const f=e.target.files[0];if(f)previewMerge(f);e.target.value=''});
+$('#bk-check').addEventListener('click',()=>$('#f-check').click());
+$('#f-check').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const p=await readPortabilityFile(f);toast('Readable backup: '+(p.exportedOn||'unknown date')+' · '+p.state.items.length+' freebies · '+p.state.deadlines.length+' deadlines.')}catch{toast('Invalid or unreadable backup.')}});
 $('#bk-import').addEventListener('click',()=>$('#f-backup').click());
 $('#f-backup').addEventListener('change',e=>{const f=e.target.files[0];if(f)importBackup(f);e.target.value=''});
 $('#csv-import').addEventListener('click',()=>$('#f-csv').click());
 $('#f-csv').addEventListener('change',e=>{const f=[...e.target.files];if(f.length)importCSVFiles(f);e.target.value=''});
-$('#csv-export').addEventListener('click',exportCSV);
+$('#csv-export').addEventListener('click',()=>exportCSV());
+$('#csv-filtered').addEventListener('click',()=>{const list=filtered().filter(x=>!hiddenItem(x));if(list.length)exportCSV(list,'visible');else toast('No visible results to export.')});
+$('#csv-progress').addEventListener('click',()=>exportCSV(S.items.filter(x=>x.status==='In progress'||x.status==='Claimed'),'progress'));
+$('#ics-confirmed').addEventListener('click',()=>{const t=ics(dls.filter(x=>x.state!=='Passed'&&x.conf==='Confirmed'));if(t)download('freebies-scout-confirmed-deadlines.ics',t,'text/calendar')});
 $('#reset-progress').addEventListener('click',()=>{if(!confirm('Set every freebie back to To do and clear all your notes?'))return;for(const x of S.items){x.status='To do';x.note=''}save();renderAll();toast('Progress reset.')});
 $('#reset-all').addEventListener('click',()=>{if(!confirm('Remove your own items, edits, notes and progress, and restore the built-in list? Export a backup first if you might want them.'))return;const ui0=S.ui;fresh();S.ui=ui0;save();renderAll();toast('Everything is back to the built-in list.')});
 const strip=$('#strip');
