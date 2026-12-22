@@ -115,10 +115,16 @@ Today includes a deadline view. Explore includes leads and PC games. Saved keeps
 
 ## Phase 9 appearance
 
-Red is the primary action color, paired with charcoal, warm white and neutral graphite. Green denotes completion or a successful check; amber denotes time-sensitive information. More → Appearance offers Auto, Light and Dark themes and Comfortable or Compact display density. Both preferences stay in the private browser UI state and backup. The updated compass icon is included in the offline install assets.
+Appearance offers Auto, Light and Dark themes and Comfortable or Compact display density. Both preferences stay in the private browser UI state and backup. Phase 11 restores the classic ticket-book red-and-gold identity.
 
 ## Phase 10 — Cross-device portability
 
 In More, **Merge backup** adds new records from a private backup and previews conflicting records or deletion markers. Keep this device's version by default or explicitly choose the backup version for each conflict. A safety download is made before saving. Records match by normalized name or deadline description; ambiguous duplicate names must be reviewed first. Local appearance, filters and weekly focus stay on this device. Dismissals and compatible activity history merge; earlier backups remain readable. Restore backup still replaces progress. Check backup file validates the structure without importing. Transfer the file manually through a private Google Drive folder; there is no automatic upload or synchronization.
 
 Export the visible Saved results, tracked application progress or the complete catalog as CSV, including application stages and manually entered savings/skills. Confirmed-only calendar export retains stable event IDs and filters repeated IDs; each calendar app decides how repeated imports are handled. Data review flags likely duplicates, past deadlines and official links reported missing by the latest available checks; it does not automatically delete or contact private URLs.
+
+## Phase 11 — Final optimization and maintenance
+
+The classic ticket-red header (#D93A26), golden Top Picks (#FFCC29), blue useful tickets, original ticket icon and Today deadline strip return in both light and dark themes. The same deadline strip moves to the Deadlines screen when needed; the five-tab navigation, search, Action Center, analytics and portability features remain. No external font dependency. Offline status is visible, reconnect refreshes feeds, and duplicate overlapping fetch attempts are guarded.
+
+For routine maintenance: check More → Daily leads robot weekly for repeated failures, export a dated backup every two weeks and before switching devices, review flagged records monthly, and verify official eligibility and dates before applying. Do not remove quiet feeds based on one or two runs. If a deployment breaks functionality, revert its PR and allow Pages to republish. Use the GitHub Actions Checks workflow for regression verification.

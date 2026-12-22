@@ -75,7 +75,21 @@ try{
     for(const tab of ['today','leads','games','freebies','analytics','deadlines','more']){
       await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden");
       assert.equal(await ev("document.querySelectorAll('.tabs a').length"),5);
-      const overflow=await ev("Array.from(document.querySelectorAll('.tabs a,.finder,section[id^=v-]:not([hidden]) .tc,section[id^=v-]:not([hidden]) .ld,section[id^=v-]:not([hidden]) .panel')).filter(x=>x.getBoundingClientRect().right>innerWidth+2).map(x=>x.className).slice(0,4)");
+      assert.equal(await ev("getComputedStyle(document.querySelector('.top')).backgroundColor"),'rgb(217, 58, 38)');
+      assert.equal(await ev("document.getElementById('hero-summary').hidden"),tab!=='today');
+      if(tab==='today'){
+        assert.equal(await ev("document.getElementById('duewrap').parentElement.id"),'hero-deadlines');
+        assert.equal(await ev("getComputedStyle(document.querySelector('.stat:first-child')).backgroundColor"),'rgb(255, 204, 41)');
+        assert.ok(await ev("document.querySelector('#hero-summary .stat').getBoundingClientRect().width>0"));
+      }
+      if(tab==='deadlines')assert.equal(await ev("document.getElementById('duewrap').parentElement.id"),'deadline-strip-host');
+      if(tab==='freebies'){
+        await ev("(()=>{const q=document.getElementById('q');q.value='';q.dispatchEvent(new Event('input',{bubbles:true}));document.querySelector('[data-lv=cards]').click()})()");
+        await until("!!document.querySelector('.f-T .stub')");
+        assert.equal(await ev("getComputedStyle(document.querySelector('.f-T .stub')).backgroundColor"),'rgb(255, 204, 41)');
+      }
+
+      const overflow=await ev("Array.from(document.querySelectorAll('.tabs a,.finder,#hero-summary:not([hidden]) .stat,section[id^=v-]:not([hidden]) .tc,section[id^=v-]:not([hidden]) .ld,section[id^=v-]:not([hidden]) .panel')).filter(x=>x.getBoundingClientRect().right>innerWidth+2).map(x=>x.className).slice(0,4)");
       assert.deepEqual(overflow,[],tab+' width '+width+' '+JSON.stringify(overflow));
     }
     console.log('PASS: five-tab layout and seven routes at '+width+'px');
@@ -85,7 +99,7 @@ try{
     await ev("document.querySelector('[data-theme-set="+theme+"]').click()");
     assert.equal(await ev("document.documentElement.dataset.theme"),theme);
     assert.equal(await ev("getComputedStyle(document.documentElement).getPropertyValue('--bg').trim().toLowerCase()"),theme==='light'?'#faf9f6':'#191b20');
-    assert.equal(await ev("getComputedStyle(document.documentElement).getPropertyValue('--red').trim().toLowerCase()"),'#b91c1c');
+    assert.equal(await ev("getComputedStyle(document.documentElement).getPropertyValue('--red').trim().toLowerCase()"),'#d93a26');
   }
   const relaxed=await ev("getComputedStyle(document.querySelector('#v-more .panel')).padding");
   await ev("document.querySelector('[data-density-set=compact]').click()");
@@ -98,7 +112,7 @@ try{
   assert.equal(await ev("document.querySelector('[data-density-set=compact]').getAttribute('aria-pressed')"),'true');
   await ev("document.querySelector('[data-density-set=comfortable]').click();document.querySelector('[data-theme-set=auto]').click()");
   assert.equal(await ev(saved+".ui.density"),'comfortable');
-  console.log('PASS: red identity in both themes, accessible density controls and persistence across reload');
+  console.log('PASS: classic red-and-gold identity in both themes, accessible density controls and persistence across reload');
   await send('Emulation.clearDeviceMetricsOverride');
   await ev("(()=>{const q=document.getElementById('everywhere');q.value='Fixture';q.dispatchEvent(new Event('input'))})()");
   await until("['edit','edd','lsave'].every(k=>document.querySelector('#matches [data-'+k+']'))");
@@ -131,7 +145,7 @@ try{
   let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
   assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
   assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').fit"),'N');assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').note"),'My choice');assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture dismissed engineering course')")));console.log('PASS: progress survives reload, edited fit and dismissed lead preserved');
-  await until("caches.open('freebies-scout-2026-12-22-p10').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
+  await until("caches.open('freebies-scout-2026-12-22-p11').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
   oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");

@@ -49,3 +49,11 @@ The app calculates an estimated match score locally. The unchecked robot feed is
 ## Topic coverage
 
 Keep source topic keys stable (`career`, `ai`, `data`, `business`, `creative`, `engineering`, `agriculture`, `local`, `travel`, `gaming`, `other`). `lead-topics.mjs` and the embedded browser topic classifier share the same classification rules; tests enforce compatible coverage. URLs and provider source names stay stable. New source health is visible in More; a quiet valid result is not a failure. `--dry-run --expanded-only` probes the latest expanded sources without writing or notification.
+
+
+## Phase 11 maintenance policy
+
+- The original vivid ticket-book identity is intentional; keep the red header (#D93A26), golden Top Picks (#FFCC29), blue useful stubs and ticket icon. Preserve both theme and density preferences. Do not replace the identity with a muted generic dashboard.
+- Today uses the same live deadline strip as Deadlines; route moves the existing element rather than creating duplicate IDs. Tests verify the colors and placement on mobile and desktop.
+- Review source history weekly and look for repeated failures or sustained low contribution before tuning. At final audit, 59 of 62 sources responded, six contributed, and only two runs were retained. More observations are needed before changes to quiet sources. Keep the existing schedule and Telegram configuration.
+- Export private backups periodically. Merging is explicit, on-device and conflict-reviewed; restore still replaces state. Use fixture data only for tests. Monitor Checks and Pages after changes; rollback by reverting the affected PR, never by clearing browser storage.
