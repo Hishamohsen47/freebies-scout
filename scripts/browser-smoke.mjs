@@ -117,10 +117,21 @@ try{
   assert.ok(result.prompts[0].includes('2026-12-21')&&result.prompts[0].includes('2 freebies, 1 deadlines'));assert.ok(result.prompts[1].includes('Download a backup'));assert.equal(result.record.note,'keep this note');assert.equal(result.record.status,'Claimed');assert.deepEqual(result.deleted.deadlines,['removed deadline']);
   let downloaded=false;for(let i=0;i<50;i++){if((await readdir(downloads)).some(n=>n.startsWith('freebies-scout-before-restore')&&n.endsWith('.json'))){downloaded=true;break}await pause(200)}assert.ok(downloaded,'Pre-restore backup file missing');
   console.log('PASS: real-browser backup date/count preview, pre-restore download, status and deletion markers');
+  await ev("(()=>{const b={items:[{name:'Fixture SQL',id:'other-sql',note:'phone note',status:'To do'},{name:'Fixture additional device record',id:'extra-phone',note:'phone only'}],deadlines:[],deleted:{items:[],deadlines:[]}};const t=new DataTransfer();t.items.add(new File([JSON.stringify(b)],'merge.json'));const f=document.getElementById('f-merge');f.files=t.files;f.dispatchEvent(new Event('change'))})()");
+  await until("document.getElementById('dlg-merge').open");
+  assert.ok(await ev("document.getElementById('merge-summary').textContent.includes('1 new records, 1 conflicts')"));
+  assert.ok(await ev("document.getElementById('merge-conflicts').textContent.includes('phone note')"));
+  await ev("document.getElementById('merge-form').requestSubmit()");
+  await until(saved+".items.some(x=>x.id==='extra-phone')");
+  assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
+  assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').status"),'Claimed');
+  assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));
+  console.log('PASS: cross-device merge previews conflicts, keeps local choice, adds new records and retains deletions');
+
   let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
   assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
   assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').fit"),'N');assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').note"),'My choice');assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture dismissed engineering course')")));console.log('PASS: progress survives reload, edited fit and dismissed lead preserved');
-  await until("caches.open('freebies-scout-2026-12-22-p9').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
+  await until("caches.open('freebies-scout-2026-12-22-p10').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
   oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");

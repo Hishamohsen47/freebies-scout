@@ -8,7 +8,7 @@ test('red identity is shared by the workspace and install theme',()=>{
   assert.match(html,/--bg:#191B20/i);
   assert.equal(manifest.theme_color.toLowerCase(),'#191b20');
   assert.match(html,/class="brand-mark"/);
-  assert.match(sw,/freebies-scout-2026-12-22-p9/);
+  assert.match(sw,/freebies-scout-\d{4}-\d{2}-\d{2}-p\d+/);
 });
 test('density preference is available and persisted with UI state',()=>{
   assert.match(html,/data-density-set="compact"/);

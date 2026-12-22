@@ -72,3 +72,7 @@ A private Today action queue groups verified auto picks, confirmed deadlines, pr
 ## Phase 7 — Analytics and adaptive intelligence
 
 Private dashboard in More with monthly distinct recorded actions, retained lead counts, manually recorded savings and skill labels, current status counts, source contribution and local outcomes. Local signal profile learns from explicit actions and dismissals; the ranking adjustment is bounded at ±10 and can be disabled. Base confidence and auto-save rules remain unchanged. New metadata is compatible with old backup envelopes. No historical activity is invented and no device analytics are sent to GitHub or Telegram.
+
+## Phase 10 — Cross-device continuity
+
+Local backup merge with per-record conflict choices, deletion protection, collision-safe incoming IDs, mapped activity history, and a pre-merge safety export. File checks and backup age, manual private Drive transfer, filtered/progress CSV exports, confirmed calendar export and advisory catalog review. Existing full restore retained; automatic cloud sync remains out of scope.
