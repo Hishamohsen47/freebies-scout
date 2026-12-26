@@ -14,10 +14,10 @@
 /* A book of admission tickets: every freebie is a ticket with a coloured stub, a serial number and a stamp once claimed.
    White ground, ink #16171b, ticket red #d93a26, gold #ffcc29 top picks, sky #a8d8ff useful, paper grey for the rest.
    Barlow Condensed for titles, dates and numbers + Barlow for text (system fallbacks offline). */
-:root{color-scheme:light;--bg:#ffffff;--ink:#16171b;--mute:#5a5d65;--line:#e3e0d8;--card:#ffffff;--soft:#f5f3ee;--red:#d93a26;--focus:#1557d6;--open:#1f7a3d;--warn:#a3290f;--relc:#d93a26;--paper:#ece9e2;
+:root{color-scheme:light;--bg:#faf9f6;--ink:#15161a;--mute:#555963;--line:#e4e0d6;--card:#ffffff;--soft:#f3f0e9;--red:#d93a26;--focus:#1557d6;--open:#19763a;--warn:#a3290f;--relc:#c92d1b;--paper:#eeebe3;
   --cond:"Barlow Condensed","Roboto Condensed","Arial Narrow",sans-serif;--text:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--navh:0px}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111215;--ink:#f1efe9;--mute:#a8aab1;--line:#2c2e34;--card:#1a1b1f;--soft:#22242a;--red:#8f2416;--focus:#93b9ff;--open:#2f9d57;--warn:#ff9a85;--relc:#ff8f7d}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#111215;--ink:#f1efe9;--mute:#a8aab1;--line:#2c2e34;--card:#1a1b1f;--soft:#22242a;--red:#8f2416;--focus:#93b9ff;--open:#2f9d57;--warn:#ff9a85;--relc:#ff8f7d}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1014;--ink:#f3f1eb;--mute:#a6aab4;--line:#2a2d35;--card:#181a20;--soft:#20232b;--red:#9e2a1b;--focus:#8eb4ff;--open:#34b364;--warn:#ff9a85;--relc:#ff8d7a}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1014;--ink:#f3f1eb;--mute:#a6aab4;--line:#2a2d35;--card:#181a20;--soft:#20232b;--red:#9e2a1b;--focus:#8eb4ff;--open:#34b364;--warn:#ff9a85;--relc:#ff8d7a}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--text);overflow-x:clip;padding-bottom:var(--navh)}
@@ -86,7 +86,9 @@ textarea{min-height:84px;resize:vertical;line-height:1.45}
 .filters[open]>summary::before{content:'▾'}
 .filters>summary b{background:var(--ink);color:var(--bg);border-radius:999px;padding:0 8px;font-size:13px}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
-.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:600 15px var(--text);cursor:pointer;white-space:nowrap}
+.chip{min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--ink);font:600 15px var(--text);cursor:pointer;white-space:nowrap;transition:background .15s ease,border-color .15s ease,transform .12s ease}
+.chip:hover{border-color:#c9c4b8;transform:translateY(-1px)}
+.chip:active{transform:scale(.97)}
 .chip span{color:var(--mute);font-weight:500;margin-left:2px}
 .chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .chip[aria-pressed=true] span{color:inherit;opacity:.75}
@@ -98,7 +100,12 @@ textarea{min-height:84px;resize:vertical;line-height:1.45}
 .tog{display:inline-flex;align-items:center;gap:8px;font-size:15px;cursor:pointer;min-height:40px}
 .tog input{width:20px;height:20px;min-height:0;accent-color:var(--red)}
 .wall{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px;align-items:start}
-.tk{display:grid;grid-template-columns:var(--stub) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative}
+.tk{display:grid;grid-template-columns:var(--stub) minmax(0,1fr);background:var(--card);border:1px solid var(--line);border-radius:12px;position:relative;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+.tk:hover{transform:translateY(-2px);box-shadow:0 8px 22px #00000014;border-color:#d0cbc0}
+.due{transition:transform .16s ease,box-shadow .16s ease}
+.due:hover{transform:translateY(-2px);box-shadow:0 8px 22px #00000024}
+@media (prefers-reduced-motion:reduce){.tk,.due,.chip,.inst,.nav button{transition:none!important}.tk:hover,.due:hover{transform:none}}
+:root[data-theme=dark] .tk:hover{box-shadow:0 8px 22px #0000004d;border-color:#444854}
 .stub{position:relative;display:flex;flex-direction:column;gap:6px;padding:14px 8px 14px 10px;background:var(--paper);color:#17181c;border-right:2px dashed #17181c55;border-radius:12px 0 0 12px}
 .f-T .stub{background:#ffcc29}.f-U .stub{background:#a8d8ff}.f-X .stub{background:#ffd3cc}
 .fit{font:700 19px/1.02 var(--cond)}

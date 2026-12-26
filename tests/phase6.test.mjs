@@ -7,8 +7,8 @@ const checked={name:'Power BI data analytics course',category:'Courses',what:'Fr
 const raw={id:'r',title:'Free SQL data analytics course in Egypt',tag:'Course',summary:'Apply now',firstSeen:today,link:'https://publisher.example/course',topic:'data'};
 const build=(extra={})=>buildNotifications({today,scout:{items:[checked]},leadsDoc:{leads:[raw]},...extra});
 test('server and browser share exactly the same scoring logic',()=>{
- const html=readFileSync(new URL('../index.html',import.meta.url),'utf8');
- const module=readFileSync(new URL('../robot/scoring.mjs',import.meta.url),'utf8');
+ const html=readFileSync(new URL('../index.html',import.meta.url),'utf8').replace(/\r\n/g,'\n');
+ const module=readFileSync(new URL('../robot/scoring.mjs',import.meta.url),'utf8').replace(/\r\n/g,'\n');
  assert.equal(module.split('\n\nexport {')[0].trim(),html.split('/* SCORING START */')[1].split('/* SCORING END */')[0].trim());
 });
 test('verified top picks, priority review and milestone deadlines are separate',()=>{
