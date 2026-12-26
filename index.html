@@ -1514,7 +1514,7 @@ load();applyTheme();
 $('#foot2').textContent=FLAVOR==='site'?'Hosted version · installs as an app · works offline':'Offline file version · keep this file to keep the app';
 route();renderAll();
 if(!canSave)note(rawRecovery?'Stored progress could not be read. It has been preserved. Open More to download damaged storage or restore a backup.':'This browser won\'t let the app save here. Your changes last until you close it; use Export backup to keep them.','warn');
-else note(flash||'Saved on this device. No account, no Claude needed.','ok');
+else note(flash||'Saved on this device.','ok');
 if(ONLINE_APP){loadLeads();loadScout();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}
 incoming();
 setTimeout(maybeGW,1200);
