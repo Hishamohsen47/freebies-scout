@@ -10,14 +10,17 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="mobile-web-app-capable" content="yes">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap">
 <style>
 /* A book of admission tickets: every freebie is a ticket with a coloured stub, a serial number and a stamp once claimed.
    White ground, ink #16171b, ticket red #d93a26, gold #ffcc29 top picks, sky #a8d8ff useful, paper grey for the rest.
    Barlow Condensed for titles, dates and numbers + Barlow for text (system fallbacks offline). */
-:root{color-scheme:light;--bg:#faf9f6;--ink:#15161a;--mute:#555963;--line:#e4e0d6;--card:#ffffff;--soft:#f3f0e9;--red:#d93a26;--focus:#1557d6;--open:#19763a;--warn:#a3290f;--relc:#c92d1b;--paper:#eeebe3;
+:root{color-scheme:light;--bg:#ffffff;--ink:#16171b;--mute:#5a5d65;--line:#e3e0d8;--card:#ffffff;--soft:#f5f3ee;--red:#d93a26;--focus:#1557d6;--open:#1f7a3d;--warn:#a3290f;--relc:#d93a26;--paper:#ece9e2;
   --cond:"Barlow Condensed","Roboto Condensed","Arial Narrow",sans-serif;--text:Barlow,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--navh:0px}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0f1014;--ink:#f3f1eb;--mute:#a6aab4;--line:#2a2d35;--card:#181a20;--soft:#20232b;--red:#9e2a1b;--focus:#8eb4ff;--open:#34b364;--warn:#ff9a85;--relc:#ff8d7a}}
-:root[data-theme=dark]{color-scheme:dark;--bg:#0f1014;--ink:#f3f1eb;--mute:#a6aab4;--line:#2a2d35;--card:#181a20;--soft:#20232b;--red:#9e2a1b;--focus:#8eb4ff;--open:#34b364;--warn:#ff9a85;--relc:#ff8d7a}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#111215;--ink:#f1efe9;--mute:#a8aab1;--line:#2c2e34;--card:#1a1b1f;--soft:#22242a;--red:#8f2416;--focus:#93b9ff;--open:#2f9d57;--warn:#ff9a85;--relc:#ff8f7d}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#111215;--ink:#f1efe9;--mute:#a8aab1;--line:#2c2e34;--card:#1a1b1f;--soft:#22242a;--red:#8f2416;--focus:#93b9ff;--open:#2f9d57;--warn:#ff9a85;--relc:#ff8f7d}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--text);overflow-x:clip;padding-bottom:var(--navh)}
