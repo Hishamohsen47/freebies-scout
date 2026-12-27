@@ -271,10 +271,10 @@ dialog form{display:flex;flex-direction:column;gap:12px;padding:20px}
 .verified-list li{border:1px solid var(--line);border-radius:12px;padding:12px}
 .verified-list li p{margin:6px 0}
 /* Responsive ticket-book workspace — classic red and gold */
-:root{--brand:#D93A26;--gold:#FFCC29;--header:#D93A26;--bg:#FAF9F6;--card:#FFFFFF;--ink:#191B20;--mute:#525866;--line:#E3E0D8;--soft:#F5F3EE;--red:#D93A26;--accent:#A3290F;--accent-soft:#FFE2DA;--open:#12704D;--success:#16865B;--warn:#9F261C;--relc:#A24B06;--focus:#2563EB;--info:#2563EB;--text:system-ui,"Segoe UI",sans-serif;--cond:"Roboto Condensed","Arial Narrow","Segoe UI",system-ui,sans-serif}
+:root{--brand:#D93A26;--gold:#FFCC29;--header:#D93A26;--bg:#FAF9F6;--card:#FFFFFF;--ink:#191B20;--mute:#525866;--line:#E3E0D8;--soft:#F5F3EE;--red:#D93A26;--accent:#A3290F;--accent-soft:#FFE2DA;--open:#12704D;--success:#16865B;--warn:#9F261C;--relc:#A24B06;--focus:#2563EB;--info:#2563EB;--text:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--cond:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 :root[data-theme=dark]{--bg:#191B20;--card:#25282F;--ink:#FAF9F6;--mute:#BDC3CE;--line:#41454F;--soft:#30343C;--red:#D93A26;--accent:#FFB09E;--accent-soft:#49292C;--open:#12704D;--success:#72D5AC;--warn:#FFADA6;--relc:#F6BD72;--focus:#93B9FF;--info:#93B9FF}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#191B20;--card:#25282F;--ink:#FAF9F6;--mute:#BDC3CE;--line:#41454F;--soft:#30343C;--red:#D93A26;--accent:#FFB09E;--accent-soft:#49292C;--open:#12704D;--success:#72D5AC;--warn:#FFADA6;--relc:#F6BD72;--focus:#93B9FF;--info:#93B9FF}}
-.top,body.slim .top{background:var(--header);border-top:0;padding-block:24px}.head{align-items:center;gap:18px}.head h1,body.slim h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.9px}.head h1{display:flex;align-items:center;gap:9px}.brand-mark{width:39px;height:39px;flex:none;object-fit:contain;border-radius:10px}
+.top,body.slim .top{background:var(--header);border-top:0;padding-block:24px}.head{align-items:center;gap:18px}.head h1,body.slim h1{font-size:clamp(28px,4vw,42px);letter-spacing:-.03em}.head h1{display:flex;align-items:center;gap:10px}.brand-mark{width:40px;height:40px;flex:none;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.22))}
 .finder{position:relative;flex:1;max-width:540px}.finder input{width:100%;border-radius:12px;background:#fff;color:#191B20;border:0;padding:12px 16px;font-size:16px}.finder input::placeholder{color:#525866}
 #matches{position:absolute;top:calc(100% + 6px);left:0;right:0;background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:0 16px 38px #191B2026;z-index:45;padding:12px;border-radius:14px;max-height:60vh;overflow:auto}
 #matches strong{color:var(--accent);display:block;padding:6px}#matches button{display:block;text-align:start;background:none;color:inherit;border:0;padding:10px;min-height:44px;width:100%;font:inherit;cursor:pointer;border-radius:8px}#matches button:hover,#matches button:focus{background:var(--soft)}
@@ -337,6 +337,24 @@ h2,h3,h4{letter-spacing:-.025em}
 #connection-status{margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-inline-start:4px solid var(--gold);border-radius:8px;background:var(--card);color:var(--ink);font-size:14px}
 @media(max-width:760px){#hero-summary .figs{margin-top:14px;gap:8px}#hero-summary .stat{padding:10px 12px}#hero-summary .stat b{font-size:26px}#hero-deadlines .duehead{margin-top:12px}#hero-deadlines .due{min-height:100px}#hero-deadlines .dt{padding:8px 10px}#hero-deadlines .dd b{font-size:30px}#hero-deadlines .dt h3{font-size:16px}#hero-deadlines .dt p{font-size:13px}}
 
+/* UI/UX polish: card hover lift, search shortcut hint, danger zone, toast safety, mobile FAB */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  .tc,.ld,.stat{transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease}
+  .tc:hover,.ld:hover{transform:translateY(-1px);box-shadow:0 6px 18px #191B2012;border-color:color-mix(in srgb,var(--accent) 32%,var(--line))}
+  .stat:hover{transform:translateY(-1px);box-shadow:0 6px 16px #191B2018}
+}
+.finder-kbd{position:absolute;right:12px;top:50%;transform:translateY(-50%);pointer-events:none;font:700 12px/1 var(--text);color:#525866;background:#F5F3EE;border:1px solid #E3E0D8;border-radius:6px;padding:4px 7px}
+.finder input:not(:placeholder-shown)+.finder-kbd,.finder input:focus+.finder-kbd{opacity:0}
+@media(max-width:760px){.finder-kbd{display:none}}
+.panel.danger-zone{border-inline-start:4px solid var(--warn)}
+.panel.danger-zone>details>summary{cursor:pointer;font-weight:600;color:var(--warn);list-style:none;display:flex;align-items:center;gap:6px}
+.panel.danger-zone>details>summary::before{content:"▸";display:inline-block;transition:transform .15s}
+.panel.danger-zone>details[open]>summary::before{transform:rotate(90deg)}
+#toast{cursor:pointer;bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + var(--navh))}
+#fab-add{position:fixed;right:16px;bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + var(--navh));z-index:40;width:52px;height:52px;border-radius:50%;border:0;background:var(--red);color:#fff;font:700 28px/1 var(--text);display:none;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(217,58,38,.4);cursor:pointer}
+#fab-add:hover{background:#9F1717}
+@media(max-width:760px){#fab-add{display:flex}}
+
 </style>
 </head>
 <body>
@@ -344,10 +362,10 @@ h2,h3,h4{letter-spacing:-.025em}
   <div class="wrap">
     <div class="head">
       <div>
-        <h1><img class="brand-mark" src="icon-192.png" width="39" height="39" alt="">Freebies Scout</h1>
+        <h1><svg class="brand-mark" viewBox="0 0 64 64" width="44" height="44" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="16" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".28" stroke-width="1.5"/><g transform="translate(32 32) rotate(-14) translate(-32 -32)"><path d="M12 20a3 3 0 0 1 3-3h34a3 3 0 0 1 3 3v6a5.5 5.5 0 0 0 0 12v6a3 3 0 0 1-3 3H15a3 3 0 0 1-3-3v-6a5.5 5.5 0 0 0 0-12z" fill="#FFCC29" stroke="#16171B" stroke-width="2.6" stroke-linejoin="round"/><line x1="25" y1="19" x2="25" y2="45" stroke="#16171B" stroke-width="2.2" stroke-dasharray="3.5 3.5" stroke-linecap="round"/><path d="M18.5 28.4l1.1 2.2 2.4.35-1.75 1.7.41 2.4-2.16-1.14-2.16 1.14.41-2.4-1.75-1.7 2.4-.35z" fill="#16171B"/></g></svg>Freebies Scout</h1>
         
       </div>
-      <div class="finder"><input type="search" id="everywhere" autocomplete="off" placeholder="Search saved items, leads and deadlines" aria-label="Search all sections"><div id="matches" hidden></div></div>
+      <div class="finder"><input type="search" id="everywhere" autocomplete="off" placeholder="Search saved items, leads and deadlines" aria-label="Search all sections"><kbd class="finder-kbd" aria-hidden="true">/</kbd><div id="matches" hidden></div></div>
       <button type="button" class="inst" id="install" hidden>Install as app</button>
     </div>
     
@@ -422,17 +440,14 @@ h2,h3,h4{letter-spacing:-.025em}
         </div>
         <div class="panel">
           <h3>Back up your progress</h3>
-          <p>Your statuses, notes and edits are saved only in this browser. Export a backup now and then, and always before you clear browser data or change phones. Upload the downloaded file to a private Google Drive folder if you want an online copy. To combine progress, export on one device, transfer the file through a private Google Drive folder, then choose Merge backup on the other. <a href="https://drive.google.com/" target="_blank" rel="noopener">Open Google Drive ↗</a>. <span id="lastbk"></span></p>
-          <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Restore backup</button><button type="button" class="btn o" id="bk-merge">Merge backup</button><button type="button" class="btn o" id="bk-check">Check backup file</button><button type="button" class="btn o" id="bk-recover" hidden>Download damaged storage</button></div>
+          <p>Progress is saved only in this browser. Export a backup before clearing data or switching devices, and store it in a private folder such as <a href="https://drive.google.com/" target="_blank" rel="noopener">Google Drive ↗</a>. Use <b>Merge backup</b> to combine two devices. <span id="lastbk"></span></p>
+          <div class="row"><button type="button" class="btn" id="bk-export">Export backup</button><button type="button" class="btn o" id="bk-import">Restore backup</button><button type="button" class="btn o" id="bk-merge">Merge backup</button><button type="button" class="btn o" id="bk-check">Check file</button><button type="button" class="btn o" id="bk-recover" hidden>Download damaged storage</button></div>
         </div>
         <div class="panel">
           <h3>Daily leads robot</h3>
-          <p id="robot-status">Leads come from a free robot that runs once a day on GitHub. It only works in the hosted version of this app.</p>
+          <p id="robot-status">Leads refresh once a day via GitHub Actions on the hosted version of this app.</p>
           <ul class="src" id="robot-src"></ul>
-        </div>
-        <div class="panel">
-          <h3>Checked updates from Claude</h3>
-          <p id="scout-status">Any Claude account connected to your GitHub can send checked finds to the app through scout.json. See CLAUDE.md in your repository.</p>
+          <p id="scout-status" style="font-size:14px;color:var(--mute);margin-top:10px">Checked updates from <code>scout.json</code> also sync here automatically.</p>
         </div>
         <div class="panel">
           <h3>Import from a spreadsheet</h3>
@@ -447,15 +462,18 @@ h2,h3,h4{letter-spacing:-.025em}
           <p>Calendar export makes events with a reminder the day before (most calendar apps keep it). The spreadsheet export opens in Excel or Google Sheets.</p>
           <div class="row"><button type="button" class="btn o" id="ics-all2">Export calendar (.ics)</button><button type="button" class="btn o" id="csv-export">Export catalog (.csv)</button><button type="button" class="btn o" id="csv-progress">Export application progress (.csv)</button><button type="button" class="btn o" id="ics-confirmed">Confirmed deadlines only (.ics)</button></div>
         </div>
-        <div class="panel">
-          <h3>Data review</h3><p id="quality-summary"></p><details><summary>Review flagged records</summary><div id="quality-list"></div></details></div><div class="panel"><h3>Start over</h3>
-          <p>Reset progress sets every freebie back to To do and clears your notes. Reset everything also removes your own items and edits and restores the built-in list.</p>
-          <div class="row"><button type="button" class="btn d" id="reset-progress">Reset progress</button><button type="button" class="btn d" id="reset-all">Reset everything</button></div>
+        <div class="panel danger-zone">
+          <details>
+            <summary>Start over</summary>
+            <p style="margin-top:8px">Reset progress sets every freebie back to To do and clears your notes. Reset everything also removes your own items and edits and restores the built-in list.</p>
+            <div class="row"><button type="button" class="btn d" id="reset-progress">Reset progress</button><button type="button" class="btn d" id="reset-all">Reset everything</button></div>
+          </details>
         </div>
         <div class="panel">
           <h3>About this app</h3>
-          <p>Built-in data: your Claude sheet as of <span id="seedv"></span>. Dates marked <b>Expected</b> are estimates from past years, and offers change, so open the link before you act. Recurring dates (like International Museum Day) move to next year automatically.</p>
-          <p>Tips: press <b>/</b> to search. On your phone, share a link from any app to <b>Freebies Scout</b> to save it (installed version). Game giveaways come from <a href="https://www.gamerpower.com" target="_blank" rel="noopener">GamerPower.com</a>.</p>
+          <p>Built-in data: your Claude sheet as of <span id="seedv"></span>. Dates marked <b>Expected</b> are estimates from past years, so open the link before you act. Recurring dates move to next year automatically.</p>
+          <p>Tips: press <b>/</b> to search. On mobile, share a link to <b>Freebies Scout</b> to save it (installed version). Game giveaways come from <a href="https://www.gamerpower.com" target="_blank" rel="noopener">GamerPower.com</a>.</p>
+          <details style="margin-top:10px"><summary class="lnk" style="font-size:14px">Data review</summary><p id="quality-summary" style="margin-top:8px"></p><div id="quality-list"></div></details>
         </div>
       </div>
       <details class="lg" id="hist"><summary class="lnk" style="font-size:16px">History: what the scout found before the app went solo</summary><div id="lg"></div></details>
@@ -467,7 +485,8 @@ h2,h3,h4{letter-spacing:-.025em}
     </footer>
   </div>
 </main>
-<div id="toast" role="status" aria-live="polite" hidden><span id="toast-t"></span><button type="button" id="toast-u" hidden>Undo</button></div>
+<div id="toast" role="status" aria-live="polite" title="Click to dismiss" hidden><span id="toast-t"></span><button type="button" id="toast-u" hidden>Undo</button></div>
+<button type="button" id="fab-add" aria-label="Quick add freebie or deadline" title="Add">+</button>
 <input type="file" id="f-merge" accept=".json,application/json" hidden><input type="file" id="f-check" accept=".json,application/json" hidden>
 <dialog id="dlg-merge" aria-labelledby="merge-title"><form id="merge-form"><h2 id="merge-title">Review backup merge</h2><p id="merge-summary"></p><p>Keep this device’s version unless you explicitly choose the backup version. Preferences and weekly focus stay on this device. A safety backup will download before changes are saved.</p><div id="merge-conflicts" style="max-height:48vh;overflow:auto;display:grid;gap:12px"></div><div class="dact"><button type="button" class="btn o" data-close>Cancel</button><button type="submit" class="btn">Merge and save</button></div></form></dialog>
 <input type="file" id="f-backup" accept=".json,application/json" hidden>
@@ -1520,6 +1539,8 @@ route();renderAll();
 if(!canSave)note(rawRecovery?'Stored progress could not be read. It has been preserved. Open More to download damaged storage or restore a backup.':'This browser won\'t let the app save here. Your changes last until you close it; use Export backup to keep them.','warn');
 else note(flash||'Saved on this device.','ok');
 if(ONLINE_APP){loadLeads();loadScout();if('serviceWorker'in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});if(navigator.storage&&navigator.storage.persist)navigator.storage.persist().catch(()=>{})}
+$('#toast').addEventListener('click',e=>{if(e.target.id!=='toast-u')$('#toast').hidden=true});
+$('#fab-add').addEventListener('click',()=>{if(location.hash==='#deadlines')openDL(null);else openItem(null)});
 incoming();
 setTimeout(maybeGW,1200);
 })();
