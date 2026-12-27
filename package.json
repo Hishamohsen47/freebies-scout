@@ -10,6 +10,7 @@
   "scripts": {
     "test": "node --test",
     "health": "node scripts/check-health.mjs",
+    "check:sync": "node scripts/check-sync.mjs",
     "dry-run": "node robot/fetch-leads.mjs --dry-run",
     "dry-run:expanded": "node robot/fetch-leads.mjs --dry-run --expanded-only",
     "list-names": "node robot/list-names.mjs"
