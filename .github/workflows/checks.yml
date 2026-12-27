@@ -18,8 +18,11 @@ jobs:
         with:
           node-version: '24'
       - run: node --test
+      - run: node scripts/check-sync.mjs
       - run: |
           node --check sw.js
+          node --check scripts/check-health.mjs
+          node --check scripts/check-sync.mjs
           node --check robot/fetch-leads.mjs
           node --check robot/source-health.mjs
           node --check robot/lead-rules.mjs
