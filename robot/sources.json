@@ -86,6 +86,13 @@
       "min": 1,
       "must": "analyst|analytics|business intelligence|power bi|tableau|sql|supply chain|logistics|procurement|planner|inventory|data engineer|data scientist|machine learning|ai engineer|operations|marketing|creative|video editor|designer|materials engineer",
       "expanded": true
+    },
+    {
+      "name": "Hacker News (Show HN free AI & dev tools)",
+      "url": "https://hnrss.org/newest?q=Show+HN+free+OR+open+source+AI",
+      "tag": "Software",
+      "min": 1,
+      "topic": "ai"
     }
   ],
   "searches": [
@@ -444,6 +451,105 @@
       "topic": "ai",
       "tag": "Software",
       "must": "free|credits|tier|no credit card",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "site:firebase.blog (free OR credits OR challenge OR hackathon OR Gemini)",
+      "topic": "ai",
+      "tag": "Course",
+      "must": "free|credits|challenge|hackathon|gemini",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"free API credits\" OR \"free tokens\" OR \"startup credits\") (DeepSeek OR Gemini OR Groq OR OpenRouter OR Cloudflare)",
+      "topic": "ai",
+      "tag": "Software",
+      "must": "free|credits|tokens",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"data engineering\" OR dbt OR Snowflake OR Databricks OR BigQuery) (\"free certification\" OR \"exam voucher\" OR \"free course\")",
+      "topic": "data",
+      "tag": "Course",
+      "must": "free|voucher|certification|course",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"Paymob\" OR \"Fawry\" OR \"Bosta\" OR \"Mylerz\" OR \"Aramex\") (SME OR merchant OR startup) (free OR discount OR program) Egypt",
+      "topic": "business",
+      "tag": "Grant",
+      "must": "free|discount|program|grant",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "site:tiec.gov.eg (grant OR program OR startup OR competition OR registration)",
+      "topic": "business",
+      "tag": "Grant",
+      "must": "grant|program|startup|competition|registration|apply",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"depi.gov.eg\" OR \"nti.sci.eg\" OR \"iti.gov.eg\") (منحة OR تدريب OR تسجيل OR مبادرة)",
+      "topic": "data",
+      "tag": "Course",
+      "must": "منحة|تدريب|تسجيل|مبادرة",
+      "lang": "ar",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(Fujifilm OR Lightroom OR Photoshop) (\"free presets\" OR \"free LUT\" OR giveaway OR contest OR workshop)",
+      "topic": "creative",
+      "tag": "Software",
+      "must": "free|giveaway|contest|workshop",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(Godot OR Unity OR \"itch.io\") (\"free asset\" OR \"giveaway\" OR \"game jam\" OR \"free bundle\")",
+      "topic": "gaming",
+      "tag": "Software",
+      "must": "free|giveaway|jam|bundle",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"free\" OR \"giveaway\" OR \"open source\") (\"electronics\" OR \"PCB\" OR \"KiCad\" OR \"Arduino\" OR \"ESP32\") (course OR webinar OR kit)",
+      "topic": "engineering",
+      "tag": "Course",
+      "must": "free|giveaway|course|webinar",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"agri-food\" OR \"agritech\" OR \"smallholder\" OR \"potato\") (Egypt OR MENA) (grant OR funding OR program)",
+      "topic": "agriculture",
+      "tag": "Grant",
+      "must": "grant|funding|program|call",
+      "lang": "en",
+      "days": 30,
+      "min": 1
+    },
+    {
+      "q": "(\"GitHub Education\" OR \"free for developers\" OR \"lifetime deal\") (Supabase OR Firebase OR Vercel OR Cloudflare OR Notion)",
+      "topic": "ai",
+      "tag": "Software",
+      "must": "free|education|deal|credits",
       "lang": "en",
       "days": 30,
       "min": 1
