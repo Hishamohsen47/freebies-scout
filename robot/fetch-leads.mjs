@@ -221,7 +221,17 @@ const linkResults=await orderedFetch(checkedItems.slice(0,30),4,x=>checkOfficial
 const officialChecks=linkResults.filter(r=>r.ok&&r.value).map(r=>r.value);
 console.log('Official links: '+JSON.stringify(officialChecks.reduce((a,r)=>{a[r.state]=(a[r.state]||0)+1;return a},{})));
 for(const c of officialChecks.filter(c=>c.state==='missing'))console.log('Official link requires recheck: '+c.link+' (HTTP '+c.httpStatus+')');
-if(!dryRun)await writeFile(OUT, JSON.stringify({ updated: now, officialChecks, lastMessage: old.lastMessage || '', notificationLedger:old.notificationLedger||{}, sources, sourceHistory: appendSourceHistory(old.sourceHistory, now, sources), leads }, null, 1) + '\n');
+const nextHistory = appendSourceHistory(old.sourceHistory, now, sources);
+const chronicFailing = sources.filter(s => !s.ok).map(s => {
+  let streak = 0;
+  for (let i = nextHistory.length - 1; i >= 0; i--) {
+    const entry = (nextHistory[i].sources || []).find(x => x.name === s.name);
+    if (entry && !entry.ok) streak++; else break;
+  }
+  return { name: s.name, streak, error: s.error };
+}).filter(x => x.streak >= 5);
+if (chronicFailing.length) for (const f of chronicFailing) console.log(`CHRONIC FAILURE (${f.streak} runs): ${f.name} — ${f.error}`);
+if(!dryRun)await writeFile(OUT, JSON.stringify({ updated: now, officialChecks, lastMessage: old.lastMessage || '', notificationLedger:old.notificationLedger||{}, sources, sourceHistory: nextHistory, chronicFailing, leads }, null, 1) + '\n');
 console.log('Verification: '+JSON.stringify(leads.reduce((a,l)=>{const k=leadAvailability(l.verification,today);a[k]=(a[k]||0)+1;return a},{})));
 const added = report.reduce((a, r) => a + (r.added || 0), 0);
 console.log(`leads.json: ${leads.length} leads (${added} new today)`);
