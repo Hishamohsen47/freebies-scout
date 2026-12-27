@@ -1,0 +1,17 @@
+{
+  "name": "freebies-scout",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal offline-first freebies, deadlines and daily leads PWA (zero runtime dependencies).",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test",
+    "health": "node scripts/check-health.mjs",
+    "dry-run": "node robot/fetch-leads.mjs --dry-run",
+    "dry-run:expanded": "node robot/fetch-leads.mjs --dry-run --expanded-only",
+    "list-names": "node robot/list-names.mjs"
+  }
+}
