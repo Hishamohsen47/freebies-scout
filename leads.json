@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:16:05.915Z",
+ "updated": "2026-12-31T13:26:27.124Z",
  "officialChecks": [
   {
    "link": "https://sqlbolt.com/",
@@ -135,28 +135,28 @@
    "id": "Opportunity Desk",
    "name": "Opportunity Desk",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "leads": 11
   },
   {
    "id": "Opportunities for Africans",
    "name": "Opportunities for Africans",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "leads": 7
   },
   {
    "id": "Opportunities for Youth",
    "name": "Opportunities for Youth",
    "ok": true,
-   "added": 2,
-   "leads": 14
+   "added": 1,
+   "leads": 15
   },
   {
    "id": "Opportunities Circle",
    "name": "Opportunities Circle",
-   "ok": false,
-   "error": "response is not RSS or Atom",
+   "ok": true,
+   "added": 2,
    "leads": 6
   },
   {
@@ -164,14 +164,14 @@
    "name": "Scholars4Dev",
    "ok": true,
    "added": 3,
-   "leads": 6
+   "leads": 4
   },
   {
    "id": "Class Central",
    "name": "Class Central",
-   "ok": false,
+   "ok": true,
    "topic": "data",
-   "error": "HTTP 403",
+   "added": 0,
    "leads": 1
   },
   {
@@ -187,8 +187,8 @@
    "name": "Giveaway of the Day (free software)",
    "ok": true,
    "topic": "gaming",
-   "added": 0,
-   "leads": 2
+   "added": 1,
+   "leads": 3
   },
   {
    "id": "Remotive (remote data jobs)",
@@ -251,15 +251,15 @@
    "name": "Google News: scholarship Egyptians fully funded",
    "ok": true,
    "topic": "travel",
-   "added": 1,
+   "added": 0,
    "leads": 6
   },
   {
    "id": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
    "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-   "ok": false,
+   "ok": true,
    "topic": "data",
-   "error": "HTTP 429",
+   "added": 0,
    "leads": 1
   },
   {
@@ -275,8 +275,8 @@
    "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
    "ok": true,
    "topic": "data",
-   "added": 2,
-   "leads": 7
+   "added": 1,
+   "leads": 8
   },
   {
    "id": "Google News: \"supply chain\" OR logistics free course certificate",
@@ -284,22 +284,22 @@
    "ok": true,
    "topic": "data",
    "added": 0,
-   "leads": 6
+   "leads": 5
   },
   {
    "id": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
    "ok": true,
    "topic": "creative",
-   "added": 3,
-   "leads": 7
+   "added": 1,
+   "leads": 8
   },
   {
    "id": "Google News: Egypt startup OR \"small business\" grant applications open",
    "name": "Google News: Egypt startup OR \"small business\" grant applications open",
    "ok": true,
    "topic": "business",
-   "added": 2,
+   "added": 0,
    "leads": 8
   },
   {
@@ -323,7 +323,7 @@
    "name": "Google News (Arabic): تدريب مجاني التسجيل",
    "ok": true,
    "topic": "local",
-   "added": 2,
+   "added": 1,
    "leads": 13
   },
   {
@@ -331,23 +331,23 @@
    "name": "Google News (Arabic): منحة مجانية للمصريين",
    "ok": true,
    "topic": "travel",
-   "added": 3,
-   "leads": 29
+   "added": 0,
+   "leads": 28
   },
   {
    "id": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
    "ok": true,
    "topic": "data",
-   "added": 5,
-   "leads": 33
+   "added": 1,
+   "leads": 32
   },
   {
    "id": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
    "ok": true,
    "topic": "data",
-   "added": 2,
+   "added": 1,
    "leads": 13
   },
   {
@@ -355,7 +355,7 @@
    "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
    "ok": true,
    "topic": "data",
-   "added": 1,
+   "added": 0,
    "leads": 4
   },
   {
@@ -467,8 +467,8 @@
    "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
    "ok": true,
    "topic": "travel",
-   "added": 2,
-   "leads": 16
+   "added": 0,
+   "leads": 14
   },
   {
    "id": "Google News (Arabic): site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
@@ -507,8 +507,8 @@
    "name": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
    "ok": true,
    "topic": "ai",
-   "added": 1,
-   "leads": 8
+   "added": 2,
+   "leads": 9
   },
   {
    "id": "Google News: site:aws.amazon.com/blogs/training-and-certification (\"free\" OR voucher OR challenge OR credits)",
@@ -539,7 +539,7 @@
    "name": "Google News: site:jobs.ashbyhq.com (Egypt OR worldwide) (\"data analyst\" OR \"supply chain\" OR \"AI engineer\") remote",
    "ok": true,
    "topic": "career",
-   "added": 1,
+   "added": 0,
    "leads": 6
   },
   {
@@ -556,7 +556,7 @@
    "ok": true,
    "topic": "business",
    "added": 0,
-   "leads": 4
+   "leads": 3
   },
   {
    "id": "Google News (Arabic): site:agri.gov.eg (بطاطس OR مزارعين OR الزراعة) (تدريب OR ندوة OR مبادرة OR دعم)",
@@ -596,7 +596,7 @@
    "ok": true,
    "topic": "creative",
    "added": 2,
-   "leads": 2
+   "leads": 4
   },
   {
    "id": "Google News: site:polyhaven.com (CC0 OR free) (assets OR textures OR HDRI OR models)",
@@ -627,7 +627,7 @@
    "name": "Google News: (\"100% off\" OR \"90% off\" OR \"80% off\" OR \"free license\" OR \"lifetime deal\") (software OR app OR SaaS OR plugin)",
    "ok": true,
    "topic": "gaming",
-   "added": 1,
+   "added": 0,
    "leads": 5
   },
   {
@@ -699,7 +699,7 @@
    "name": "Google News: (Godot OR Unity OR \"itch.io\") (\"free asset\" OR \"giveaway\" OR \"game jam\" OR \"free bundle\")",
    "ok": true,
    "topic": "gaming",
-   "added": 1,
+   "added": 0,
    "leads": 9
   },
   {
@@ -708,7 +708,7 @@
    "ok": true,
    "topic": "engineering",
    "added": 1,
-   "leads": 11
+   "leads": 12
   },
   {
    "id": "Google News: (\"agri-food\" OR \"agritech\" OR \"smallholder\" OR \"potato\") (Egypt OR MENA) (grant OR funding OR program)",
@@ -728,445 +728,6 @@
   }
  ],
  "sourceHistory": [
-  {
-   "updated": "2026-12-24T12:45:05.917Z",
-   "sources": [
-    {
-     "id": "Opportunity Desk",
-     "name": "Opportunity Desk",
-     "ok": true,
-     "added": 1,
-     "leads": 10
-    },
-    {
-     "id": "Opportunities for Africans",
-     "name": "Opportunities for Africans",
-     "ok": true,
-     "added": 3,
-     "leads": 10
-    },
-    {
-     "id": "Opportunities for Youth",
-     "name": "Opportunities for Youth",
-     "ok": true,
-     "added": 0,
-     "leads": 37
-    },
-    {
-     "id": "Opportunities Circle",
-     "name": "Opportunities Circle",
-     "ok": true,
-     "added": 1,
-     "leads": 10
-    },
-    {
-     "id": "After School Africa",
-     "name": "After School Africa",
-     "ok": false,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Scholars4Dev",
-     "name": "Scholars4Dev",
-     "ok": true,
-     "added": 1,
-     "leads": 4
-    },
-    {
-     "id": "Class Central",
-     "name": "Class Central",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "SharewareOnSale (free software)",
-     "name": "SharewareOnSale (free software)",
-     "ok": true,
-     "added": 0,
-     "leads": 8
-    },
-    {
-     "id": "Giveaway of the Day (free software)",
-     "name": "Giveaway of the Day (free software)",
-     "ok": true,
-     "added": 0,
-     "leads": 9
-    },
-    {
-     "id": "Remotive (remote data jobs)",
-     "name": "Remotive (remote data jobs)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Remotive (remote supply chain jobs)",
-     "name": "Remotive (remote supply chain jobs)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "We Work Remotely",
-     "name": "We Work Remotely",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Canonical (Egypt-eligible jobs)",
-     "name": "Canonical (Egypt-eligible jobs)",
-     "ok": false,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Hire Hangar (Ashby Egypt-eligible remote jobs)",
-     "name": "Hire Hangar (Ashby Egypt-eligible remote jobs)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Darkroom (Ashby Egypt-eligible remote jobs)",
-     "name": "Darkroom (Ashby Egypt-eligible remote jobs)",
-     "ok": true,
-     "added": 0,
-     "leads": 2
-    },
-    {
-     "id": "Google News: Egypt free training registration",
-     "name": "Google News: Egypt free training registration",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: scholarship Egyptians fully funded",
-     "name": "Google News: scholarship Egyptians fully funded",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-     "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
-     "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
-     "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
-     "ok": true,
-     "added": 1,
-     "leads": 6
-    },
-    {
-     "id": "Google News: \"supply chain\" OR logistics free course certificate",
-     "name": "Google News: \"supply chain\" OR logistics free course certificate",
-     "ok": true,
-     "added": 0,
-     "leads": 3
-    },
-    {
-     "id": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
-     "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Google News: Egypt startup OR \"small business\" grant applications open",
-     "name": "Google News: Egypt startup OR \"small business\" grant applications open",
-     "ok": true,
-     "added": 0,
-     "leads": 4
-    },
-    {
-     "id": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
-     "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
-     "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News (Arabic): تدريب مجاني التسجيل",
-     "name": "Google News (Arabic): تدريب مجاني التسجيل",
-     "ok": true,
-     "added": 0,
-     "leads": 5
-    },
-    {
-     "id": "Google News (Arabic): منحة مجانية للمصريين",
-     "name": "Google News (Arabic): منحة مجانية للمصريين",
-     "ok": true,
-     "added": 0,
-     "leads": 3
-    },
-    {
-     "id": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
-     "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
-     "ok": true,
-     "added": 2,
-     "leads": 12
-    },
-    {
-     "id": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
-     "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
-     "ok": true,
-     "added": 0,
-     "leads": 4
-    },
-    {
-     "id": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
-     "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
-     "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
-     "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
-     "name": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
-     "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
-     "name": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
-     "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
-     "name": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
-     "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
-     "ok": true,
-     "added": 0,
-     "leads": 2
-    },
-    {
-     "id": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
-     "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
-     "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
-     "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
-     "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
-     "ok": true,
-     "added": 0,
-     "leads": 1
-    },
-    {
-     "id": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
-     "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-     "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-     "ok": true,
-     "added": 0,
-     "leads": 7
-    },
-    {
-     "id": "Google News (Arabic): site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
-     "name": "Google News (Arabic): site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:britishcouncil.org.eg arts open call OR application OR opportunity",
-     "name": "Google News: site:britishcouncil.org.eg arts open call OR application OR opportunity",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:cloud.google.com/blog/topics/training-certifications (\"free\" OR \"no-cost\" OR credits OR voucher)",
-     "name": "Google News: site:cloud.google.com/blog/topics/training-certifications (\"free\" OR \"no-cost\" OR credits OR voucher)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:developers.googleblog.com (\"free\" OR credits OR challenge OR workshop) AI",
-     "name": "Google News: site:developers.googleblog.com (\"free\" OR credits OR challenge OR workshop) AI",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
-     "name": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
-     "ok": true,
-     "added": 0,
-     "leads": 6
-    },
-    {
-     "id": "Google News: site:aws.amazon.com/blogs/training-and-certification (\"free\" OR voucher OR challenge OR credits)",
-     "name": "Google News: site:aws.amazon.com/blogs/training-and-certification (\"free\" OR voucher OR challenge OR credits)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:techcommunity.microsoft.com (\"Applied Skills\" OR \"Fabric\" OR \"Power BI\") (\"free\" OR challenge OR voucher)",
-     "name": "Google News: site:techcommunity.microsoft.com (\"Applied Skills\" OR \"Fabric\" OR \"Power BI\") (\"free\" OR challenge OR voucher)",
-     "ok": true,
-     "added": 0,
-     "leads": 2
-    },
-    {
-     "id": "Google News: site:itida.gov.eg (training OR scholarship OR freelancing) (register OR apply OR registration OR initiative)",
-     "name": "Google News: site:itida.gov.eg (training OR scholarship OR freelancing) (register OR apply OR registration OR initiative)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:jobs.ashbyhq.com (Egypt OR worldwide) (\"data analyst\" OR \"supply chain\" OR \"AI engineer\") remote",
-     "name": "Google News: site:jobs.ashbyhq.com (Egypt OR worldwide) (\"data analyst\" OR \"supply chain\" OR \"AI engineer\") remote",
-     "ok": true,
-     "added": 0,
-     "leads": 7
-    },
-    {
-     "id": "Google News: site:shopify.com (free OR grant OR credits) (merchant OR academy OR marketing)",
-     "name": "Google News: site:shopify.com (free OR grant OR credits) (merchant OR academy OR marketing)",
-     "ok": true,
-     "added": 0,
-     "leads": 2
-    },
-    {
-     "id": "Google News: site:facebook.com/business (Blueprint OR small business) (free OR webinar OR training)",
-     "name": "Google News: site:facebook.com/business (Blueprint OR small business) (free OR webinar OR training)",
-     "ok": true,
-     "added": 0,
-     "leads": 5
-    },
-    {
-     "id": "Google News (Arabic): site:agri.gov.eg (بطاطس OR مزارعين OR الزراعة) (تدريب OR ندوة OR مبادرة OR دعم)",
-     "name": "Google News (Arabic): site:agri.gov.eg (بطاطس OR مزارعين OR الزراعة) (تدريب OR ندوة OR مبادرة OR دعم)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:fao.org Egypt (farmers OR potato OR agriculture) (training OR workshop OR applications)",
-     "name": "Google News: site:fao.org Egypt (farmers OR potato OR agriculture) (training OR workshop OR applications)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:ansys.com (free OR webinar OR course) (simulation OR materials OR engineering)",
-     "name": "Google News: site:ansys.com (free OR webinar OR course) (simulation OR materials OR engineering)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:blogs.solidworks.com (free OR training OR webinar OR certification)",
-     "name": "Google News: site:blogs.solidworks.com (free OR training OR webinar OR certification)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News: site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
-     "name": "Google News: site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
-     "ok": true,
-     "added": 0,
-     "leads": 5
-    },
-    {
-     "id": "Google News: site:polyhaven.com (CC0 OR free) (assets OR textures OR HDRI OR models)",
-     "name": "Google News: site:polyhaven.com (CC0 OR free) (assets OR textures OR HDRI OR models)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    },
-    {
-     "id": "Google News (Arabic): site:itida.gov.eg (تسجيل OR تدريب OR منحة OR مبادرة) (بيانات OR ذكاء OR عمل حر)",
-     "name": "Google News (Arabic): site:itida.gov.eg (تسجيل OR تدريب OR منحة OR مبادرة) (بيانات OR ذكاء OR عمل حر)",
-     "ok": true,
-     "added": 0,
-     "leads": 0
-    }
-   ]
-  },
   {
    "updated": "2026-12-25T10:48:17.551Z",
    "sources": [
@@ -7692,10 +7253,578 @@
      "leads": 0
     }
    ]
+  },
+  {
+   "updated": "2026-12-31T13:26:27.124Z",
+   "sources": [
+    {
+     "id": "Opportunity Desk",
+     "name": "Opportunity Desk",
+     "ok": true,
+     "added": 0,
+     "leads": 11
+    },
+    {
+     "id": "Opportunities for Africans",
+     "name": "Opportunities for Africans",
+     "ok": true,
+     "added": 1,
+     "leads": 7
+    },
+    {
+     "id": "Opportunities for Youth",
+     "name": "Opportunities for Youth",
+     "ok": true,
+     "added": 1,
+     "leads": 15
+    },
+    {
+     "id": "Opportunities Circle",
+     "name": "Opportunities Circle",
+     "ok": true,
+     "added": 2,
+     "leads": 6
+    },
+    {
+     "id": "Scholars4Dev",
+     "name": "Scholars4Dev",
+     "ok": true,
+     "added": 3,
+     "leads": 4
+    },
+    {
+     "id": "Class Central",
+     "name": "Class Central",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "SharewareOnSale (free software)",
+     "name": "SharewareOnSale (free software)",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "Giveaway of the Day (free software)",
+     "name": "Giveaway of the Day (free software)",
+     "ok": true,
+     "added": 1,
+     "leads": 3
+    },
+    {
+     "id": "Remotive (remote data jobs)",
+     "name": "Remotive (remote data jobs)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Remotive (remote supply chain jobs)",
+     "name": "Remotive (remote supply chain jobs)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "We Work Remotely",
+     "name": "We Work Remotely",
+     "ok": true,
+     "added": 1,
+     "leads": 3
+    },
+    {
+     "id": "Hire Hangar (Ashby Egypt-eligible remote jobs)",
+     "name": "Hire Hangar (Ashby Egypt-eligible remote jobs)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Darkroom (Ashby Egypt-eligible remote jobs)",
+     "name": "Darkroom (Ashby Egypt-eligible remote jobs)",
+     "ok": true,
+     "added": 0,
+     "leads": 2
+    },
+    {
+     "id": "Hacker News (Show HN free AI & dev tools)",
+     "name": "Hacker News (Show HN free AI & dev tools)",
+     "ok": false,
+     "added": 0,
+     "leads": 3
+    },
+    {
+     "id": "Google News: Egypt free training registration",
+     "name": "Google News: Egypt free training registration",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: scholarship Egyptians fully funded",
+     "name": "Google News: scholarship Egyptians fully funded",
+     "ok": true,
+     "added": 0,
+     "leads": 6
+    },
+    {
+     "id": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
+     "name": "Google News: \"free exam voucher\" OR \"free certification exam\" OR \"free online course\" certificate",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
+     "name": "Google News: \"Fabric Data Days\" OR \"Microsoft Learn\" free voucher",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
+     "name": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
+     "ok": true,
+     "added": 1,
+     "leads": 8
+    },
+    {
+     "id": "Google News: \"supply chain\" OR logistics free course certificate",
+     "name": "Google News: \"supply chain\" OR logistics free course certificate",
+     "ok": true,
+     "added": 0,
+     "leads": 5
+    },
+    {
+     "id": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
+     "name": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
+     "ok": true,
+     "added": 1,
+     "leads": 8
+    },
+    {
+     "id": "Google News: Egypt startup OR \"small business\" grant applications open",
+     "name": "Google News: Egypt startup OR \"small business\" grant applications open",
+     "ok": true,
+     "added": 0,
+     "leads": 8
+    },
+    {
+     "id": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
+     "name": "Google News: Egypt \"applications open\" fellowship OR programme OR program",
+     "ok": true,
+     "added": 0,
+     "leads": 2
+    },
+    {
+     "id": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
+     "name": "Google News: Cairo \"free entry\" exhibition OR festival OR concert",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News (Arabic): تدريب مجاني التسجيل",
+     "name": "Google News (Arabic): تدريب مجاني التسجيل",
+     "ok": true,
+     "added": 1,
+     "leads": 13
+    },
+    {
+     "id": "Google News (Arabic): منحة مجانية للمصريين",
+     "name": "Google News (Arabic): منحة مجانية للمصريين",
+     "ok": true,
+     "added": 0,
+     "leads": 28
+    },
+    {
+     "id": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
+     "name": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
+     "ok": true,
+     "added": 1,
+     "leads": 32
+    },
+    {
+     "id": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
+     "name": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
+     "ok": true,
+     "added": 1,
+     "leads": 13
+    },
+    {
+     "id": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
+     "name": "Google News (Arabic): معهد تكنولوجيا المعلومات منحة مجانية",
+     "ok": true,
+     "added": 0,
+     "leads": 4
+    },
+    {
+     "id": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
+     "name": "Google News (Arabic): دخول مجاني متحف OR مهرجان القاهرة",
+     "ok": true,
+     "added": 0,
+     "leads": 3
+    },
+    {
+     "id": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
+     "name": "Google News (Arabic): ورشة مجانية القاهرة OR الإسكندرية تصوير OR تسويق",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
+     "name": "Google News: \"free access week\" OR \"free week\" DataCamp OR Coursera OR \"LinkedIn Learning\" OR Udacity",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
+     "name": "Google News: Microsoft OR AWS OR Google OR Oracle \"free certification\" exam offer",
+     "ok": true,
+     "added": 0,
+     "leads": 4
+    },
+    {
+     "id": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
+     "name": "Google News: Egypt small business \"ad credit\" OR \"free ads\" Meta OR Google OR TikTok",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
+     "name": "Google News: \"Google for Startups\" OR \"Meta\" accelerator MENA OR Egypt applications open",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
+     "name": "Google News: \"TikTok Shop\" OR \"Amazon.eg\" OR noon sellers Egypt free program",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
+     "name": "Google News (Arabic): دعم المشروعات الصغيرة التسويق الإلكتروني مجانا",
+     "ok": true,
+     "added": 0,
+     "leads": 4
+    },
+    {
+     "id": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
+     "name": "Google News: \"short film\" competition \"free submission\" OR \"no entry fee\" OR \"free to enter\"",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
+     "name": "Google News (Arabic): مسابقة أفلام قصيرة مجانية التقديم",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
+     "name": "Google News: Goethe-Institut Kairo OR Cairo free OR kostenlos",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
+     "name": "Google News: \"Italian Cultural Institute\" OR \"Istituto Italiano di Cultura\" Cairo",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
+     "name": "Google News (Arabic): كورس ألماني مجاني OR كورس إيطالي مجاني OR منحة لغة ألمانية",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
+     "name": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
+     "ok": true,
+     "added": 0,
+     "leads": 14
+    },
+    {
+     "id": "Google News (Arabic): site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
+     "name": "Google News (Arabic): site:msmeda.org.eg تدريب OR التسجيل OR معرض OR مبادرة",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:britishcouncil.org.eg arts open call OR application OR opportunity",
+     "name": "Google News: site:britishcouncil.org.eg arts open call OR application OR opportunity",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:cloud.google.com/blog/topics/training-certifications (\"free\" OR \"no-cost\" OR credits OR voucher)",
+     "name": "Google News: site:cloud.google.com/blog/topics/training-certifications (\"free\" OR \"no-cost\" OR credits OR voucher)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:developers.googleblog.com (\"free\" OR credits OR challenge OR workshop) AI",
+     "name": "Google News: site:developers.googleblog.com (\"free\" OR credits OR challenge OR workshop) AI",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
+     "name": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
+     "ok": true,
+     "added": 2,
+     "leads": 9
+    },
+    {
+     "id": "Google News: site:aws.amazon.com/blogs/training-and-certification (\"free\" OR voucher OR challenge OR credits)",
+     "name": "Google News: site:aws.amazon.com/blogs/training-and-certification (\"free\" OR voucher OR challenge OR credits)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:techcommunity.microsoft.com (\"Applied Skills\" OR \"Fabric\" OR \"Power BI\") (\"free\" OR challenge OR voucher)",
+     "name": "Google News: site:techcommunity.microsoft.com (\"Applied Skills\" OR \"Fabric\" OR \"Power BI\") (\"free\" OR challenge OR voucher)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:itida.gov.eg (training OR scholarship OR freelancing) (register OR apply OR registration OR initiative)",
+     "name": "Google News: site:itida.gov.eg (training OR scholarship OR freelancing) (register OR apply OR registration OR initiative)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:jobs.ashbyhq.com (Egypt OR worldwide) (\"data analyst\" OR \"supply chain\" OR \"AI engineer\") remote",
+     "name": "Google News: site:jobs.ashbyhq.com (Egypt OR worldwide) (\"data analyst\" OR \"supply chain\" OR \"AI engineer\") remote",
+     "ok": true,
+     "added": 0,
+     "leads": 6
+    },
+    {
+     "id": "Google News: site:shopify.com (free OR grant OR credits) (merchant OR academy OR marketing)",
+     "name": "Google News: site:shopify.com (free OR grant OR credits) (merchant OR academy OR marketing)",
+     "ok": true,
+     "added": 0,
+     "leads": 3
+    },
+    {
+     "id": "Google News: site:facebook.com/business (Blueprint OR small business) (free OR webinar OR training)",
+     "name": "Google News: site:facebook.com/business (Blueprint OR small business) (free OR webinar OR training)",
+     "ok": true,
+     "added": 0,
+     "leads": 3
+    },
+    {
+     "id": "Google News (Arabic): site:agri.gov.eg (بطاطس OR مزارعين OR الزراعة) (تدريب OR ندوة OR مبادرة OR دعم)",
+     "name": "Google News (Arabic): site:agri.gov.eg (بطاطس OR مزارعين OR الزراعة) (تدريب OR ندوة OR مبادرة OR دعم)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:fao.org Egypt (farmers OR potato OR agriculture) (training OR workshop OR applications)",
+     "name": "Google News: site:fao.org Egypt (farmers OR potato OR agriculture) (training OR workshop OR applications)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:ansys.com (free OR webinar OR course) (simulation OR materials OR engineering)",
+     "name": "Google News: site:ansys.com (free OR webinar OR course) (simulation OR materials OR engineering)",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "Google News: site:blogs.solidworks.com (free OR training OR webinar OR certification)",
+     "name": "Google News: site:blogs.solidworks.com (free OR training OR webinar OR certification)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
+     "name": "Google News: site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
+     "ok": true,
+     "added": 2,
+     "leads": 4
+    },
+    {
+     "id": "Google News: site:polyhaven.com (CC0 OR free) (assets OR textures OR HDRI OR models)",
+     "name": "Google News: site:polyhaven.com (CC0 OR free) (assets OR textures OR HDRI OR models)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News (Arabic): site:itida.gov.eg (تسجيل OR تدريب OR منحة OR مبادرة) (بيانات OR ذكاء OR عمل حر)",
+     "name": "Google News (Arabic): site:itida.gov.eg (تسجيل OR تدريب OR منحة OR مبادرة) (بيانات OR ذكاء OR عمل حر)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: (\"extended free trial\" OR \"90-day free trial\" OR \"60-day free trial\" OR \"3-month free trial\") (app OR software OR SaaS OR AI)",
+     "name": "Google News: (\"extended free trial\" OR \"90-day free trial\" OR \"60-day free trial\" OR \"3-month free trial\") (app OR software OR SaaS OR AI)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: (\"100% off\" OR \"90% off\" OR \"80% off\" OR \"free license\" OR \"lifetime deal\") (software OR app OR SaaS OR plugin)",
+     "name": "Google News: (\"100% off\" OR \"90% off\" OR \"80% off\" OR \"free license\" OR \"lifetime deal\") (software OR app OR SaaS OR plugin)",
+     "ok": true,
+     "added": 0,
+     "leads": 5
+    },
+    {
+     "id": "Google News: (\"free tier\" OR \"free credits\" OR \"no credit card\") (AI OR productivity OR design OR cloud) app",
+     "name": "Google News: (\"free tier\" OR \"free credits\" OR \"no credit card\") (AI OR productivity OR design OR cloud) app",
+     "ok": true,
+     "added": 0,
+     "leads": 26
+    },
+    {
+     "id": "Google News: site:firebase.blog (free OR credits OR challenge OR hackathon OR Gemini)",
+     "name": "Google News: site:firebase.blog (free OR credits OR challenge OR hackathon OR Gemini)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: (\"free API credits\" OR \"free tokens\" OR \"startup credits\") (DeepSeek OR Gemini OR Groq OR OpenRouter OR Cloudflare)",
+     "name": "Google News: (\"free API credits\" OR \"free tokens\" OR \"startup credits\") (DeepSeek OR Gemini OR Groq OR OpenRouter OR Cloudflare)",
+     "ok": true,
+     "added": 0,
+     "leads": 3
+    },
+    {
+     "id": "Google News: (\"data engineering\" OR dbt OR Snowflake OR Databricks OR BigQuery) (\"free certification\" OR \"exam voucher\" OR \"free course\")",
+     "name": "Google News: (\"data engineering\" OR dbt OR Snowflake OR Databricks OR BigQuery) (\"free certification\" OR \"exam voucher\" OR \"free course\")",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "Google News: (\"Paymob\" OR \"Fawry\" OR \"Bosta\" OR \"Mylerz\" OR \"Aramex\") (SME OR merchant OR startup) (free OR discount OR program) Egypt",
+     "name": "Google News: (\"Paymob\" OR \"Fawry\" OR \"Bosta\" OR \"Mylerz\" OR \"Aramex\") (SME OR merchant OR startup) (free OR discount OR program) Egypt",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: site:tiec.gov.eg (grant OR program OR startup OR competition OR registration)",
+     "name": "Google News: site:tiec.gov.eg (grant OR program OR startup OR competition OR registration)",
+     "ok": true,
+     "added": 0,
+     "leads": 1
+    },
+    {
+     "id": "Google News (Arabic): (\"depi.gov.eg\" OR \"nti.sci.eg\" OR \"iti.gov.eg\") (منحة OR تدريب OR تسجيل OR مبادرة)",
+     "name": "Google News (Arabic): (\"depi.gov.eg\" OR \"nti.sci.eg\" OR \"iti.gov.eg\") (منحة OR تدريب OR تسجيل OR مبادرة)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: (Fujifilm OR Lightroom OR Photoshop) (\"free presets\" OR \"free LUT\" OR giveaway OR contest OR workshop)",
+     "name": "Google News: (Fujifilm OR Lightroom OR Photoshop) (\"free presets\" OR \"free LUT\" OR giveaway OR contest OR workshop)",
+     "ok": true,
+     "added": 0,
+     "leads": 3
+    },
+    {
+     "id": "Google News: (Godot OR Unity OR \"itch.io\") (\"free asset\" OR \"giveaway\" OR \"game jam\" OR \"free bundle\")",
+     "name": "Google News: (Godot OR Unity OR \"itch.io\") (\"free asset\" OR \"giveaway\" OR \"game jam\" OR \"free bundle\")",
+     "ok": true,
+     "added": 0,
+     "leads": 9
+    },
+    {
+     "id": "Google News: (\"free\" OR \"giveaway\" OR \"open source\") (\"electronics\" OR \"PCB\" OR \"KiCad\" OR \"Arduino\" OR \"ESP32\") (course OR webinar OR kit)",
+     "name": "Google News: (\"free\" OR \"giveaway\" OR \"open source\") (\"electronics\" OR \"PCB\" OR \"KiCad\" OR \"Arduino\" OR \"ESP32\") (course OR webinar OR kit)",
+     "ok": true,
+     "added": 1,
+     "leads": 12
+    },
+    {
+     "id": "Google News: (\"agri-food\" OR \"agritech\" OR \"smallholder\" OR \"potato\") (Egypt OR MENA) (grant OR funding OR program)",
+     "name": "Google News: (\"agri-food\" OR \"agritech\" OR \"smallholder\" OR \"potato\") (Egypt OR MENA) (grant OR funding OR program)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    },
+    {
+     "id": "Google News: (\"GitHub Education\" OR \"free for developers\" OR \"lifetime deal\") (Supabase OR Firebase OR Vercel OR Cloudflare OR Notion)",
+     "name": "Google News: (\"GitHub Education\" OR \"free for developers\" OR \"lifetime deal\") (Supabase OR Firebase OR Vercel OR Cloudflare OR Notion)",
+     "ok": true,
+     "added": 0,
+     "leads": 0
+    }
+   ]
   }
  ],
  "chronicFailing": [],
  "leads": [
+  {
+   "id": "434d6b2b864f",
+   "title": "SAP’s Free AI Agent Certification: Claim Your Voucher by Dec. 31",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yMVF4QjBqcFNQT1A3TUFYVFNrSTVldUxxZldST29vUWxjOWRtaW1MRE5GYk42T180VDI4a01WU19ST014eC1RNUFIYVcxdEZqRVhXb2hQTlc0N1ZNVUdkNHRFMXRWMWJZRlR3UU5KcnlkLWk2?oc=5",
+   "source": "eWeek",
+   "sourceId": "Google News: \"SAP\" free certification OR \"free learning\" SAP",
+   "date": "2026-12-22",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Course",
+   "topic": "data",
+   "score": 5,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "ce7b74d3fe36",
+   "title": "Ashinaga Africa Initiative (AAI): Fully Funded International Leadership and University Scholarship Programme for Young Africans",
+   "link": "https://opportunitiesforyouth.org/2026/12/31/ashinaga-africa-initiative-aai-fully-funded-international-leadership-and-university-scholarship-programme-for-young-africans/",
+   "source": "Opportunities for Youth",
+   "sourceId": "Opportunities for Youth",
+   "date": "2026-12-31",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "creative",
+   "score": 4,
+   "summary": "The Ashinaga Africa Initiative (AAI) is an international leadership and educational support programme designed to develop the next generation of African leaders. Established by the Ashinaga Foundation, the initiative provides financial supp…",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
   {
    "id": "52edd2555dd5",
    "title": "Proxify AB: Senior Data Engineer (PySpark & Cloud Data Platforms)",
@@ -7704,11 +7833,321 @@
    "sourceId": "We Work Remotely",
    "date": "2026-12-30",
    "firstSeen": "2026-12-31",
-   "foundAt": "2026-12-31T11:16:05.915Z",
+   "foundAt": "2026-12-31T13:26:27.124Z",
    "tag": "Job",
    "topic": "career",
    "score": 4,
    "summary": "Headquarters: Sweden URL: http://career.proxify.io The Role: On behalf of our client, we are seeking a Senior Data Engineer with deep expertise in PySpark to design, build, and optimize large-scale distributed data pipelines and modern clou…",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "5f2a1bff0041",
+   "title": "الإسكان: مد التسجيل بالطرح الثالث من مبادرة \"بيتك فى مصر\" حتى 31 يناير 2027",
+   "link": "https://news.google.com/rss/articles/CBMizwNBVV95cUxPZVZsQ2QtNFdRcWZaa3FOVWxFTzdVME03WGRsS3NHQ1ptcmZ5TjE0QUJ1MVFxWDN6QVNWaGxpU2ZYd3NNdGl3OE56Q0YwVHZhSGVURTV1d0o2RWo4a0xXVTUyR1ZrTzBva2wwMk9Hc0NoSWgwM21YT2tMVVBBdEFBbEFrZU1mY196TlZzSDYwOEhHTXRkYnNSenBya1dUQ1lleHBQanpiQWVjcTFnTFpIRjdibGVyYmJoWXhYd1NaU0VpY19wVzdHVndyUjgzc0p3aHIxTDJWSG9tWVhhQXo0UlhMQ3VxeGNOSzliZEg5YnZudkxvR0x2bW9idWdaY3pUMDNsZUt2Yi1reVhDZzYtanRvMzlXeERUbGlITHVmNFNHMTNudThfSGpBbG1WejFWa0p4NE9xODBMamVyeFNGQzU4Q0FZU3FtdHBlZk9PWE9HSTh5NXMyV2FNTDNqekpSaHF5dElnOVJsQjZLNnRiU2VQamhuc2RSQlB0eERSc3lSQUZwcktIS3JCYW5fVDRiR0RqdGFPUHppUXk4dEk0T1ktYXFTQWRYdFhtSjk2WnhjeFpJWEMyNGQzcnRDcU45OFF4cmVuWkJKOW9aRjkw0gHKA0FVX3lxTE5XWTVsSnNsUDhLYzFDeHVndzhfNmFjYlowalJYUF92NmJjSDg4Tm04VkI4S1Z4cHAxQUNfeVZCc2pkb2F5TlNLajlWMlBMaGdxS25BeWhnM3FlOEJnZXd3RkdNcUIzdG9LNV9BczdUUlJpU3pzSzdVcWZDaUp6Z1FtbjdLd2NSQVFiVXlaY01aY0dndU45MGQxMGdQQjBQWVA3d1lWMmUxX19ndExrWmU1WmxwVk5DUFdvZ1RobWhkUGVtZEp0RzBsTlNmVGlDRXZsOXoxMTZDcTZueF9iMjZuU280ekhhNkU2cEhuZ016bmM5Tm5idUNSS0NKTzc5SVhyZnZNV3BtdXFIdHpIMDZ4TkRaQlowRGg5MnJKMXRKMDZucTBXNkFQS0V5SkpYVW5jM0d2dGdLcHNUZEY1QXUxOHEwTDYyclg3eExBY0hUQ2RyRzJoOWYyeDVSdEE4VWVwTFNSRTN4WlNaeEhaMDFrQ2ZhaGdlYTBQeTU5ZWZjM0xDazhRY2QzdGJ2cjh2LUw2MWQ5SFh2XzJJOHdkaU44cm01ckNMYWstd2tlVTdIc0s2WFZzUjIyOVR1NXpXZm9mT2dXR3g3dGpR?oc=5",
+   "source": "اليوم السابع",
+   "sourceId": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
+   "date": "2026-12-25",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Other",
+   "topic": "data",
+   "score": 4,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "e7b86ad8ef20",
+   "title": "Erasmus Mundus EACH Scholarship 2027 | Fully Funded",
+   "link": "https://www.opportunitiescircle.com/erasmus-mundus-each-scholarship/",
+   "source": "Opportunities Circle",
+   "sourceId": "Opportunities Circle",
+   "date": "2026-12-30",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "travel",
+   "score": 3,
+   "summary": "Want to pursue your master’s degree in Europe for free? Opportunities Circle is here with an amazing European scholarship. Applications are open for the Erasmus Mundus EACH Scholarship 2027 in Europe. EACH stands for Excellence in Analytica…",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "2004480a477b",
+   "title": "The NASEM Mentorship Programme 2027 for early-career Women in Vaccinology.",
+   "link": "https://www.opportunitiesforafricans.com/the-nasem-mentorship-programme-2027-for-early-career-women-in-vaccinology/",
+   "source": "Opportunities for Africans",
+   "sourceId": "Opportunities for Africans",
+   "date": "2026-12-29",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Other",
+   "topic": "engineering",
+   "score": 2,
+   "summary": "Application Deadline: December 31st, 2027 Applications are now open for the 2027 NASEM Mentorship Programme. With support from the Gates Foundation, the National Academies of Sciences, Engineering, and Medicine (NASEM)… The post The NASEM M…",
+   "verification": {
+    "deadline": {
+     "date": "2027-12-31",
+     "confidence": "reported"
+    },
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "e123873d6ca3",
+   "title": "Society of Women Engineers Scholarship 2027 in USA",
+   "link": "https://www.opportunitiescircle.com/society-of-women-engineers-scholarship/",
+   "source": "Opportunities Circle",
+   "sourceId": "Opportunities Circle",
+   "date": "2026-12-31",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "engineering",
+   "score": 2,
+   "summary": "Are you a woman pursuing a degree in engineering, engineering technology, or computer science? Then here’s an excellent opportunity for you! Applications are open for the Society of Women Engineers (SWE) Scholarship 2027, an international s…",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "0b07f5de3646",
+   "title": "New Scholarships in Belgium, Japan, the UK and the USA",
+   "link": "https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa/",
+   "source": "Scholars4Dev",
+   "sourceId": "Scholars4Dev",
+   "date": "2026-12-28",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "travel",
+   "score": 2,
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "3bd9a779f3de",
+   "title": "Illinois Wesleyan University International Students Scholarships",
+   "link": "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships/",
+   "source": "Scholars4Dev",
+   "sourceId": "Scholars4Dev",
+   "date": "2026-12-28",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "travel",
+   "score": 2,
+   "summary": "2027 Illinois Wesleyan University Scholarships are open to international students from all countries. The merit scholarships of US$15,000 to US$38,000 a year and two full-tuition President's Scholarships are towards a Bachelor's degree at I…",
+   "verification": {
+    "deadline": {
+     "date": "2027-03-15",
+     "confidence": "reported"
+    },
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "8cbed80b7f06",
+   "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
+   "link": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
+   "source": "Scholars4Dev",
+   "sourceId": "Scholars4Dev",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "travel",
+   "score": 2,
+   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "59f462f3b2e3",
+   "title": "Thoroughbred Racing Photography Competition Launched",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZ05scjdYWGdnOXZNRnN6MTc2UlFxWkRFYVQ5TWM0ZkJrZFJiYmViOTM4T0lFUE9LSjRHb0Jfcl82OElPc2J4c3dESlk1dVFfVmxSVTRXNC1ZYjJZNDFaTzllTXRQVkl3cXRRWlZqVnFOblRVYzZSMVJZM3pRT0hzMkJsWU1pNjhOang3MFREbTg4UmVFd0E?oc=5",
+   "source": "Thoroughbred Daily News",
+   "sourceId": "Google News: \"free to enter\" OR \"free entry\" photography competition deadline",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Contest",
+   "topic": "creative",
+   "score": 2,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "08099de672dc",
+   "title": "التسجيل في برنامج «جامعة الطفل» 2026.. المواعيد وشروط التقديم في مصر",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBBemNOVzlPN05saFZSSl9tYmNVNHNWZzhoaWdzTzU4UXlZT3FzdFZVN1BoSVAwYmxQM0lYUjdEd1NsRWJQeUFqanluenp6MTJQQUtDZDhWNkl0RjhUYVFYcHV4SGJxLUxaZ2Vn?oc=5",
+   "source": "العين الإخبارية",
+   "sourceId": "Google News (Arabic): تدريب مجاني التسجيل",
+   "date": "2026-12-30",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Other",
+   "topic": "local",
+   "score": 2,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "4a3fbebb141c",
+   "title": "جامعة العاصمة تدعو طلاب السنوات النهائية والخريجين للتقدم للمنحة الرئاسية «الرواد الرقميون».. تدريب مجاني لإعداد كوادر مؤهلة لوظائف المستقبل",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9NaWpOSC1ZazdyRFNXYk8yTEZBS3Q1TU9hRzZQaUxVLUt6d0dBa1FIa0lSeDdyM3M3c0ctRElFOFdLWlVRS1Fj?oc=5",
+   "source": "صدى البلد",
+   "sourceId": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
+   "date": "2026-12-22",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Scholarship",
+   "topic": "data",
+   "score": 2,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "61ddc4f876cf",
+   "title": "Ashampoo COLOR #8",
+   "link": "https://www.giveawayoftheday.com/ashampoo-color-8/",
+   "source": "Giveaway of the Day (free software)",
+   "sourceId": "Giveaway of the Day (free software)",
+   "date": "2026-12-23",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Software",
+   "topic": "gaming",
+   "score": 1,
+   "summary": "You want to apply your creative vision to your images? Then COLOR #8 is the right choice for you! If desired, COLOR #8 automatically optimises your images and offers a selection of manually optimised image templates in twelve categories tha…",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "a25cd1f41f1d",
+   "title": "AutoScientist: Automating the Science of Model Training",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0NyVXByWW01Tmg4V08wTXE4bE5vLVVHZUcxWmtfbVBlTXpLeXRCbTloWjRtd2ItREdkS21SNzh2dEp2UUFMUFY4aHJyQWVCOTRaQ3M1bHBEZm5BSDhoejFReUhSRGJ2bnJKcS04UERKT3k3ZHFWWVZFNzhGWDZOaGRtX2V2Wlk?oc=5",
+   "source": "Hugging Face",
+   "sourceId": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
+   "date": "2026-12-21",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Course",
+   "topic": "ai",
+   "score": 1,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "8c22215a3010",
+   "title": "Training the next Olmo with Google Cloud TPUs",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FTkVnd3pLMWVzTjZpY0xTWHRyeS1fZ1VobkhPbkZtSzNtcGtCRGZOMFppdVdkVm1rWWI3RVlaaUI0Tkc0T05vMGhIRlBQYXdxNURPcFg1MVlIOG1FUmMzdnBhM2F0QU0?oc=5",
+   "source": "Hugging Face",
+   "sourceId": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
+   "date": "2026-12-10",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Course",
+   "topic": "ai",
+   "score": 1,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "d8aeffb5cd56",
+   "title": "Free Crop Image Tool | Adobe Firefly",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YREdDMHFIMlJIcHh1QVNFZkEtSllkSEoyWmJDRWlKajRvUDk4NXFfRjJtNlB2VHBjWVBQb1hVOGNzTjdybkgwd3pTQ0MxWFhXSWMyd1dzTzBIRnJPYnBtdDVfR1NKNWpKRXNmRXpZaVNTbDg2?oc=5",
+   "source": "Adobe",
+   "sourceId": "Google News: site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Software",
+   "topic": "creative",
+   "score": 1,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "9886f310072c",
+   "title": "Free Image Resizer | Adobe Firefly",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1OQWtHMlo5dFozNFB0RzFYLXlWWVpVNmFvM0xVUUpMMVZ2RTBlaURZMGV4WHA4VTFRRDJPR29IU181QXpIRkdPY1FFTmx4OEJJRUE0dWVObUR0NlFQNDRnanpsa0J4ckxxY1JvVXRBcXVSbXdrS21RUg?oc=5",
+   "source": "Adobe",
+   "sourceId": "Google News: site:adobe.com (free OR giveaway) (presets OR templates OR assets OR tutorials)",
+   "date": "2026-12-02",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Software",
+   "topic": "creative",
+   "score": 1,
+   "summary": "",
+   "verification": {
+    "deadline": null,
+    "risk": [],
+    "listing": null
+   }
+  },
+  {
+   "id": "f54a74e20e68",
+   "title": "Introduction to Generative AI by Google, a course guide",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQU9pSUNPOTlDVTItYXItMmpRNHUzdzdwdXdYaWxzX2RqUTNFY0pZODc1V2RaOVJKekRHbklyOVlMSXZqNjZBdUxXRTdPenoya3Q2QlVDSTJrWmxEeXJMajRFYkpDelVVT1l5VkhqeWNPOGVGZF9lMjZzMFZlQ3dwZVRieWRhUU5ybGxxdU91ZXotZmZ4cTBJbTZlVmlObW8?oc=5",
+   "source": "Pasquale Pillitteri",
+   "sourceId": "Google News: (\"free\" OR \"giveaway\" OR \"open source\") (\"electronics\" OR \"PCB\" OR \"KiCad\" OR \"Arduino\" OR \"ESP32\") (course OR webinar OR kit)",
+   "date": "2026-12-30",
+   "firstSeen": "2026-12-31",
+   "foundAt": "2026-12-31T13:26:27.124Z",
+   "tag": "Course",
+   "topic": "engineering",
+   "score": 1,
+   "summary": "",
    "verification": {
     "deadline": null,
     "risk": [],
@@ -7858,28 +8297,6 @@
    }
   },
   {
-   "id": "2004480a477b",
-   "title": "The NASEM Mentorship Programme 2027 for early-career Women in Vaccinology.",
-   "link": "https://www.opportunitiesforafricans.com/the-nasem-mentorship-programme-2027-for-early-career-women-in-vaccinology/",
-   "source": "Opportunities for Africans",
-   "sourceId": "Opportunities for Africans",
-   "date": "2026-12-29",
-   "firstSeen": "2026-12-31",
-   "foundAt": "2026-12-31T11:16:05.915Z",
-   "tag": "Other",
-   "topic": "engineering",
-   "score": 2,
-   "summary": "Application Deadline: December 31st, 2027 Applications are now open for the 2027 NASEM Mentorship Programme. With support from the Gates Foundation, the National Academies of Sciences, Engineering, and Medicine (NASEM)… The post The NASEM M…",
-   "verification": {
-    "deadline": {
-     "date": "2027-12-31",
-     "confidence": "reported"
-    },
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
    "id": "8e994e0347be",
    "title": "New Futures Fellowship 2027 at Data & Society: $10,000 Stipend for AI Policy Researchers in the United States",
    "link": "https://opportunitiesforyouth.org/2026/12/30/new-futures-fellowship-2027-at-data-society-10000-stipend-for-ai-policy-researchers-in-the-united-states/",
@@ -7892,66 +8309,6 @@
    "topic": "ai",
    "score": 2,
    "summary": "The New Futures Fellowship 2027, offered by Data & Society Research Institute, is an opportunity for policy professionals, researchers and scholars interested in shaping the future of artificial intelligence (AI), technology governance and …",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "0b07f5de3646",
-   "title": "New Scholarships in Belgium, Japan, the UK and the USA",
-   "link": "https://www.scholars4dev.com/new-scholarships-in-belgium-japan-the-uk-and-the-usa/",
-   "source": "Scholars4Dev",
-   "sourceId": "Scholars4Dev",
-   "date": "2026-12-28",
-   "firstSeen": "2026-12-31",
-   "foundAt": "2026-12-31T11:16:05.915Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 2,
-   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "3bd9a779f3de",
-   "title": "Illinois Wesleyan University International Students Scholarships",
-   "link": "https://www.scholars4dev.com/illinois-wesleyan-university-international-students-scholarships/",
-   "source": "Scholars4Dev",
-   "sourceId": "Scholars4Dev",
-   "date": "2026-12-28",
-   "firstSeen": "2026-12-31",
-   "foundAt": "2026-12-31T11:16:05.915Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 2,
-   "summary": "2027 Illinois Wesleyan University Scholarships are open to international students from all countries. The merit scholarships of US$15,000 to US$38,000 a year and two full-tuition President's Scholarships are towards a Bachelor's degree at I…",
-   "verification": {
-    "deadline": {
-     "date": "2027-03-15",
-     "confidence": "reported"
-    },
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "8cbed80b7f06",
-   "title": "New Scholarships in the USA, Denmark, Taiwan and Japan",
-   "link": "https://www.scholars4dev.com/new-scholarships-in-the-usa-denmark-taiwan-and-japan/",
-   "source": "Scholars4Dev",
-   "sourceId": "Scholars4Dev",
-   "date": "2026-12-21",
-   "firstSeen": "2026-12-31",
-   "foundAt": "2026-12-31T11:16:05.915Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 2,
-   "summary": "The latest scholarships added or updated on Scholars4Dev, with the most generous and most widely open first. UNICAF Scholarships for Online Degrees at UK Universities UNICAF Do you want to pursue a UK Master’s degree online? More than $100 …",
    "verification": {
     "deadline": null,
     "risk": [],
@@ -12956,44 +13313,6 @@
    }
   },
   {
-   "id": "dadcb543c14b",
-   "title": "الجمعية الدولية للجراحين تمنح العالم المصري محمد عبد الوهاب جائزة رجل العام 2026",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Hd2hpSnZfcjRRbjF3MWdMZFllQkl4NDJNdTM2RC15NmJSRl9FOVpQMHNOSnRNRzdZY19wNkd3bWNBd0pKQTNJdWVBTEtFOFdXMEtlQmQwWlpCLUQx?oc=5",
-   "source": "الوطن",
-   "sourceId": "Google News (Arabic): منحة مجانية للمصريين",
-   "date": "2026-12-18",
-   "firstSeen": "2026-12-24",
-   "foundAt": "2026-12-24T10:40:30.173Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 2,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "f4e6e93c7a1b",
-   "title": "I taught a frozen 1B model 92 new drugs without training it",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSlBsRFQ5aGxPdVY2cVZtSmZoRUdsU3hkbHR6cTJiYXJjSzd2Rk42REJtVkNoZ2ZXOGRXdnh4TWtqekJVVGpfZ2tlX0FsT0NkWEczbFFhMXROcjNEZy1ER01kMGpHeTVoZnRTeGR0U1RkUnRKRlFBc1d2V181YUJKLUh4R1BmSHl2MG1GVUhpMzZLeDhR?oc=5",
-   "source": "Hugging Face",
-   "sourceId": "Google News: site:huggingface.co/blog (\"free course\" OR training OR challenge OR hackathon)",
-   "date": "2026-12-11",
-   "firstSeen": "2026-12-24",
-   "foundAt": "2026-12-24T10:40:30.173Z",
-   "tag": "Course",
-   "topic": "ai",
-   "score": 1,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
    "id": "e95582e814ed",
    "title": "Digital Marketing Analyst @ ButterflyMX",
    "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB5RDFfVWpmRHVvOXFQSGVjSnNhOTBSc3dfY1JCQ3Y1c0paU2hoZXZhd0xVeml3UHBCZjRvUk5EemVRLTJmZ2J4VDM0cmsta0NZRzNyak1XbVRObDZ6N1VCY0NHdjZpcGRYV2k3dkZaLS1SWDc2Mld5R0ZyQmtHUQ?oc=5",
@@ -13005,234 +13324,6 @@
    "tag": "Job",
    "topic": "career",
    "score": 1,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "ca7150881a1c",
-   "title": "Do chuid faisnéise pearsanta a scriosadh ó Free Basics",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWWtYQ2hXT1NKcEdiR2NVV2JoWXl1ejhaLXpUZDV6dGt3YmtfeWdCZElCRVM4ZU1ueVhROU9Palh4MU41XzZwV210VkdjLTVQOXBQMzRETlhnQ0UtZ2lYekxBTXhZS0U5eGRsSkZaVXNNM1habWtvMEdSelJQWTRfanNFUm51SDF6Nnp2NEwzaTE4b00?oc=5",
-   "source": "Facebook",
-   "sourceId": "Google News: site:facebook.com/business (Blueprint OR small business) (free OR webinar OR training)",
-   "date": "2026-12-23",
-   "firstSeen": "2026-12-24",
-   "foundAt": "2026-12-24T10:40:30.173Z",
-   "tag": "Course",
-   "topic": "business",
-   "score": 1,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "db330b9de3d3",
-   "title": "Africa Scholarship Programme at Wageningen University",
-   "link": "https://www.scholars4dev.com/africa-scholarship-programme-at-wageningen-university/",
-   "source": "Scholars4Dev",
-   "sourceId": "Scholars4Dev",
-   "date": "2026-12-08",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T12:38:40.761Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 4,
-   "summary": "2027-28 Africa Scholarship Programme awards are open to African students with a first-class Bachelor's degree. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherlands. Complete Master's app…",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "29c3c29cb0fe",
-   "title": "Anne van den Ban Fund Scholarships at Wageningen University",
-   "link": "https://www.scholars4dev.com/anne-van-den-ban-fund-scholarships-at-wageningen-university/",
-   "source": "Scholars4Dev",
-   "sourceId": "Scholars4Dev",
-   "date": "2026-12-08",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T12:38:40.761Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 3,
-   "summary": "2027-28 Anne van den Ban Fund scholarships are open to students from low- and lower-middle-income countries, mostly in Africa and Asia. The full scholarships are towards a Master's degree at Wageningen University & Research in the Netherlan…",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "175395d1c8d2",
-   "title": "AHAIC 2027 Media Scholarship in Rwanda: Opportunity for African Health Journalists to Cover Africa's Leading Health Conference",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBudjR3MTNERFBrTmt0eTNBMUZqVVNqSGhVWEFRdUpqRU80Ukh6Sjl3ZFloN0J6Yk9rV250NjdBWlJtUnZPUEF0bUxRMVplaXRka2EycGxUVHhHMC1UYkRWSlUyUGdMeEMyZGc?oc=5",
-   "source": "Global South Opportunities",
-   "sourceId": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-   "date": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T12:38:40.761Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 2,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "42e021b10817",
-   "title": "MEXT Teachers Training Student Scholarship 2027 in Japan",
-   "link": "https://www.opportunitiescircle.com/mext-teachers-training-student-scholarship-in-japan/",
-   "source": "Opportunities Circle",
-   "sourceId": "Opportunities Circle",
-   "date": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 4,
-   "summary": "Are you looking for a chance to get international experience for free? Then you are at the right place. Opportunities Circle is here with the MEXT Teachers Training Student Scholarship in Japan. The MEXT Teachers Training Student Scholarshi…",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "b026c84eebdb",
-   "title": "MATS Summer 2027 Fellowship in USA | Fully Funded",
-   "link": "https://www.opportunitiescircle.com/mats-summer-fellowship-in-usa/",
-   "source": "Opportunities Circle",
-   "sourceId": "Opportunities Circle",
-   "date": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Scholarship",
-   "topic": "ai",
-   "score": 3,
-   "summary": "Are you interested in artificial intelligence, AI safety, machine learning, or reducing the risks of advanced AI systems? Then the MATS Summer 2027 Fellowship in USA is an excellent opportunity to gain research experience in this emerging f…",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "4f6b3b97ff07",
-   "title": "Global Health 2 Course 2027: Free Online Global Health Certificate Programme Opens Registration",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ydHNVT2lPRmRJY181aTVFMHdDX2JyQzdSaUFpaXV6UTBjSmpfZmdodEhCV0cwWGExZjVmM1JEeS1idzQ0MUJHbjJxR0IxREUzWVhUZkt0RnhiV1FMbkpJYzJaOFJyRnJZNnRVWUJFOA?oc=5",
-   "source": "Global South Opportunities",
-   "sourceId": "Google News: \"supply chain\" OR logistics free course certificate",
-   "date": "2026-12-19",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Course",
-   "topic": "data",
-   "score": 3,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "64b08bc7e3c4",
-   "title": "جامعة العريش تفتح باب التسجيل بالدفعة الثالثة من «الرواد الرقميون».. تدريب مجاني للشباب في 3 مسارات",
-   "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPWHBIb2ZZYWx2QUpxeE5sWmFKWjNHZktIbmxobmFEdHRIc1d1b0NwUlV4Vk9YOTd0RDJWMTZHelBHRFFZeTMxV1NFT25VUXJZb2dhc01hekFOOWxHR3hqLTlZYVZ1NGtNbHNjY2o0YUY3bWZiX2xUZFZrc09TUHhmTVpWWHgySmRPUWFyUEVWMTUxUU9MNEx1cy1vQ0JEb2FHZVRRX2ljd21raV83WWVBYlVxNEVlNV85S0xheTdPS1J4Uld4NE1IdFJQdFBLYVYwVXFWZldvZFZJdFVzQlhYZDdOb0V0bllEV1I3R2R5YjhQclc5NmtUNkctS3hhRWRTUzM2RW9HdkZ5bmVwTWFYN1hUSDVHVktUU2RhQUQ2ajNYWENiakJ2bW0wUjdEYi1IX04tOUFLVmlXYldiOUJtdQ?oc=5",
-   "source": "موقع في الجامعة",
-   "sourceId": "Google News (Arabic): تدريب مجاني التسجيل",
-   "date": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Course",
-   "topic": "local",
-   "score": 3,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "f99ddda54ac2",
-   "title": "تطبيقية طنطا تعلن فتح باب التسجيل في الدفعة الثالثة من المبادرة الرئاسية «الرواد الرقميون – Digilians»",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOZjh4UTlqcUJEeTQ0WER5WGxCV25FZXhBa1Uya3B0M2tuQTlKSWRUMGNrbEFrOS1wRkxGWXRuX2V0NldnVWpmVE9EMkE0Q3JYS1NkWk0yOFduWmFk?oc=5",
-   "source": "جامعة طنطا",
-   "sourceId": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
-   "date": "2026-12-23",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Grant",
-   "topic": "data",
-   "score": 3,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "0c1c8d2254a5",
-   "title": "مبادرة «الرواد الرقميون» فرص تدريبية وتأهيلية واعدة لشباب جامعة العريش",
-   "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOTjhlRU44YlJlN2FpSW9KU2NJUUhhenFCbUVMVWdjcU4wbTJ4QUx0dnl1X2tJVzFIaVNBVlZQVFRTc2Z1LXl5a2dROWZDZWN2VEkzLXlEeW5SekpMTkRSUmtrY1ZRRE9ILVpYWGdMaVpId24yS0FVZFZfYWtDanNTXzV2aXNMTktKUGF0MmVUdmFaYUhMNDFDOXp2ZVdqanl4QzNUc0lzWjhnRjhTRHVoUUhFZEU3S3lmQUpVOG9Hd3l6a0k1R0tRREZmeDFHRlJpZnJxZmhQSEVwT1VkTnJqOVFEZTZveWNTSGRqWERWWURvdFhfXzVLVG9rdGFVSWl2SGotc3lKczV4Y2EwbVpRWVNwenl1bG1iRGpWQm8wb3g2V0VoZU42NjFXRm9LY0V6cHA4QU1yVVhPQ2d5OUtRcEptQWw1THRnYWZWdGRZUURvVHd6cnY3RUN5VUpQelJ3OW9kMW9RbkVOdHZKNm1CU01JX1hudlptWnFRdk13?oc=5",
-   "source": "بوابة أخبار اليوم الإلكترونية",
-   "sourceId": "Google News (Arabic): مبادرة وزارة الاتصالات فتح باب التسجيل",
-   "date": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Course",
-   "topic": "data",
-   "score": 3,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "e2e4b20bada2",
-   "title": "جامعة العاصمة تفتح باب الاستفادة من منحة «الرواد الرقميون».. تدريب مجاني لطلاب السنوات النهائية والخريجين",
-   "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOTDVRaE0tLXI3bzN5NXpGZmV5N0VwbGRKNHRhMmVacGl3Y0NCeHh1U19lMDVfaExaTEhxZzYtZU0xN0JOMzUyc0ZqdEhNVjFaWGlUWnAtdFR5VFBxTllkOTFKSjlTYmhpQ3lqX1BHVUFFdC1pMGg4R21uWU5leFFlc2F0RTV6cUd6UHl2dWliSDYta0R2bThLTFVZVG91c0ZMMURULXVtYldaVVRvVXJwZ1hPZjlabk9Wak00cDZ5Sm1QRWVseWx5ZzRaV3RxczFGODFxYlVGOGs2elJTNkpHVUw3Q29keWc1OU41MDlIckJQS3p4azV5Y0tLRFlnbkl6MS1fWUZpSzJJRldaQ1Z3OTVZRHJ6QktuR1Q3LWZpY3Z3cFp6d3M0aGJsZnlwZE90eHZYWlBHV2VqUWx2ekJId0F3?oc=5",
-   "source": "موقع في الجامعة",
-   "sourceId": "Google News (Arabic): \"رواد مصر الرقمية\" OR \"الرواد الرقميون\" التسجيل",
-   "date": "2026-12-22",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Scholarship",
-   "topic": "data",
-   "score": 3,
-   "summary": "",
-   "verification": {
-    "deadline": null,
-    "risk": [],
-    "listing": null
-   }
-  },
-  {
-   "id": "053921ef9bdb",
-   "title": "Internet Society Fellowship Program 2027: Fully Funded Leadership Fellowship with US$5,000 Project Grant",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE95SV9ETUlCZ2llbHN0eXFEZjlhWkkwVUhJVjF1aUlEaEpEMGdMTldWTTFYWVhjdXBSc2ZyQTB5UTNyN1NYVzRZX1pNcFlnTnphRWlYeVZld1NTd1p2MTRPWTFsbFVvNGhGTlRfd1pVd0w?oc=5",
-   "source": "Global South Opportunities",
-   "sourceId": "Google News: \"fully funded\" conference OR \"travel grant\" OR \"travel support\" 2027 Africa OR MENA OR Egypt",
-   "date": "2026-12-10",
-   "firstSeen": "2026-12-23",
-   "foundAt": "2026-12-23T10:25:56.516Z",
-   "tag": "Scholarship",
-   "topic": "travel",
-   "score": 3,
    "summary": "",
    "verification": {
     "deadline": null,
