@@ -730,7 +730,7 @@ function renderFigs(){
 function renderStrip(){
   const h=addDays(TODAY,45);
   const list=dls.filter(x=>x.state==='Open now'||(x.state==='Upcoming'&&dueKey(x)&&dueKey(x)<=h)).sort((a,b)=>cmp(dueKey(a),dueKey(b))).slice(0,14);
-  $('#strip').innerHTML=list.length?list.map(x=>{const d=dueKey(x);return`<article class="due tick${x.state==='Open now'?' is-open':''}"><div class="dd"><b>${dnum(d)}</b><span>${mon(d)}</span></div><div class="dt"><span class="rel">${esc(rel(x))}</span><h3>${esc(x.what)}</h3><p>${esc(x.todo||x.when)}</p></div></article>`}).join(''):'<p class="empty">Nothing due in the next six weeks.</p>';
+  $('#strip').innerHTML=list.length?list.map(x=>{const d=dueKey(x);return`<a class="due tick${x.state==='Open now'?' is-open':''}" href="#freebies" data-find-q="${esc(x.what)}" style="text-decoration:none;color:inherit;cursor:pointer"><div class="dd"><b>${dnum(d)}</b><span>${mon(d)}</span></div><div class="dt"><span class="rel">${esc(rel(x))}</span><h3>${esc(x.what)}</h3><p>${esc(x.todo||x.when)}</p></div></a>`}).join(''):'<p class="empty">Nothing due in the next six weeks.</p>';
 }
 function greet(){const h=new Date().getHours();return h<5?'Up late':h<12?'Good morning':h<17?'Good afternoon':'Good evening'}
 function ago(iso){const t=Date.parse(iso);if(isNaN(t))return'';const ms=Math.max(0,Date.now()-t);const m=Math.round(ms/6e4);if(m<2)return'just now';if(m<60)return m+' minutes ago';const h=Math.round(m/60);if(h<24)return h+(h===1?' hour ago':' hours ago');const d=Math.round(h/24);return d===1?'yesterday':d+' days ago'}
@@ -910,7 +910,7 @@ function renderWall(){
 
 /* ---------- deadlines ---------- */
 function ev(x){const d=dueKey(x),r=rel(x),cl=x.state==='Open now'?'open':x.state==='Passed'?'past':'up';
-  return`<li class="ev s-${cl}"><div class="day">${d?`<b>${dnum(d)}</b><span>${mon(d)} · ${wd(d)}</span>`:'<b>–</b><span>No date</span>'}</div><div><h4 dir="auto">${esc(x.what)}</h4><p class="w">${esc(x.when)}</p>${x.todo?`<p class="do">${esc(x.todo)}</p>`:''}<div class="acts">${x.state!=='Passed'&&d?`<button type="button" class="lnk" data-ics="${esc(x.id)}">Add to calendar</button>`:''}<button type="button" class="lnk" data-edd="${esc(x.id)}">Edit</button></div></div><div class="tags"><span class="pill p-${cl}">${esc(x.state)}${r?' · '+esc(r.toLowerCase()):''}</span><span class="pill">${esc(x.conf)}</span></div></li>`}
+  return`<li class="ev s-${cl}"><div class="day">${d?`<b>${dnum(d)}</b><span>${mon(d)} · ${wd(d)}</span>`:'<b>–</b><span>No date</span>'}</div><div><h4 dir="auto">${esc(x.what)}</h4><p class="w">${esc(x.when)}</p>${x.todo?`<p class="do">${esc(x.todo)}</p>`:''}<div class="acts"><a class="lnk" href="#freebies" data-find-q="${esc(x.what)}">Find in Saved</a>${x.state!=='Passed'&&d?`<button type="button" class="lnk" data-ics="${esc(x.id)}">Add to calendar</button>`:''}<button type="button" class="lnk" data-edd="${esc(x.id)}">Edit</button></div></div><div class="tags"><span class="pill p-${cl}">${esc(x.state)}${r?' · '+esc(r.toLowerCase()):''}</span><span class="pill">${esc(x.conf)}</span></div></li>`}
 function renderDl(){
   const open=dls.filter(x=>x.state==='Open now').sort((a,b)=>cmp(dueKey(a),dueKey(b)));
   const up=dls.filter(x=>x.state==='Upcoming'&&dueKey(x)).sort((a,b)=>cmp(dueKey(a),dueKey(b)));
