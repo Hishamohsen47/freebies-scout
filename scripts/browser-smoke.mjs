@@ -74,7 +74,7 @@ try{
     await send('Emulation.setEmulatedMedia',{features:[{name:'prefers-color-scheme',value:width===412?'dark':'light'}]});
     for(const tab of ['today','leads','games','freebies','analytics','deadlines','more']){
       await ev('location.hash='+JSON.stringify(tab));await until("!document.getElementById("+JSON.stringify('v-'+tab)+").hidden");
-      assert.equal(await ev("document.querySelectorAll('.tabs a').length"),5);
+      assert.equal(await ev("document.querySelectorAll('.tabs a').length"),4);
       assert.equal(await ev("getComputedStyle(document.querySelector('.top')).backgroundColor"),'rgb(217, 58, 38)');
       assert.equal(await ev("document.getElementById('hero-summary').hidden"),tab!=='today');
       if(tab==='today'){
@@ -145,7 +145,8 @@ try{
   let oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
   assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-sql').note"),'keep this note');
   assert.ok(await ev(saved+".deleted.items.includes('sqlbolt interactive sql lessons')"));assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').fit"),'N');assert.equal(await ev(saved+".items.find(x=>x.id==='fixture-approved-custom').note"),'My choice');assert.ok(!(await ev(saved+".items.some(x=>x.name==='Fixture dismissed engineering course')")));console.log('PASS: progress survives reload, edited fit and dismissed lead preserved');
-  await until("caches.open('freebies-scout-2026-12-22-p11').then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
+  const swVersion=(await readFile(join(root,'sw.js'),'utf8')).match(/const V = '([^']+)'/)[1];
+  await until("caches.open("+JSON.stringify(swVersion)+").then(c=>c.keys()).then(k=>k.some(x=>x.url.endsWith('scout.json'))&&k.some(x=>x.url.endsWith('leads.json')))");
   offlineFixture=true;
   await send('Network.emulateNetworkConditions',{offline:true,latency:0,downloadThroughput:0,uploadThroughput:0});
   oldOrigin=await ev('performance.timeOrigin');await send('Page.reload');await until("performance.timeOrigin!=="+oldOrigin+" && !!navigator.serviceWorker.controller && "+saved+".items.some(x=>x.id==='fixture-sql') && !document.getElementById('v-more').hidden");
