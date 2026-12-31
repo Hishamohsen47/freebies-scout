@@ -1550,7 +1550,7 @@ $('#toast').addEventListener('click',e=>{if(e.target.id!=='toast-u')$('#toast').
 $('#fab-add').addEventListener('click',()=>{if(location.hash==='#deadlines')openDL(null);else openItem(null)});
 incoming();
 setTimeout(maybeGW,1200);
-document.addEventListener('click',e=>{const el=e.target.closest('[data-find-q]');if(!el)return;const q=el.getAttribute('data-find-q')||'';ui.q=q;const box=$('#q');if(box)box.value=q;if(typeof renderFreebies==='function')renderFreebies()});
+document.addEventListener('click',e=>{const el=e.target.closest('[data-find-q]');if(!el)return;const raw=el.getAttribute('data-find-q')||'';const stop=new Set(['the','and','for','with','from','deadline','deadlines','program','programme','free','discount','offer','open','closes','ends','attempt','exam','certification','certifications','course','courses','2025','2026','2027','2028','onza']);const toks=raw.toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').split(/\s+/).filter(w=>w.length>=3&&!stop.has(w));let best=null,bestScore=0;for(const x of S.items){const hay=(x.name+' '+(x.cat||'')).toLowerCase();const s=toks.reduce((a,t)=>a+(hay.includes(t)?1:0),0);if(s>bestScore){bestScore=s;best=x}}if(best&&bestScore>0){ui.q=best.name;const box=$('#q');if(box)box.value=best.name;if(typeof renderFreebies==='function')renderFreebies()}else{e.preventDefault();if(typeof toast==='function')toast('No matching item in Saved for: '+raw)}});
 })();
 </script>
 </body>
